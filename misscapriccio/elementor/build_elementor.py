@@ -219,233 +219,291 @@ def tile(name, title, sub, url):
                background_color_stop=px(40, '%'),
                custom_css='selector{position:relative;overflow:hidden;background-color:#1a1a1a}selector>.elementor-widget:not(:first-child){position:relative;z-index:2}')
 
-# ------------------------------------------------------------------ pages
+# ------------------------------------------------------------------ patrones (idénticos a las páginas actuales de misscapriccio.com)
+MUT = MUTED
 
 
 def tpl(title, content, kind='page'):
     return {'version': '0.4', 'title': title, 'type': kind, 'content': content, 'page_settings': [], 'metadata': []}
 
 
+def P(slug):
+    return '/%s/' % slug
+
+
+def hero_c(img, title, vh=70):
+    im = image(img, None, True, css='selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}')
+    im['settings'].update({'_position': 'absolute', '_offset_x': px(0), '_offset_y': px(0)})
+    h = heading(title, 'h1', '#ffffff', 'center', SERIF, 64, 40, mb=0, anim='fadeIn', css='selector{position:relative;z-index:2}')
+    return C([im, h], False, content_width='full', flex_direction='column', flex_justify_content='center', flex_align_items='center', min_height=px(vh, 'vh'), min_height_mobile=px(60, 'vh'),
+             padding=pad(0, 24), background_background='classic', background_color='#1a1a1a',
+             custom_css='selector{position:relative;overflow:hidden}selector:hover img{filter:none}selector::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.38);pointer-events:none;z-index:1}')
+
+
+def quote_text(q, paras):
+    return section([row([col([heading('“%s”' % q, 'p', GOLD, 'left', SERIF, 38, 28, lh=1.2, anim='fadeInUp')], 50),
+                         col([text(p, MUT, 'left', SERIF, 17.6, 17, mb=24) for p in paras], 50)], 96, align='flex-start')], top=128, width=1100)
+
+
+def steps_c(title, sub, items):
+    cols = []
+    for i, (a, b) in enumerate(items):
+        bw = {'unit': 'px', 'top': '0', 'right': '0', 'bottom': '0', 'left': '0' if i == 0 else '1', 'isLinked': False}
+        cols.append(col([heading('0%d' % (i + 1), 'p', GOLD, 'left', SERIF, 56, 44, False, '300', mb=24, lh=1), heading(a, 'h3', BLACK, 'left', SERIF, 24, 22, mb=16, anim='fadeInUp'), text(b, BLACK, 'left', SERIF, 16, 16, mb=0)], 25, 0,
+                        padding=pad(24, 32), border_border='solid', border_width=bw, border_color='rgba(184,160,106,.2)'))
+    head = [heading(title, 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), eyebrow(sub, GOLD, 'center'), rule('center', GOLD, 40)]
+    return section(head + [row(cols, 0, align='stretch')], top=16, bottom=128, width=1200, gap=0)
+
+
+def band(lines, top=160):
+    return section([rule('center', GOLD, 60), heading('<br>'.join(lines), 'p', '#ffffff', 'center', SERIF, 40, 28, anim='fadeIn', lh=1.3), rule('center', GOLD, 60)],
+                   bg=BLACK, top=top, width=900, align='center', gap=24)
+
+
+def incl_c(eb, title, items, cols=3):
+    cells = []
+    n = len(items)
+    for i, (a, b) in enumerate(items):
+        bw = {'unit': 'px', 'top': '0', 'right': '1' if i % cols != cols - 1 else '0', 'bottom': '1' if i < n - (n % cols or cols) else '0', 'left': '0', 'isLinked': False}
+        cells.append(col([heading(a, 'h3', GOLD, 'left', SERIF, 24, 22, False, '600', mb=16), text(b, BLACK, 'left', SERIF, 15.2, 15, mb=0)], 100 / cols, 0,
+                         padding=pad(48, 32), border_border='solid', border_width=bw, border_color='rgba(184,160,106,.2)'))
+    rows = [row(cells[i:i + cols], 0, align='stretch') for i in range(0, n, cols)]
+    head = [eyebrow(eb, GOLD, 'center'), heading(title, 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), rule('center', GOLD, 40)]
+    return section(head + rows, top=128, width=1200)
+
+
+def lines2(eb, title, items, soft=True):
+    return section([row([col([eyebrow(eb), heading(title, 'h2', BLACK, 'left', SERIF, 44, 30, anim='fadeInUp', lh=1.15)], 50), col([ilist(items)], 50)], 96, align='flex-start')],
+                   bg=SOFT if soft else '#ffffff', top=128, width=1100)
+
+
+def hablemos(h, p, label='Contactar', url='/contacto/', ext=False, insta=True):
+    kids = [eyebrow('Hablemos', GOLD, 'center'), rule('center', GOLD, 40), heading(h, 'h2', BLACK, 'center', SERIF, 48, 32, anim='fadeInUp', mb=24, lh=1.2),
+            text(p, MUT, 'center', SERIF, 16, 16, mb=32), button(label, url, 'gold', ext, 'center')]
+    if insta:
+        kids.append(heading('Instagram', 'p', MUT, 'center', SANS, 9, 9, False, '300', 3.5, True, url=IG, mb=0, lh=1.7))
+    return section(kids, top=128, width=800, align='center', gap=0)
+
+
+def final_black(h='¿Hablamos?', label='Contacto'):
+    return section([heading(h, 'h2', '#ffffff', 'center', SERIF, 48, 34, mb=32), button(label, '/contacto/', 'gold', False, 'center')], bg=BLACK, top=96, width=800, align='center')
+
+
+def home_tile(img, title, sub, slug):
+    return tile(img, title, sub, P(slug))
+
+
+def contact_paths():
+    return section([eyebrow('Contacto', GOLD, 'center'), heading('Dos vías de entrada', 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), rule('center', GOLD, 40),
+                    row([card([heading('Soy una empresa / marca', 'h3', BLACK, 'left', SERIF, 30, 26, mb=16), text('Representación · Expansión comercial · Organización de un evento · Campaña publicitaria · Incorporar mi marca al ecosistema', MUT, 'left', SERIF, 16, 16)], 50, SOFT, 48, 40, True),
+                         card([heading('Soy cliente privado', 'h3', BLACK, 'left', SERIF, 30, 26, mb=16), text('Asistencia personal · Organización de una experiencia · Servicio privado', MUT, 'left', SERIF, 16, 16)], 50, SOFT, 48, 40, True)], 0, align='stretch')],
+                   bg=SOFT, top=128, width=1000)
+
+# ------------------------------------------------------------------ páginas
+
+
 def home():
-    hero = section([heading('MissCapriccio', 'h1', BLACK, 'center', SANS, 48, 24, False, '300', 24, True, anim='fadeInUp', mb=14),
-                    eyebrow('Luxury · Strategy · Connections', GOLD, 'center'), rule(),
-                    heading('Una plataforma que conecta marcas, empresas, talento y oportunidades dentro del mercado del lujo.', 'p', MUTED, 'center', SERIF, 26, 20, anim='fadeInUp', lh=1.5)],
-                   top=88, bottom=56, width=720, align='center')
-    grid = C([row([tile('miss-eventos', 'MissCapriccio', 'Eventos · Asistencia privada · Representación', 'misscapriccio/'),
-                   tile('journal-1', 'Capriccio Journal', 'Noticias · Análisis · Estrategia', 'journal/')], 2, mobile_col=True, align='stretch'),
-              row([tile('bp-3', 'Capriccio Business Partner', 'Representación · Expansión · Desarrollo comercial', 'business-partner/'),
-                   tile('studio-3', 'Capriccio Studio', 'Modelos reales · IA · Producción publicitaria', 'studio/')], 2, mobile_col=True, align='stretch')],
+    hero = section([heading('MissCapriccio', 'h1', BLACK, 'center', SANS, 48, 24, False, '300', 24, True, anim='fadeInUp', mb=14), eyebrow('Luxury · Strategy · Connections', GOLD, 'center'), rule('center', GOLD, 60),
+                    heading('Una plataforma que conecta marcas, empresas, talento y oportunidades dentro del mercado del lujo.', 'p', MUT, 'center', SERIF, 21.6, 19, anim='fadeInUp', lh=1.6)],
+                   top=130, bottom=60, width=720, align='center')
+    grid = C([row([home_tile('eventos', 'MissCapriccio', 'Eventos · Asistencia privada · Representación', 'misscapriccio'), home_tile('journal-1', 'Capriccio Journal', 'Noticias · Análisis · Estrategia', 'journal')], 2, mobile_col=True, align='stretch'),
+              row([home_tile('bp-3', 'Capriccio Business Partner', 'Representación · Expansión · Desarrollo comercial', 'business-partner'), home_tile('studio-3', 'Capriccio Studio', 'Modelos reales · IA · Producción publicitaria', 'studio')], 2, mobile_col=True, align='stretch')],
              False, content_width='full', flex_direction='column', flex_gap={'column': '2', 'row': '2', 'isLinked': True, 'unit': 'px', 'size': 2})
-    eco_intro = section([eyebrow('Una sola visión', GOLD, 'center'), heading('El lujo como ecosistema', 'h2', BLACK, 'center', SERIF, 46, 32, anim='fadeInUp', mb=20),
-                         text('No entendemos el lujo únicamente como un producto. Lo entendemos como mercado, experiencia, posicionamiento, relaciones, estrategia y acceso. Cuatro áreas que no son negocios independientes, sino cuatro piezas de un mismo ecosistema.', MUTED, 'center', SERIF, 22, 19)],
-                        width=720, align='center')
+    intro = section([text('No entendemos el lujo únicamente como un producto. Lo entendemos como mercado, experiencia, posicionamiento, relaciones, estrategia y acceso. Cuatro áreas que no son negocios independientes, sino cuatro piezas de un mismo ecosistema.', MUT, 'center', SERIF, 19.2, 17, mb=0)], top=128, width=800)
+
     def pair(l, r):
-        return row([col([heading(l, 'p', BLACK, 'right', SERIF, 36, 26, mb=0, lh=1.1)], 42, 0),
-                    col([rule('center', GOLD, 40)], 16, 0, flex_justify_content='center'),
-                    col([heading(r, 'p', GOLD, 'left', SANS, 10, 9, False, '400', 3.5, True, mb=0, lh=1.7)], 42, 0)],
-                   16, False, 'center', False, padding=pad(30, 8, 30, 8), border_border='solid', border_color='rgba(184,160,106,.45)',
-                   border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
-                   flex_justify_content='center')
+        return row([col([heading(l, 'p', BLACK, 'right', SERIF, 36, 26, mb=0, lh=1.1)], 42, 0), col([rule('center', GOLD, 40)], 16, 0, flex_justify_content='center'),
+                    col([heading(r, 'p', GOLD, 'left', SANS, 10, 9, False, '400', 3.5, True, mb=0, lh=1.7)], 42, 0)], 16, False, 'center', False, padding=pad(30, 8, 30, 8),
+                   border_border='solid', border_color='rgba(184,160,106,.45)', border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False}, flex_justify_content='center')
     pairs = [pair(a, b) for a, b in [('Marcas', 'Clientes'), ('Empresas', 'Mercados'), ('Talento', 'Marcas'), ('Información', 'Estrategia'), ('Oportunidades', 'Personas')]]
-    pairs[0]['settings'].update({'border_width': {'unit': 'px', 'top': '1', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False}})
-    conn = section([eyebrow('MissCapriccio connects', GOLD, 'center'), heading('Conectamos', 'h2', BLACK, 'center', SERIF, 46, 32, anim='fadeInUp', mb=0), rule()] + pairs,
-                   bg=SOFT, width=760, align='stretch', gap=0)
-    eco = []
-    for n, (t, k, d, u) in enumerate([('MissCapriccio', 'Eventos · Asistencia privada · Representación', 'Creamos experiencias y representamos marcas.', 'misscapriccio/'),
-                                      ('Capriccio Journal', 'Noticias · Análisis · Estrategia', 'Analizamos el mercado y las estrategias que lo transforman.', 'journal/'),
-                                      ('Capriccio Business Partner', 'Representación · Expansión · Desarrollo comercial', 'Conectamos empresas con nuevos mercados y oportunidades comerciales.', 'business-partner/'),
-                                      ('Capriccio Studio', 'Modelos reales · IA · Producción publicitaria', 'Conectamos marcas con nuevas formas de comunicación y representación visual.', 'studio/')], 1):
-        eco.append(col([eyebrow('0%d' % n), heading(t, 'h3', BLACK, 'left', SERIF, 26, 24, mb=10, url=u), eyebrow(k, GOLD), text(d, TXT, 'left', SANS, 13, 13), button('Descubrir →', u, 'line')], 25, 0,
-                       padding=pad(36, 28, 40, 28), border_border='solid', border_color='rgba(184,160,106,.4)',
-                       border_width={'unit': 'px', 'top': '1', 'right': '1', 'bottom': '0', 'left': '0', 'isLinked': False},
-                       custom_css='selector{transition:background .4s}selector:hover{background:%s}' % SOFT))
-    eco_sec = section(sec_head('El ecosistema', 'Cuatro divisiones, una misma red') + [row(eco, 0, align='stretch')])
-    proj = section(sec_head('Proyectos', 'No solo comunicamos servicios: ejecutamos proyectos') +
-                   [text('Eventos, marcas representadas, campañas, modelos, colaboraciones y casos de éxito.', MUTED, 'left', SERIF, 22, 19),
-                    gallery(['miss-eventos', 'studio-3', 'journal-1', 'bp-3']), button('Ver proyectos', 'proyectos/', 'line', False, 'center')], bg=SOFT, gap=20)
-    paths = section(sec_head('Contacto', 'Dos vías de entrada') + [row([
-        card([heading('Soy una empresa / marca', 'h3', BLACK, 'left', SERIF, 28, 24, mb=10),
-              text('Representación · Expansión comercial · Organización de un evento · Campaña publicitaria · Incorporar mi marca al ecosistema', TXT, 'left', SANS, 13, 13), button('Contactar →', 'contacto/#empresa', 'line')], 50, '#fff', 48, 40, True),
-        card([heading('Soy cliente privado', 'h3', BLACK, 'left', SERIF, 28, 24, mb=10),
-              text('Asistencia personal · Organización de una experiencia · Servicio privado', TXT, 'left', SANS, 13, 13), button('Contactar →', 'contacto/#privado', 'line')], 50, '#fff', 48, 40, True)],
-        2, align='stretch', background_background='classic', background_color='rgba(184,160,106,.35)')])
-    return tpl('MissCapriccio — Inicio', [hero, grid, eco_intro, conn, eco_sec, proj, paths])
+    pairs[0]['settings']['border_width'] = {'unit': 'px', 'top': '1', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False}
+    conn = section([eyebrow('MissCapriccio connects', GOLD, 'center'), heading('Conectamos', 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), rule('center', GOLD, 40), *pairs], bg=SOFT, top=128, width=760)
+    eco = incl_c('El ecosistema', 'Cuatro divisiones, una misma red', [
+        ('MissCapriccio', 'Eventos · Asistencia privada · Representación. Creamos experiencias y representamos marcas.'), ('Capriccio Journal', 'Noticias · Análisis · Estrategia. Analizamos el mercado y las estrategias que lo transforman.'),
+        ('Capriccio Business Partner', 'Representación · Expansión · Desarrollo comercial. Conectamos empresas con nuevos mercados y oportunidades comerciales.'),
+        ('Capriccio Studio', 'Modelos reales · IA · Producción publicitaria. Conectamos marcas con nuevas formas de comunicación y representación visual.')], 2)
+    for i, slug in enumerate(['misscapriccio', 'journal', 'business-partner', 'studio']):
+        c = eco['elements'][i // 2 + 3]['elements'][i % 2]['elements'][0]
+        c['settings']['link'] = link(P(slug))
+    return tpl('MissCapriccio — Inicio', [hero, grid, band(['El lujo como ecosistema.'], 112), intro, conn, eco, gallery(['evento-boda', 'studio-3', 'bp-3'], 400), contact_paths()])
 
 
 def miss():
-    c = [page_head('Eventos · Asistencia personal privada · Representación de marcas', 'MissCapriccio',
-                   'Conectar oportunidades, representar talento y marcas, y crear estrategias para posicionarse en mercados de valor.')]
-    blocks = [
-        ('01 · Eventos', 'Eventos que se recuerdan', 'Diseño, organización y producción de eventos para marcas, empresas y clientes privados. El objetivo no es solo organizar un evento, sino utilizarlo como herramienta de posicionamiento, comunicación y generación de oportunidades.',
-         ['Eventos corporativos y privados', 'Presentaciones de producto', 'Activaciones de marca', 'Eventos de posicionamiento', 'Experiencias exclusivas', 'Networking y encuentros estratégicos', 'Colaboraciones entre marcas'], 'miss-eventos', SOFT, False, 'eventos'),
-        ('02 · Asistencia personal privada', 'Convertimos lo complejo en sencillo', 'Un servicio para quienes desean delegar necesidades personales, profesionales o de estilo de vida, con una asistencia discreta, personalizada y orientada a la resolución.',
-         ['Gestión de reservas', 'Organización de experiencias', 'Coordinación de viajes', 'Restaurantes y espacios exclusivos', 'Organización de eventos privados', 'Gestión de proveedores', 'Búsqueda y coordinación de servicios', 'Peticiones especiales'], 'miss-concierge', '#ffffff', True, 'asistencia'),
-        ('03 · Representación de marcas de lujo emergentes', 'Más que representar, construimos valor', 'Actuamos como representante y partner de marcas con potencial de crecimiento que quieren introducirse, posicionarse o desarrollar negocio en nuevos mercados: marcas de lujo emergentes, marcas premium, diseñadores, productos exclusivos y empresas con una propuesta diferenciadora.',
-         ['Representación', 'Introducción en nuevos mercados', 'Desarrollo de oportunidades comerciales', 'Búsqueda de partners y networking', 'Eventos y activaciones', 'Posicionamiento y relaciones comerciales'], 'miss-marcas', SOFT, False, 'marcas')]
-    for eb, h, p, items, im, bg, rev, anchor in blocks:
-        left = [eyebrow(eb), heading(h, 'h2', BLACK, 'left', SERIF, 44, 32, anim='fadeInUp', mb=20), text(p), ilist(items)]
-        s = split(left, [photo(im)], rev, bg)
-        s['settings']['_element_id'] = anchor
-        c.append(s)
-    c.append(section(sec_head('Cómo lo hacemos', 'De la idea a la experiencia') + [steps([
-        ('Escucha', 'Entendemos tu visión, tus valores y lo que quieres transmitir.'), ('Concepto', 'Diseñamos una propuesta única: espacio, estética, ritmo, experiencia. Nada es estándar.'),
-        ('Producción', 'Seleccionamos y coordinamos cada elemento: proveedores, espacios, gastronomía, ambientación.'), ('Ejecución', 'El día del evento, estamos ahí. Supervisamos, anticipamos y resolvemos.')])]))
-    c.append(cta('Cada gran experiencia empieza con una conversación.', 'Cuéntanos tu proyecto. Nos encargamos del resto.', 'Contactar'))
-    return tpl('MissCapriccio — Eventos, asistencia y representación', c)
+    t = [hero_c('eventos', 'MissCapriccio'), quote_text('Creamos experiencias y representamos marcas.', [
+        'Es la marca principal y el núcleo del ecosistema. Su actividad se divide en tres grandes áreas, con una misma filosofía: confianza, discreción, eficiencia y personalización.',
+        'Eventos, asistencia personal privada y representación de marcas de lujo emergentes: tres maneras de conectar oportunidades, representar talento y crear estrategias para posicionarse en mercados de valor.']),
+         C([row([tile('eventos', 'Organización de Eventos', '', P('eventos')), tile('concierge', 'Personal Assistance', '', P('concierge')), tile('marcas', 'Luxury Brand Manager', '', P('marcas'))], 2, mobile_col=True, align='stretch')], False, content_width='full'),
+         band(['MissCapriccio connects.']),
+         incl_c('Entre otros', 'Qué hacemos', [('Eventos', 'Corporativos, privados, presentaciones de producto, activaciones de marca y eventos de posicionamiento.'), ('Asistencia privada', 'Reservas, viajes, experiencias, proveedores y peticiones especiales, con total discreción.'),
+                                               ('Representación de marcas', 'Introducción en nuevos mercados, desarrollo comercial, partners, networking y posicionamiento.')]),
+         hablemos('Cada gran experiencia empieza<br>con una conversación.', 'Cuéntanos tu proyecto. Nos encargamos del resto.')]
+    for k in t[2]['elements'][0]['elements']:
+        k['settings']['width'] = px(33.33, '%')
+    return tpl('MissCapriccio', t)
 
 
-def journal():
-    c = [page_head('The Luxury Market Journal', 'Capriccio Journal', 'Analizamos qué está pasando en el mercado del lujo y cómo las grandes marcas toman decisiones empresariales.')]
-    c.append(split([eyebrow('Qué hacemos'), heading('El área editorial y de análisis', 'h2', BLACK, 'left', SERIF, 44, 32, anim='fadeInUp', mb=20),
-                    text('Capriccio Journal es el área editorial de MissCapriccio. Hoy tiene presencia principalmente en LinkedIn y se integrará progresivamente en la web como medio editorial propio.'),
-                    text('No es simplemente un blog de noticias: interpreta la actualidad desde una perspectiva empresarial y estratégica.')], [photo('journal-1')]))
-    c.append(section([eyebrow('Diferencial', GOLD, 'center'), heading('No solo «¿qué ha pasado?»', 'h2', '#ffffff', 'center', SERIF, 46, 32, mb=16),
-                      text('Sino: ¿por qué lo ha hecho la marca, qué estrategia hay detrás y qué podemos aprender?', '#c9c6bd', 'center', SERIF, 22, 19, mb=28),
-                      button('Leer Capriccio Journal en LinkedIn', LI, 'gold', True, 'center')], bg=BLACK, width=720, align='center'))
-    c.append(section(sec_head('Categorías', 'Secciones editoriales') + [cards([
-        ('Luxury Market', 'Noticias y movimientos del mercado del lujo.'), ('Business Strategy', 'Estrategias comerciales, alianzas y movimientos empresariales.'),
-        ('Brand Strategy', 'Posicionamiento de marcas, marketing y comunicación.'), ('International Expansion', 'Nuevos mercados y expansión internacional.'),
-        ('Retail & Experiences', 'Retail, experiencias y cambios en el comportamiento del consumidor.'), ('Innovation & AI', 'Innovación y tecnología aplicada al lujo.')])]))
-    c.append(section(sec_head('Próximamente', 'Hacia una plataforma editorial completa') + [
-        ilist(['Artículos', 'Entrevistas', 'Análisis', 'Opinión', 'Rankings', 'Informes', 'Estudios de mercado', 'Casos de estrategia empresarial'], True, False),
-        gallery(['journal-1', 'journal-2', 'journal-3'], 480)], bg=SOFT, gap=24))
-    c.append(cta('Sigue el análisis del mercado del lujo.', 'Capriccio Journal en LinkedIn.', 'Ir a LinkedIn', LI, True))
-    return tpl('Capriccio Journal', c)
+def eventos():
+    return tpl('Organización de Eventos', [hero_c('eventos', 'Organización de Eventos'),
+        quote_text('Creamos eventos que no solo se viven, se recuerdan.', ['En MissCapriccio diseñamos eventos que trascienden lo convencional para convertirse en experiencias memorables. Cada proyecto nace de una idea única, desarrollada con sensibilidad estética, atención al detalle y una ejecución impecable. Nos encargamos de todo el proceso, desde la conceptualización hasta la coordinación integral, seleccionando cuidadosamente cada elemento: espacios, gastronomía, ambientación y ritmo del evento. Trabajamos con una red de colaboradores de confianza para garantizar resultados a la altura de cada ocasión.']),
+        steps_c('Cómo lo hacemos', 'De la idea a la experiencia', [('Escucha', 'Entendemos tu visión, tus valores y lo que quieres transmitir. Cada proyecto empieza por comprender quién eres y qué quieres crear.'), ('Concepto', 'Diseñamos una propuesta única adaptada a ti: espacio, estética, ritmo, experiencia. Nada es estándar. Todo tiene un porqué.'),
+                                                           ('Producción', 'Seleccionamos y coordinamos cada elemento: proveedores, espacios, gastronomía, ambientación. Cuidamos cada detalle antes del gran día.'), ('Ejecución', 'El día del evento, estamos ahí. Supervisamos, anticipamos y resolvemos para que tú solo tengas que disfrutar.')]),
+        band(['Nos encargamos de todo el proceso.', 'Tú solo tienes que estar presente.']),
+        incl_c('Entre otros', 'Qué incluye cada evento', [('Espacios exclusivos', 'Seleccionamos y negociamos los mejores espacios adaptados a cada ocasión.'), ('Gastronomía a medida', 'Diseñamos la experiencia gastronómica en coordinación con los mejores proveedores.'),
+                                                          ('Ambientación y diseño', 'Cada elemento visual del evento responde a una estética definida y coherente.'), ('Coordinación integral', 'Gestionamos todos los proveedores y tiempos para que todo fluya.'),
+                                                          ('Presencia el día del evento', 'Estamos ahí en todo momento, resolviendo y anticipando.'), ('Red de colaboradores', 'Trabajamos con profesionales de confianza seleccionados para cada proyecto.')]),
+        gallery(['evento-boda', 'evento-corporativo', 'evento-privado'], 400),
+        hablemos('Cada gran experiencia empieza<br>con una conversación.', 'Cuéntanos tu proyecto. Nos encargamos del resto.')])
 
 
-def bp():
-    c = [page_head('Representación y desarrollo comercial territorial', 'Capriccio Business Partner', 'Lleva tu negocio a nuevos mercados sin tener que construir una estructura desde cero.')]
-    c.append(split([eyebrow('Qué hacemos'), heading('El brazo comercial de tu empresa', 'h2', BLACK, 'left', SERIF, 44, 32, anim='fadeInUp', mb=20),
-                    text('Capriccio Business Partner funciona como el brazo comercial de las empresas que quieren crecer en nuevos territorios sin asumir inicialmente el coste y la estructura de abrir una oficina propia.'),
-                    text('No somos simplemente una agencia comercial: somos un socio externo de expansión territorial.')], [photo('bp-3')]))
-    trad = card([heading('El camino tradicional', 'h3', BLACK, 'left', SERIF, 28, 24, mb=10),
-                 ilist(['Abrir una oficina', 'Contratar personal', 'Crear una estructura comercial', 'Asumir alquileres y costes fijos', 'Gestionar directamente el nuevo mercado'])], 50, '#fff', 48, 40)
-    cbp = card([heading('Con Capriccio Business Partner', 'h3', '#ffffff', 'left', SERIF, 28, 24, mb=10),
-                text('La empresa externaliza la fase de expansión y nosotros nos convertimos en su partner comercial local.', '#d8d4c8', 'left', SANS, 13, 13),
-                ilist(['Representación comercial', 'Prospección de clientes', 'Generación de oportunidades', 'Presentación de la empresa', 'Contacto con potenciales clientes',
-                       'Networking y seguimiento comercial', 'Coordinación entre empresa y cliente', 'Apoyo en la implantación territorial'])], 50, BLACK, 48, 40)
-    cbp['elements'][2]['settings']['text_color'] = '#d8d4c8'
-    flow = row([heading(t, 'p', BLACK, 'center', SERIF, 24, 20, True, mb=0) if t != '→' else heading('→', 'p', GOLD, 'center', SERIF, 26, 22, False, mb=0)
-                for t in ['Empresa', '→', 'Capriccio Business Partner', '→', 'Nuevo mercado', '→', 'Cliente']], 18, True, 'center', False, flex_justify_content='center')
-    c.append(section(sec_head('Ejemplo', 'Una empresa de Girona quiere clientes en Madrid') + [
-        row([trad, cbp], 2, align='stretch', background_background='classic', background_color='rgba(184,160,106,.35)'), flow,
-        text('Permite a una compañía testar y desarrollar un mercado antes de realizar una inversión estructural importante.', MUTED, 'center', SERIF, 22, 19)], bg=SOFT, gap=36))
-    c.append(split([eyebrow('Para quién'), heading('Marcas y empresas con proyección', 'h2', BLACK, 'left', SERIF, 44, 32, mb=20),
-                    ilist(['Marcas de lujo emergentes', 'Marcas premium y diseñadores', 'Productos exclusivos', 'Empresas con una propuesta diferenciadora'])],
-                   [row([col([photo('bp-1')], 50), col([photo('bp-2')], 50)], 8, mobile_col=False)]))
-    c.append(section(sec_head('Cómo trabajamos', 'De la estrategia a la implantación') + [steps([
-        ('Conocemos', 'Estudiamos la empresa, su producto y el mercado en el que quiere crecer.'), ('Estrategia', 'Definimos el territorio, el posicionamiento y las conexiones necesarias.'),
-        ('Implantación', 'Activamos la presencia comercial: prospección, contactos y networking.'), ('Seguimiento', 'Acompañamos cada paso, de la oportunidad al cliente.')])], bg=SOFT))
-    c.append(cta('Lleva tu negocio a nuevos mercados', 'Sin haber construido una estructura desde cero.', 'Hablar de expansión', MAIL + '?subject=Capriccio%20Business%20Partner'))
-    return tpl('Capriccio Business Partner', c)
+def concierge():
+    return tpl('Personal Assistance', [hero_c('concierge', 'Personal Assistance'),
+        quote_text('Convertimos lo complejo en sencillo y lo cotidiano en extraordinario.', ['Ofrecemos un servicio de atención personalizada diseñado para quienes valoran su tiempo, su comodidad y la excelencia en cada detalle. Desde la gestión de reservas exclusivas hasta la organización de experiencias privadas, en MissCapriccio anticipamos necesidades y resolvemos cada petición con discreción, eficacia y un enfoque completamente a medida.']),
+        steps_c('Cómo te acompañamos', 'Discreción · Eficacia · Detalle', [('Escuchamos', 'Entendemos tus necesidades, tu ritmo y lo que esperas. Sin formularios. Sin procesos. Solo atención real.'), ('Planificamos', 'Diseñamos una respuesta a medida para cada petición, por pequeña o compleja que sea.'),
+                                                                       ('Gestionamos', 'Nos ocupamos de todo: reservas, coordinación, logística y cualquier detalle que necesites resolver.'), ('Acompañamos', 'Estamos disponibles en cada momento. Antes, durante y después. Porque el servicio no termina con la entrega.')]),
+        band(['Anticipamos lo que necesitas', 'antes de que tengas que pedirlo.']),
+        incl_c('Entre otros', 'Qué incluye el servicio', [('Reservas exclusivas', 'Restaurantes, hoteles, espacios privados y experiencias de difícil acceso, gestionados con criterio y discreción.'), ('Gestión de agenda', 'Coordinamos compromisos, viajes y citas para que tu tiempo sea siempre tuyo.'),
+                                                          ('Experiencias privadas', 'Diseñamos momentos únicos adaptados a tus gustos, desde una cena íntima hasta una escapada exclusiva.'), ('Logística y coordinación', 'Nos ocupamos de los detalles que consumen tiempo y energía para que tú no tengas que hacerlo.'),
+                                                          ('Asistencia presencial', 'Cuando la situación lo requiere, estamos allí. En persona, con total discreción.'), ('Atención continua', 'Disponibles cuando nos necesitas. Resolvemos, anticipamos y acompañamos en cada momento del proceso.')]),
+        final_black()])
 
 
-def studio():
-    c = [page_head('Hybrid Model Agency', 'Capriccio Studio', 'Una nueva generación de agencia de modelos donde el talento humano y la inteligencia artificial conviven para ofrecer soluciones publicitarias más flexibles.')]
-    c.append(split([eyebrow('Qué hacemos'), heading('Perfiles para campañas y comunicación de marca', 'h2', BLACK, 'left', SERIF, 44, 32, anim='fadeInUp', mb=20),
-                    text('Una agencia de modelaje híbrida especializada en la creación de perfiles para campañas publicitarias. Combina modelos reales y modelos generados mediante inteligencia artificial.')],
-                   [photo('studio-3')], True))
-    real = card([eyebrow('Modelos reales'), heading('Perfiles profesionales seleccionados', 'h3', BLACK, 'left', SERIF, 28, 24, mb=10),
-                 ilist(['Campañas y editoriales', 'Publicidad y redes sociales', 'Catálogos', 'Eventos', 'Producciones audiovisuales']), button('Perfiles y campañas realizadas →', '../proyectos/', 'line')], 50, '#fff', 48, 40)
-    ia = card([eyebrow('Modelos generados con IA · Embajadores digitales'), heading('Perfiles digitales sin modelo físico', 'h3', BLACK, 'left', SERIF, 28, 24, mb=10),
-               ilist(['Mayor flexibilidad creativa', 'Producción de contenidos a medida', 'Diferentes escenarios y localizaciones', 'Continuidad visual', 'Creación de campañas digitales', 'Estructura de costes más flexible']),
-               button('Redes sociales y campañas →', IG, 'line', True)], 50, '#fff', 48, 40)
-    c.append(section([row([real, ia], 2, align='stretch', background_background='classic', background_color='rgba(184,160,106,.35)')], bg=SOFT))
-    hyb = row([card([heading(a, 'h3', BLACK, 'left', SERIF, 24, 22, mb=10), eyebrow(b)], 33.33, '#fff', 36, 30) for a, b in
-               [('Campaña premium · producción física', '→ Modelo real'), ('Campaña digital · redes · contenido recurrente', '→ Modelo generado con IA'), ('Campaña que combina ambos formatos', '→ Producción híbrida')]],
-              2, align='stretch', background_background='classic', background_color='rgba(184,160,106,.35)')
-    c.append(section(sec_head('Modelo híbrido', 'El perfil adecuado según proyecto, objetivo y presupuesto') + [hyb, gallery(['studio-1', 'studio-2', 'studio-3'], 480)], gap=36))
-    c.append(cta('Una nueva generación de agencia de modelos', 'Talento humano e inteligencia artificial, al servicio de tu marca.', 'Solicitar una campaña', MAIL + '?subject=Capriccio%20Studio'))
-    return tpl('Capriccio Studio', c)
-
-
-def proyectos():
-    c = [page_head('Portfolio', 'Proyectos', 'Una plataforma que ejecuta: eventos, marcas representadas, campañas, modelos y colaboraciones.')]
-    items = [('miss-eventos', 'Eventos', 'Eventos y experiencias', '../misscapriccio/#eventos'), ('miss-marcas', 'Marcas representadas', 'Marcas de lujo emergentes', '../misscapriccio/#marcas'),
-             ('studio-3', 'Campañas · Modelos', 'Perfiles y campañas', '../studio/'), ('studio-1', 'Colaboraciones', 'Colaboraciones entre marcas', '../studio/'),
-             ('bp-3', 'Proyectos comerciales', 'Expansión territorial', '../business-partner/'), ('journal-1', 'Casos de éxito', 'Casos de estrategia empresarial', '../journal/')]
-    cards_ = [col([image(n, 420, True), eyebrow(cat), heading(t, 'h3', BLACK, 'left', SERIF, 26, 24, mb=0, url=u)], 33.33 - 2, 8) for n, cat, t, u in items]
-    c.append(section([text('MissCapriccio no solo comunica servicios: ejecuta proyectos.', MUTED, 'center', SERIF, 24, 20), row(cards_, 28, align='flex-start')], gap=36))
-    c.append(cta('¿Tienes un proyecto en mente?', 'Cuéntanos en qué podemos acompañarte.', 'Contactar'))
-    return tpl('Proyectos', c)
-
-
-def contacto():
-    c = [page_head('Contacto', 'Hablemos', 'Dos vías principales de entrada.')]
-    emp = card([heading('Soy una empresa / marca', 'h3', BLACK, 'left', SERIF, 30, 26, mb=10), text('Quiero:', TXT, 'left', SANS, 13, 13),
-                ilist(['Representación', 'Expansión comercial', 'Organización de un evento', 'Campaña publicitaria', 'Incorporar mi marca al ecosistema']),
-                button('Escribir como empresa', MAIL + '?subject=Empresa%20/%20marca')], 50, '#fff', 48, 40)
-    emp['settings']['_element_id'] = 'empresa'
-    pri = card([heading('Soy cliente privado', 'h3', BLACK, 'left', SERIF, 30, 26, mb=10), text('Quiero:', TXT, 'left', SANS, 13, 13),
-                ilist(['Asistencia personal', 'Organización de una experiencia', 'Servicio privado']),
-                button('Escribir como cliente privado', MAIL + '?subject=Cliente%20privado')], 50, '#fff', 48, 40)
-    pri['settings']['_element_id'] = 'privado'
-    c.append(section([row([emp, pri], 2, align='stretch', background_background='classic', background_color='rgba(184,160,106,.35)'),
-                      heading('carla@misscapriccio.com', 'p', MUTED, 'center', SERIF, 24, 20, False, '400', url=MAIL),
-                      button('Instagram', IG, 'line', True, 'center')], gap=36))
-    return tpl('Contacto', c)
+def marcas():
+    return tpl('Luxury Brand Manager', [hero_c('marcas', 'Luxury Brand Manager'),
+        quote_text('Más que representar, construimos valor y proyección a largo plazo.', ['Actuamos como puente estratégico entre marcas de lujo y nuevos mercados, desarrollando su presencia con coherencia, elegancia y conocimiento del entorno. En MissCapriccio representamos marcas a nivel nacional e internacional, creando conexiones sólidas con clientes, espacios y oportunidades alineadas con su posicionamiento. Cuidamos cada detalle de su imagen, comunicación y experiencia para garantizar una implantación auténtica y diferenciadora.']),
+        steps_c('Cómo trabajamos tu marca', 'Estrategia · Presencia · Valor', [('Conocemos', 'Estudiamos tu marca en profundidad: su identidad, sus valores y el mercado donde quiere crecer.'), ('Estrategia', 'Definimos el posicionamiento, la narrativa y las conexiones necesarias para una implantación real y diferenciadora.'),
+                                                                        ('Implantación', 'Activamos la presencia de la marca en el mercado: espacios, clientes, distribución y oportunidades.'), ('Seguimiento', 'Acompañamos cada paso del proceso, desde la recepción del pedido hasta la gestión del cobro y la logística.')]),
+        band(['Más que representar una marca,', 'construimos su valor', 'y su proyección a largo plazo.']),
+        incl_c('Entre otros', 'Qué incluye la representación', [('Representación nacional e internacional', 'Actuamos como tu presencia en el mercado, creando conexiones reales con clientes, espacios y distribuidores.'), ('Posicionamiento estratégico', 'Definimos cómo, dónde y a quién se dirige tu marca para maximizar su impacto y coherencia.'),
+                                                                ('Gestión de imagen', 'Cuidamos cada punto de contacto de la marca: comunicación, estética y experiencia de cliente.'), ('Desarrollo de negocio', 'Identificamos y activamos oportunidades reales de crecimiento alineadas con el ADN de tu marca.'),
+                                                                ('Gestión operativa', 'Nos ocupamos de pedidos, logística y cobros para que la marca funcione de forma autónoma y eficiente.'), ('Lanzamientos y eventos', 'Creamos el escenario donde la marca cobra vida: exposiciones, presentaciones y experiencias a medida.')]),
+        gallery(['marca-lanzamiento', 'marca-producto', 'marca-showroom'], 400), final_black()])
 
 
 def carla():
-    c = [page_head('Fundadora', 'Carla Solà', 'Una mirada estratégica, creativa y profundamente orientada al detalle.')]
-    c.append(split([photo('carla')], [eyebrow('Quién hay detrás'),
-                    text('Carla Solà es la fundadora y alma creativa de MissCapriccio. Con más de 17 años de experiencia en hospitalidad, gestión de proyectos y atención al cliente, combina sensibilidad estética, estrategia y excelencia operativa.', size=22),
-                    text('Concibe cada marca, espacio o evento como una experiencia global que debe emocionar, funcionar y perdurar en el recuerdo.', size=22)]))
-    c.append(section(sec_head('Forma de trabajar', 'Lo que guía cada proyecto') + [cards([
-        ('Sensibilidad estética', 'Cada proyecto tiene una identidad visual y emocional. La cuidamos desde el primer detalle.'),
-        ('Excelencia operativa', 'La belleza sin ejecución no existe. Cada idea se traduce en un proceso riguroso.'),
-        ('Presencia real', 'No delegamos lo importante. Estamos en cada fase del proyecto.')], SOFT)], bg=SOFT))
-    c.append(cta('¿Tienes un proyecto en mente?', 'Cuéntame en qué puedo acompañarte.', 'Contactar'))
-    return tpl('Quién es MissCapriccio', c)
+    h1 = heading('Carla Solà', 'h1', '#ffffff', 'left', SERIF, 64, 40, mb=0, anim='fadeInRight', css='selector{position:relative;z-index:2}')
+    ey = eyebrow('Fundadora', GOLD, 'left'); ey['settings']['custom_css'] = 'selector{position:relative;z-index:2}'
+    im = image('carla', None, False, css='selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover;object-position:center top}')
+    im['settings'].update({'_position': 'absolute', '_offset_x': px(0), '_offset_y': px(0)})
+    hero = C([im, ey, h1], False, content_width='full', flex_direction='column', flex_justify_content='flex-end', min_height=px(90, 'vh'), min_height_mobile=px(60, 'vh'), padding=pad(48), background_background='classic', background_color='#1a1a1a',
+             custom_css='selector{position:relative;overflow:hidden}selector::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.38);pointer-events:none;z-index:1}')
 
-# ------------------------------------------------------------------ header / footer (Theme Builder)
+    def stat(big, small, italic=True, size=32):
+        return col([heading(big, 'p', GOLD, 'center', SERIF, size, 26, italic, '300', mb=20, lh=1.2), heading(small, 'p', MUT, 'center', SANS, 9, 9, False, '300', 3, True, mb=0, lh=1.7)], 33.33, 0, flex_align_items='center')
+    body = section([eyebrow('Quién hay detrás', MUT), heading('“Una mirada estratégica, creativa y profundamente orientada al detalle.”', 'h2', BLACK, 'left', SERIF, 48, 32, lh=1.2, mb=24, anim='fadeInUp'), rule('left', GOLD, 60),
+                    *[text(x, MUT, 'left', SERIF, 17.6, 17, mb=32) for x in [
+                        'Carla Solà es la fundadora y alma creativa de MissCapriccio. Con más de 17 años de experiencia en el sector de la hospitalidad, la gestión de proyectos y la atención al cliente, ha desarrollado una visión única que combina sensibilidad estética, estrategia y excelencia operativa.',
+                        'A lo largo de su trayectoria, ha trabajado en la optimización de restaurantes, la gestión de espacios y la creación de experiencias personalizadas, entendiendo que cada detalle influye directamente en la percepción y el éxito de un proyecto.',
+                        'Su enfoque va más allá de la organización o la gestión: Carla concibe cada marca, espacio o evento como una experiencia global que debe emocionar, funcionar y perdurar en el recuerdo.',
+                        'Hoy, a través de MissCapriccio, canaliza su experiencia para acompañar a clientes y marcas en el desarrollo de proyectos únicos, aportando una mirada estratégica, creativa y profundamente orientada al detalle.']],
+                    row([stat('17+', 'Años de experiencia en lujo', False, 56), stat('Nacional e internacional', 'Presencia de marca'), stat('Cada detalle', 'Desde la idea hasta la ejecución')], 80, True, 'flex-start', padding=pad(96, 0, 0, 0))],
+                   top=128, width=900)
+    work = section([eyebrow('Forma de trabajar', GOLD, 'center'), heading('Lo que guía cada proyecto', 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), rule('center', GOLD, 40),
+                    row([col([heading(a, 'h3', BLACK, 'left', SERIF, 24, 22, mb=16), text(b, MUT, 'left', SERIF, 16, 16, mb=0)], 33.33, 0, padding=pad(24, 32),
+                             border_border='solid', border_color='rgba(184,160,106,.2)', border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '0', 'left': '0' if i == 0 else '1', 'isLinked': False})
+                         for i, (a, b) in enumerate([('Sensibilidad estética', 'Cada proyecto tiene una identidad visual y emocional. La cuidamos desde el primer detalle hasta el último.'), ('Excelencia operativa', 'La belleza sin ejecución no existe. Cada idea se traduce en un proceso riguroso y sin fisuras.'),
+                                                     ('Presencia real', 'No delegamos lo importante. Estamos en cada fase del proyecto, de principio a fin.')])], 0, align='stretch')], bg=SOFT, top=128, width=1200)
+    return tpl('Quién es MissCapriccio', [hero, body, work, band(['Cada marca, espacio o evento', 'debe emocionar, funcionar', 'y perdurar en el recuerdo.']), hablemos('¿Tienes un proyecto en mente?', 'Cuéntame en qué puedo acompañarte.', insta=False)])
+
+
+def journal():
+    return tpl('Capriccio Journal', [hero_c('journal-1', 'Capriccio Journal'),
+        quote_text('¿Por qué lo ha hecho la marca, qué estrategia hay detrás y qué podemos aprender de ello?', ['Capriccio Journal es el área editorial y de análisis de MissCapriccio: The Luxury Market Journal. Hoy tiene presencia principalmente en LinkedIn y se integrará progresivamente en la web como medio editorial propio.',
+                                                                                                           'No es simplemente un blog de noticias. Interpreta la actualidad desde una perspectiva empresarial y estratégica: analiza qué está pasando en el mercado del lujo y cómo las grandes marcas toman decisiones.']),
+        band(['No solo qué ha pasado.', 'Sino por qué, y qué podemos aprender.']),
+        incl_c('Categorías', 'Secciones editoriales', [('Luxury Market', 'Noticias y movimientos del mercado del lujo.'), ('Business Strategy', 'Estrategias comerciales, alianzas y movimientos empresariales.'), ('Brand Strategy', 'Posicionamiento de marcas, marketing y comunicación.'),
+                                                       ('International Expansion', 'Nuevos mercados y expansión internacional.'), ('Retail & Experiences', 'Retail, experiencias y cambios en el comportamiento del consumidor.'), ('Innovation & AI', 'Innovación y tecnología aplicada al lujo.')]),
+        lines2('Próximamente', 'Hacia una plataforma editorial completa', ['Artículos', 'Entrevistas', 'Análisis', 'Opinión', 'Rankings', 'Informes', 'Estudios de mercado', 'Casos de estrategia empresarial']),
+        gallery(['journal-1', 'journal-2', 'journal-3'], 480),
+        hablemos('Sigue el análisis del<br>mercado del lujo.', 'Capriccio Journal en LinkedIn.', 'Ir a LinkedIn', LI, True)])
+
+
+def bp():
+    return tpl('Capriccio Business Partner', [hero_c('bp-4', 'Capriccio Business Partner'),
+        quote_text('Lleva tu negocio a nuevos mercados sin haber de construir una estructura desde cero.', ['Capriccio Business Partner funciona como el brazo comercial de las empresas que quieren crecer en nuevos territorios sin asumir inicialmente el coste y la estructura de abrir una oficina propia.', 'No somos simplemente una agencia comercial: somos un partner externo de expansión territorial.']),
+        lines2('El camino tradicional', 'Una empresa de Girona quiere clientes en Madrid', ['Abrir una oficina', 'Contratar personal', 'Crear una estructura comercial', 'Asumir alquileres y costes fijos', 'Gestionar directamente el nuevo mercado']),
+        lines2('Con Capriccio Business Partner', 'La empresa externaliza la fase de expansión', ['Representación comercial', 'Prospección de clientes', 'Generación de oportunidades', 'Presentación de la empresa', 'Contacto con potenciales clientes', 'Networking y seguimiento comercial', 'Coordinación entre empresa y cliente', 'Apoyo en la implantación territorial'], False),
+        band(['Empresa → Capriccio Business Partner', '→ Nuevo mercado → Cliente']),
+        steps_c('Cómo trabajamos', 'De la estrategia a la implantación', [('Conocemos', 'Estudiamos la empresa, su producto y el mercado en el que quiere crecer.'), ('Estrategia', 'Definimos el territorio, el posicionamiento y las conexiones necesarias.'), ('Implantación', 'Activamos la presencia comercial: prospección, contactos y networking.'), ('Seguimiento', 'Acompañamos cada paso, de la oportunidad al cliente.')]),
+        lines2('Para quién', 'Marcas y empresas con proyección', ['Marcas de lujo emergentes', 'Marcas premium y diseñadores', 'Productos exclusivos', 'Empresas con una propuesta diferenciadora']),
+        gallery(['bp-1', 'bp-2', 'bp-3'], 480),
+        hablemos('Lleva tu negocio a<br>nuevos mercados.', 'Sin haber construido una estructura desde cero.', 'Hablar de expansión')])
+
+
+def studio():
+    return tpl('Capriccio Studio', [hero_c('studio-1', 'Capriccio Studio'),
+        quote_text('Una nueva generación de agencia de modelos donde el talento humano y la inteligencia artificial conviven.', ['Hybrid Model Agency: una agencia de modelaje híbrida especializada en la creación de perfiles para campañas publicitarias y comunicación de marcas.', 'Combina modelos reales y modelos generados mediante inteligencia artificial, para ofrecer a cada marca el perfil adecuado según el proyecto, el objetivo y el presupuesto.']),
+        incl_c('Dos formas de talento', 'Modelos reales · Modelos IA', [('Modelos reales', 'Perfiles profesionales seleccionados para campañas, editoriales, publicidad, redes sociales, catálogos, eventos y producciones audiovisuales.'),
+                                                                      ('Modelos generados con IA', 'Embajadores digitales creados mediante inteligencia artificial, para campañas y contenidos en los que no es necesaria la contratación de un modelo físico.'),
+                                                                      ('Producción híbrida', 'Campañas que combinan ambos formatos, con continuidad visual y una estructura de costes más flexible.')]),
+        band(['Talento humano e inteligencia artificial', 'para soluciones publicitarias más flexibles.']),
+        lines2('Modelo híbrido', 'El perfil adecuado según el proyecto', ['Campaña premium / producción física → Modelo real', 'Campaña digital / redes sociales / contenido recurrente → Modelo generado con IA', 'Campaña que combina ambos formatos → Producción híbrida']),
+        lines2('Con IA, las marcas disponen de', 'Más flexibilidad creativa', ['Producción de contenidos a medida', 'Diferentes escenarios y localizaciones', 'Continuidad visual', 'Creación de campañas digitales'], False),
+        gallery(['studio-1', 'studio-2', 'studio-3'], 480),
+        hablemos('Una nueva generación de<br>agencia de modelos.', 'Cuéntanos tu campaña.', 'Solicitar una campaña')])
+
+
+def proyectos():
+    head = section([eyebrow('Portfolio', MUT), heading('Proyectos', 'h1', BLACK, 'left', SERIF, 48, 34, lh=1.2, mb=16, anim='fadeInUp'), text('MissCapriccio no solo comunica servicios: ejecuta proyectos.', MUT, 'left', SERIF, 20, 18, mb=24), rule('left', GOLD, 60)], top=128, bottom=64, width=900)
+    cells = [('eventos', 'Eventos', 'eventos'), ('marcas', 'Marcas representadas', 'marcas'), ('studio-3', 'Campañas y modelos', 'studio'), ('evento-corporativo', 'Colaboraciones', 'misscapriccio'), ('bp-3', 'Proyectos comerciales', 'business-partner'), ('journal-1', 'Casos de éxito', 'journal')]
+    rows = [row([tile(i, t, '', P(s)) for i, t, s in cells[k:k + 3]], 2, mobile_col=True, align='stretch') for k in (0, 3)]
+    for r in rows:
+        for k in r['elements']: k['settings']['width'] = px(33.33, '%')
+    return tpl('Proyectos', [head, C(rows, False, content_width='full', flex_direction='column', flex_gap={'column': '2', 'row': '2', 'isLinked': True, 'unit': 'px', 'size': 2}), hablemos('¿Tienes un proyecto<br>en mente?', 'Cuéntanos en qué podemos acompañarte.')])
+
+
+def contacto():
+    fields = [{'custom_id': 'name', 'field_type': 'text', 'field_label': 'Nombre', 'required': 'true', 'width': '100', '_id': uid()},
+              {'custom_id': 'email', 'field_type': 'email', 'field_label': 'Email', 'required': 'true', 'width': '100', '_id': uid()},
+              {'custom_id': 'tipo', 'field_type': 'select', 'field_label': 'Soy', 'field_options': 'Empresa / marca\nCliente privado', 'width': '100', '_id': uid()},
+              {'custom_id': 'message', 'field_type': 'textarea', 'field_label': 'Mensaje', 'required': 'true', 'rows': 4, 'width': '100', '_id': uid()}]
+    form = W('form', {'form_name': 'Contacto', 'form_fields': fields, 'button_text': 'Enviar', 'button_align': 'center', 'submit_actions': ['email'], 'email_to': 'carla@misscapriccio.com', 'email_subject': 'Contacto web MissCapriccio',
+                      'show_labels': 'yes', 'label_color': MUT, 'field_text_color': BLACK, 'field_background_color': 'rgba(0,0,0,0)', 'field_border_color': 'rgba(184,160,106,.4)', 'field_border_width': {'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
+                      'button_background_color': GOLD, 'button_text_color': '#ffffff', 'button_border_radius': pad(0), 'button_text_padding': pad(19, 64), 'row_gap': px(48),
+                      **{k.replace('typography', 'button_typography'): v for k, v in typo(SANS, 10, '300', 4, True).items()}})
+    return tpl('Contacto', [section([eyebrow('Hablemos', MUT), heading('Cada gran experiencia empieza con una conversación.', 'h1', BLACK, 'left', SERIF, 48, 32, lh=1.2, mb=16, anim='fadeInUp'), text('Cuéntanos tu proyecto. Nos encargamos del resto.', MUT, 'left', SERIF, 20, 18, mb=16),
+                                    rule('left', GOLD, 60), form, heading('Instagram', 'p', MUT, 'center', SANS, 9, 9, False, '300', 3, True, url=IG, mb=0, lh=1.7)], top=160, bottom=128, width=700, gap=32)])
+
+# ------------------------------------------------------------------ cabecera / pie
 
 
 def header():
-    logo = heading('MissCapriccio', 'p', BLACK, 'left', SANS, 11, 11, False, '400', 4, True, url='/')
-    nav = W('nav-menu', {'layout': 'horizontal', 'align_items': 'end', 'menu': 'misscapriccio',
-                         'color_menu_item': MUTED, 'color_menu_item_hover': GOLD, 'color_menu_item_active': GOLD,
-                         'pointer': 'none', 'toggle': 'burger', 'full_width': 'stretch', 'dropdown': 'tablet',
-                         **{k.replace('typography', 'menu_typography'): v for k, v in typo(SANS, 9, '400', 2.5, True).items()}})
-    return tpl('MissCapriccio — Cabecera', [C([logo, nav], False, content_width='full', flex_direction='row', flex_justify_content='space-between', flex_align_items='center',
-                                              padding=pad(22, 48), padding_mobile=pad(16, 20), background_background='classic', background_color='#ffffff',
-                                              border_border='solid', border_color='rgba(184,160,106,.4)',
-                                              border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
-                                              sticky='top', sticky_on=['desktop', 'tablet', 'mobile'])], 'header')
+    logo = heading('MissCapriccio', 'p', BLACK, 'left', SANS, 10, 10, False, '300', 3.5, True, url='/', mb=0, lh=1.7)
+    nav = W('nav-menu', {'layout': 'horizontal', 'align_items': 'end', 'menu': 'misscapriccio', 'color_menu_item': BLACK, 'color_menu_item_hover': GOLD, 'color_menu_item_active': GOLD, 'pointer': 'none', 'toggle': 'burger', 'dropdown': 'tablet',
+                         'color_dropdown_item': MUT, 'color_dropdown_item_hover': GOLD, 'background_color_dropdown_item': '#ffffff',
+                         **{k.replace('typography', 'menu_typography'): v for k, v in typo(SANS, 10, '300', 3.5, True).items()}})
+    return tpl('MissCapriccio — Cabecera', [C([logo, nav], False, content_width='boxed', boxed_width=px(1280), flex_direction='row', flex_justify_content='space-between', flex_align_items='center', min_height=px(60),
+                                              padding=pad(0, 40), padding_mobile=pad(0, 20), background_background='classic', background_color='rgba(255,255,255,.92)',
+                                              border_border='solid', border_color='rgba(184,160,106,.2)', border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
+                                              sticky='top', sticky_on=['desktop', 'tablet', 'mobile'], custom_css='selector{backdrop-filter:blur(8px)}')], 'header')
 
 
 def footer():
-    left = col([eyebrow('MISSCAPRICCIO', MUTED), text('Luxury. Strategy. Connections.<br>Events · Private Assistance · Brand Representation<br>Business Development · Editorial · Talent', MUTED, 'left', SERIF, 18, 17)], 40)
-    mid = col([eyebrow('Ecosistema', GOLD, 'center'), ilist(['MissCapriccio', 'Capriccio Journal', 'Capriccio Business Partner', 'Capriccio Studio', 'Proyectos', 'Quién es'], False, False)], 30)
-    right = col([eyebrow('Contacto', GOLD, 'right'), heading('carla@misscapriccio.com', 'p', MUTED, 'right', SERIF, 18, 17, False, '400', url=MAIL), button('Instagram', IG, 'line', True, 'right')], 30)
-    bar = row([eyebrow('© 2025 MissCapriccio · Carla Solà', MUTED), heading('Diseñado con criterio.', 'p', MUTED, 'right', SERIF, 17, 16, True, mb=0)], 10, True, 'center', True,
-              flex_justify_content='space-between', padding=pad(24, 64, 0, 64), border_border='solid', border_color='rgba(184,160,106,.3)',
-              border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})
-    top = C([row([left, mid, right], 48, True, 'flex-start', True)], False, content_width='full', padding=pad(80, 64, 40, 64), padding_mobile=pad(56, 24, 24, 24),
-            border_border='solid', border_color='rgba(184,160,106,.5)', border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})
+    left = col([eyebrow('MISSCAPRICCIO', BLACK), text('Luxury. Strategy. Connections.<br>Events · Personal Assistance<br>Luxury Brand Manager', MUT, 'left', SERIF, 16, 16, mb=0)], 33.33)
+    mid = col([eyebrow('Servicios', GOLD, 'center'), ilist(['MissCapriccio', 'Organización de Eventos', 'Personal Assistance', 'Luxury Brand Manager', 'Capriccio Journal', 'Capriccio Business Partner', 'Capriccio Studio', 'Proyectos', 'Quién es MissCapriccio', 'Contacto'], False, False)], 33.33)
+    right = col([eyebrow('Contacto', GOLD, 'right'), heading('carla@misscapriccio.com', 'p', MUT, 'right', SERIF, 16, 16, False, '400', url=MAIL, mb=16), heading('Instagram', 'p', MUT, 'right', SANS, 9, 9, False, '300', 3, True, url=IG, mb=0, lh=1.7)], 33.33)
+    bar = row([eyebrow('© 2025 MissCapriccio · Carla Solà', MUT), heading('Diseñado con criterio.', 'p', MUT, 'right', SERIF, 16, 16, True, mb=0)], 10, True, 'center', True, flex_justify_content='space-between', padding=pad(24, 64),
+              border_border='solid', border_color='rgba(184,160,106,.3)', border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})
+    top = C([row([left, mid, right], 32, True, 'flex-start', True)], False, content_width='full', padding=pad(80, 64), padding_mobile=pad(56, 24), border_border='solid', border_color='rgba(184,160,106,.5)',
+            border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})
     return tpl('MissCapriccio — Pie', [top, bar], 'footer')
 
 
-PAGES = {'00-cabecera': header, '00-pie': footer, '01-inicio': home, '02-misscapriccio': miss, '03-capriccio-journal': journal,
-         '04-capriccio-business-partner': bp, '05-capriccio-studio': studio, '06-proyectos': proyectos, '07-contacto': contacto, '08-quien-es': carla}
+PAGES = {'00-cabecera': header, '00-pie': footer, '01-inicio': home, '02-misscapriccio': miss, '03-eventos': eventos, '04-personal-assistance': concierge, '05-luxury-brand-manager': marcas,
+         '06-capriccio-journal': journal, '07-capriccio-business-partner': bp, '08-capriccio-studio': studio, '09-proyectos': proyectos, '10-quien-es': carla, '11-contacto': contacto}
 
 
 def validate(node, path=''):
     if isinstance(node, dict):
         assert node.get('widgetType') != 'html', 'widget HTML prohibido en ' + path
-        for k, v in node.items():
-            validate(v, path + '/' + k)
+        for k, v in node.items(): validate(v, path + '/' + k)
     elif isinstance(node, list):
-        for i, v in enumerate(node):
-            validate(v, path + '[%d]' % i)
+        for i, v in enumerate(node): validate(v, path + '[%d]' % i)
 
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
+    for f in os.listdir(OUT): os.remove(os.path.join(OUT, f))
     for name, fn in PAGES.items():
-        t = fn()
-        validate(t)
-        with open(os.path.join(OUT, name + '.json'), 'w', encoding='utf-8') as f:
-            json.dump(t, f, ensure_ascii=False, indent=1)
-        n = json.dumps(t).count('"elType": "widget"')
-        print(name, '→', n, 'widgets')
+        t = fn(); validate(t)
+        with open(os.path.join(OUT, name + '.json'), 'w', encoding='utf-8') as f: json.dump(t, f, ensure_ascii=False, indent=1)
+        print(name, '→', json.dumps(t).count('"elType": "widget"'), 'widgets')
