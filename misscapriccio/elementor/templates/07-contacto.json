@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "effddee",
+   "id": "9620bf0",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -43,7 +43,7 @@
    },
    "elements": [
     {
-     "id": "988af3f",
+     "id": "4affdcd",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -82,7 +82,7 @@
      "elements": []
     },
     {
-     "id": "faf5549",
+     "id": "804c25d",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -122,7 +122,7 @@
      "elements": []
     },
     {
-     "id": "796f74a",
+     "id": "3d93fd4",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -148,7 +148,7 @@
      "elements": []
     },
     {
-     "id": "a842bc1",
+     "id": "c38084a",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -183,7 +183,7 @@
    "isInner": false
   },
   {
-   "id": "dfb85c0",
+   "id": "806c10b",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -222,7 +222,7 @@
    },
    "elements": [
     {
-     "id": "df2a8b7",
+     "id": "d3bf6d0",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -242,7 +242,7 @@
      },
      "elements": [
       {
-       "id": "b9f3635",
+       "id": "5a9196f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -283,7 +283,7 @@
        },
        "elements": [
         {
-         "id": "59b44e9",
+         "id": "5374090",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -322,7 +322,7 @@
          "elements": []
         },
         {
-         "id": "27e9e06",
+         "id": "4265bb3",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -359,7 +359,7 @@
          "elements": []
         },
         {
-         "id": "cca2a92",
+         "id": "e8f6e0b",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -370,7 +370,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "8c74fc1"
+            "_id": "8b5ab3e"
            },
            {
             "text": "Expansión comercial",
@@ -378,7 +378,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "8c5c715"
+            "_id": "6b44680"
            },
            {
             "text": "Organización de un evento",
@@ -386,7 +386,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "2188287"
+            "_id": "d58dcdb"
            },
            {
             "text": "Campaña publicitaria",
@@ -394,7 +394,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "057a40b"
+            "_id": "218e0b7"
            },
            {
             "text": "Incorporar mi marca al ecosistema",
@@ -402,7 +402,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "03a56cc"
+            "_id": "0f97704"
            }
           ],
           "view": "traditional",
@@ -448,7 +448,7 @@
          "elements": []
         },
         {
-         "id": "f88c422",
+         "id": "bd6b881",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -513,7 +513,7 @@
        "isInner": true
       },
       {
-       "id": "fc8e80b",
+       "id": "6bae4b5",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -554,7 +554,7 @@
        },
        "elements": [
         {
-         "id": "a651144",
+         "id": "e5cfedf",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -593,7 +593,7 @@
          "elements": []
         },
         {
-         "id": "1a4f44f",
+         "id": "754a09c",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -630,7 +630,7 @@
          "elements": []
         },
         {
-         "id": "23a5ef8",
+         "id": "e77ffe4",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -641,7 +641,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "86ce03f"
+            "_id": "a997f35"
            },
            {
             "text": "Organización de una experiencia",
@@ -649,7 +649,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "bfdefc1"
+            "_id": "9556585"
            },
            {
             "text": "Servicio privado",
@@ -657,7 +657,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "ef02090"
+            "_id": "d0a6ec1"
            }
           ],
           "view": "traditional",
@@ -703,7 +703,7 @@
          "elements": []
         },
         {
-         "id": "6f0e228",
+         "id": "844a703",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -771,7 +771,7 @@
      "isInner": true
     },
     {
-     "id": "31dec4f",
+     "id": "eaefc4d",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -807,7 +807,7 @@
      "elements": []
     },
     {
-     "id": "d37ee91",
+     "id": "e0cfab4",
      "elType": "widget",
      "widgetType": "button",
      "settings": {

@@ -239,10 +239,17 @@ def home():
     eco_intro = section([eyebrow('Una sola visión', GOLD, 'center'), heading('El lujo como ecosistema', 'h2', BLACK, 'center', SERIF, 46, 32, anim='fadeInUp', mb=20),
                          text('No entendemos el lujo únicamente como un producto. Lo entendemos como mercado, experiencia, posicionamiento, relaciones, estrategia y acceso. Cuatro áreas que no son negocios independientes, sino cuatro piezas de un mismo ecosistema.', MUTED, 'center', SERIF, 22, 19)],
                         width=720, align='center')
-    conn = section([eyebrow('MissCapriccio connects', GOLD, 'center'), heading('Conectamos', 'h2', '#ffffff', 'center', SERIF, 46, 32, mb=24)] +
-                   [heading(t, 'p', '#ffffff', 'center', SERIF, 38, 24, anim='fadeIn', mb=10) for t in
-                    ['Marcas ↔ Clientes', 'Empresas ↔ Mercados', 'Talento ↔ Marcas', 'Información ↔ Estrategia', 'Oportunidades ↔ Personas']],
-                   bg=BLACK, align='center')
+    def pair(l, r):
+        return row([col([heading(l, 'p', BLACK, 'right', SERIF, 36, 26, mb=0, lh=1.1)], 42, 0),
+                    col([rule('center', GOLD, 40)], 16, 0, flex_justify_content='center'),
+                    col([heading(r, 'p', GOLD, 'left', SANS, 10, 9, False, '400', 3.5, True, mb=0, lh=1.7)], 42, 0)],
+                   16, False, 'center', False, padding=pad(30, 8, 30, 8), border_border='solid', border_color='rgba(184,160,106,.45)',
+                   border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
+                   flex_justify_content='center')
+    pairs = [pair(a, b) for a, b in [('Marcas', 'Clientes'), ('Empresas', 'Mercados'), ('Talento', 'Marcas'), ('Información', 'Estrategia'), ('Oportunidades', 'Personas')]]
+    pairs[0]['settings'].update({'border_width': {'unit': 'px', 'top': '1', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False}})
+    conn = section([eyebrow('MissCapriccio connects', GOLD, 'center'), heading('Conectamos', 'h2', BLACK, 'center', SERIF, 46, 32, anim='fadeInUp', mb=0), rule()] + pairs,
+                   bg=SOFT, width=760, align='stretch', gap=0)
     eco = []
     for n, (t, k, d, u) in enumerate([('MissCapriccio', 'Eventos · Asistencia privada · Representación', 'Creamos experiencias y representamos marcas.', 'misscapriccio/'),
                                       ('Capriccio Journal', 'Noticias · Análisis · Estrategia', 'Analizamos el mercado y las estrategias que lo transforman.', 'journal/'),
