@@ -1,0 +1,877 @@
+{
+ "version": "0.4",
+ "title": "Contacto",
+ "type": "page",
+ "content": [
+  {
+   "id": "effddee",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 860,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "0",
+     "row": "0",
+     "isLinked": true,
+     "unit": "px",
+     "size": 0
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "88",
+     "right": "24",
+     "bottom": "64",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "60",
+     "right": "20",
+     "bottom": "60",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#ffffff"
+   },
+   "elements": [
+    {
+     "id": "988af3f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Contacto",
+      "header_size": "p",
+      "title_color": "#b8a06a",
+      "align": "center",
+      "typography_typography": "custom",
+      "typography_font_family": "Montserrat",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 9,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 3.5,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.7,
+       "sizes": []
+      },
+      "_margin": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "8",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "faf5549",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Hablemos",
+      "header_size": "h1",
+      "title_color": "#0a0a0a",
+      "align": "center",
+      "typography_typography": "custom",
+      "typography_font_family": "Cormorant Garamond",
+      "typography_font_weight": "300",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 64,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 40,
+       "sizes": []
+      },
+      "typography_font_style": "italic",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.15,
+       "sizes": []
+      },
+      "_animation": "fadeInUp",
+      "_margin": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "796f74a",
+     "elType": "widget",
+     "widgetType": "divider",
+     "settings": {
+      "style": "solid",
+      "weight": {
+       "unit": "px",
+       "size": 1,
+       "sizes": []
+      },
+      "color": "#b8a06a",
+      "width": {
+       "unit": "px",
+       "size": 60,
+       "sizes": []
+      },
+      "align": "center",
+      "gap": {
+       "unit": "px",
+       "size": 14,
+       "sizes": []
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "a842bc1",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Dos vías principales de entrada.",
+      "header_size": "p",
+      "title_color": "#888880",
+      "align": "center",
+      "typography_typography": "custom",
+      "typography_font_family": "Cormorant Garamond",
+      "typography_font_weight": "300",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_font_style": "italic",
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.5,
+       "sizes": []
+      },
+      "_animation": "fadeInUp"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "dfb85c0",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "boxed_width": {
+     "unit": "px",
+     "size": 1120,
+     "sizes": []
+    },
+    "flex_direction": "column",
+    "flex_gap": {
+     "column": "36",
+     "row": "36",
+     "isLinked": true,
+     "unit": "px",
+     "size": 36
+    },
+    "flex_align_items": "stretch",
+    "padding": {
+     "unit": "px",
+     "top": "96",
+     "right": "24",
+     "bottom": "96",
+     "left": "24",
+     "isLinked": false
+    },
+    "padding_mobile": {
+     "unit": "px",
+     "top": "60",
+     "right": "20",
+     "bottom": "60",
+     "left": "20",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#ffffff"
+   },
+   "elements": [
+    {
+     "id": "df2a8b7",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "column": "2",
+       "row": "2",
+       "isLinked": true,
+       "unit": "px",
+       "size": 2
+      },
+      "flex_wrap": "wrap",
+      "flex_align_items": "stretch",
+      "background_background": "classic",
+      "background_color": "rgba(184,160,106,.35)"
+     },
+     "elements": [
+      {
+       "id": "b9f3635",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 50,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "unit": "px",
+         "size": 0
+        },
+        "background_background": "classic",
+        "background_color": "#fff",
+        "padding": {
+         "unit": "px",
+         "top": "48",
+         "right": "40",
+         "bottom": "48",
+         "left": "40",
+         "isLinked": false
+        },
+        "_element_id": "empresa"
+       },
+       "elements": [
+        {
+         "id": "59b44e9",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Soy una empresa / marca",
+          "header_size": "h3",
+          "title_color": "#0a0a0a",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Cormorant Garamond",
+          "typography_font_weight": "300",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 26,
+           "sizes": []
+          },
+          "typography_font_style": "italic",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "_margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "10",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "27e9e06",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "Quiero:",
+          "text_color": "#55554f",
+          "align": "left",
+          "_margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_weight": "300",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.7,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "cca2a92",
+         "elType": "widget",
+         "widgetType": "icon-list",
+         "settings": {
+          "icon_list": [
+           {
+            "text": "Representación",
+            "selected_icon": {
+             "value": "fas fa-minus",
+             "library": "fa-solid"
+            },
+            "_id": "8c74fc1"
+           },
+           {
+            "text": "Expansión comercial",
+            "selected_icon": {
+             "value": "fas fa-minus",
+             "library": "fa-solid"
+            },
+            "_id": "8c5c715"
+           },
+           {
+            "text": "Organización de un evento",
+            "selected_icon": {
+             "value": "fas fa-minus",
+             "library": "fa-solid"
+            },
+            "_id": "2188287"
+           },
+           {
+            "text": "Campaña publicitaria",
+            "selected_icon": {
+             "value": "fas fa-minus",
+             "library": "fa-solid"
+            },
+            "_id": "057a40b"
+           },
+           {
+            "text": "Incorporar mi marca al ecosistema",
+            "selected_icon": {
+             "value": "fas fa-minus",
+             "library": "fa-solid"
+            },
+            "_id": "03a56cc"
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#b8a06a",
+          "icon_size": {
+           "unit": "px",
+           "size": 8,
+           "sizes": []
+          },
+          "text_color": "#55554f",
+          "text_indent": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "space_between": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "divider": "yes",
+          "divider_style": "solid",
+          "divider_weight": {
+           "unit": "px",
+           "size": 1,
+           "sizes": []
+          },
+          "divider_color": "rgba(184,160,106,.35)",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_weight": "300",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.4,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "f88c422",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Escribir como empresa",
+          "link": {
+           "url": "mailto:carla@misscapriccio.com?subject=Empresa%20/%20marca",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "align": "left",
+          "background_color": "#0a0a0a",
+          "button_text_color": "#fff",
+          "hover_color": "#fff",
+          "button_background_hover_color": "#b8a06a",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#0a0a0a",
+          "hover_border_color": "#b8a06a",
+          "border_radius": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "16",
+           "right": "38",
+           "bottom": "16",
+           "left": "38",
+           "isLinked": false
+          },
+          "button_hover_animation": null,
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 3,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "fc8e80b",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 50,
+         "sizes": []
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "unit": "px",
+         "size": 0
+        },
+        "background_background": "classic",
+        "background_color": "#fff",
+        "padding": {
+         "unit": "px",
+         "top": "48",
+         "right": "40",
+         "bottom": "48",
+         "left": "40",
+         "isLinked": false
+        },
+        "_element_id": "privado"
+       },
+       "elements": [
+        {
+         "id": "a651144",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Soy cliente privado",
+          "header_size": "h3",
+          "title_color": "#0a0a0a",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Cormorant Garamond",
+          "typography_font_weight": "300",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 26,
+           "sizes": []
+          },
+          "typography_font_style": "italic",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.15,
+           "sizes": []
+          },
+          "_margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "10",
+           "left": "0",
+           "isLinked": false
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "1a4f44f",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "Quiero:",
+          "text_color": "#55554f",
+          "align": "left",
+          "_margin": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "14",
+           "left": "0",
+           "isLinked": false
+          },
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_weight": "300",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.7,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "23a5ef8",
+         "elType": "widget",
+         "widgetType": "icon-list",
+         "settings": {
+          "icon_list": [
+           {
+            "text": "Asistencia personal",
+            "selected_icon": {
+             "value": "fas fa-minus",
+             "library": "fa-solid"
+            },
+            "_id": "86ce03f"
+           },
+           {
+            "text": "Organización de una experiencia",
+            "selected_icon": {
+             "value": "fas fa-minus",
+             "library": "fa-solid"
+            },
+            "_id": "bfdefc1"
+           },
+           {
+            "text": "Servicio privado",
+            "selected_icon": {
+             "value": "fas fa-minus",
+             "library": "fa-solid"
+            },
+            "_id": "ef02090"
+           }
+          ],
+          "view": "traditional",
+          "icon_color": "#b8a06a",
+          "icon_size": {
+           "unit": "px",
+           "size": 8,
+           "sizes": []
+          },
+          "text_color": "#55554f",
+          "text_indent": {
+           "unit": "px",
+           "size": 14,
+           "sizes": []
+          },
+          "space_between": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "divider": "yes",
+          "divider_style": "solid",
+          "divider_weight": {
+           "unit": "px",
+           "size": 1,
+           "sizes": []
+          },
+          "divider_color": "rgba(184,160,106,.35)",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_weight": "300",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 13,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 0.4,
+           "sizes": []
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "6f0e228",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Escribir como cliente privado",
+          "link": {
+           "url": "mailto:carla@misscapriccio.com?subject=Cliente%20privado",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "align": "left",
+          "background_color": "#0a0a0a",
+          "button_text_color": "#fff",
+          "hover_color": "#fff",
+          "button_background_hover_color": "#b8a06a",
+          "border_border": "solid",
+          "border_width": {
+           "unit": "px",
+           "top": "1",
+           "right": "1",
+           "bottom": "1",
+           "left": "1",
+           "isLinked": true
+          },
+          "border_color": "#0a0a0a",
+          "hover_border_color": "#b8a06a",
+          "border_radius": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "text_padding": {
+           "unit": "px",
+           "top": "16",
+           "right": "38",
+           "bottom": "16",
+           "left": "38",
+           "isLinked": false
+          },
+          "button_hover_animation": null,
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_weight": "400",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 10,
+           "sizes": []
+          },
+          "typography_letter_spacing": {
+           "unit": "px",
+           "size": 3,
+           "sizes": []
+          },
+          "typography_text_transform": "uppercase"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "31dec4f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "carla@misscapriccio.com",
+      "header_size": "p",
+      "title_color": "#888880",
+      "align": "center",
+      "typography_typography": "custom",
+      "typography_font_family": "Cormorant Garamond",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 24,
+       "sizes": []
+      },
+      "typography_font_size_mobile": {
+       "unit": "px",
+       "size": 20,
+       "sizes": []
+      },
+      "typography_line_height": {
+       "unit": "em",
+       "size": 1.15,
+       "sizes": []
+      },
+      "link": {
+       "url": "mailto:carla@misscapriccio.com",
+       "is_external": "",
+       "nofollow": "",
+       "custom_attributes": ""
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "d37ee91",
+     "elType": "widget",
+     "widgetType": "button",
+     "settings": {
+      "text": "Instagram",
+      "link": {
+       "url": "https://www.instagram.com/misscapriccio?igsh=ZHJmcHNia3RqdXhn",
+       "is_external": "on",
+       "nofollow": "",
+       "custom_attributes": ""
+      },
+      "align": "center",
+      "background_color": "rgba(0,0,0,0)",
+      "button_text_color": "#0a0a0a",
+      "hover_color": "#fff",
+      "button_background_hover_color": "#0a0a0a",
+      "border_border": "solid",
+      "border_width": {
+       "unit": "px",
+       "top": "1",
+       "right": "1",
+       "bottom": "1",
+       "left": "1",
+       "isLinked": true
+      },
+      "border_color": "#0a0a0a",
+      "hover_border_color": "#0a0a0a",
+      "border_radius": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "text_padding": {
+       "unit": "px",
+       "top": "16",
+       "right": "38",
+       "bottom": "16",
+       "left": "38",
+       "isLinked": false
+      },
+      "button_hover_animation": null,
+      "typography_typography": "custom",
+      "typography_font_family": "Montserrat",
+      "typography_font_weight": "400",
+      "typography_font_size": {
+       "unit": "px",
+       "size": 10,
+       "sizes": []
+      },
+      "typography_letter_spacing": {
+       "unit": "px",
+       "size": 3,
+       "sizes": []
+      },
+      "typography_text_transform": "uppercase"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": [],
+ "metadata": []
+}
