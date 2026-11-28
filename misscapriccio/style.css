@@ -93,9 +93,9 @@ a.path:hover{background:var(--soft)}.path.gold{background:#0a0a0a;color:#fff}.pa
 .btn:hover{background:var(--gold);border-color:var(--gold)}
 .btn.line{background:transparent;color:var(--black)}.btn.line:hover{background:var(--black);color:#fff}
 .btn.gold{background:var(--gold);border-color:var(--gold)}.btn.gold:hover{background:#fff;color:var(--black)}
-.cta{padding:110px 24px;text-align:center;background:var(--soft)}
+.cta{padding:110px 24px;text-align:center;background:#0a0a0a}
 .cta h2{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.9rem,3.6vw,3rem);max-width:720px;margin:14px auto 12px;line-height:1.2}
-.cta .serif{margin-bottom:32px}
+.cta .serif{margin-bottom:32px;color:#c9c6bd}.cta h2{color:#fff}
 /* footer */
 footer{border-top:.5px solid rgba(184,160,106,.5)}
 .fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:48px;padding:80px 64px}

@@ -193,9 +193,9 @@ def cards(items, bg='#ffffff'):
 
 
 def cta(h, p, label, url='%s' % MAIL, ext=False):
-    return section([eyebrow('Hablemos', GOLD, 'center'), heading(h, 'h2', BLACK, 'center', SERIF, 46, 30, anim='fadeInUp', mb=12),
-                    text(p, MUTED, 'center', SERIF, 20, 18, mb=28), button(label, url, 'dark', ext, 'center')],
-                   bg=SOFT, top=110, width=760, align='center')
+    return section([eyebrow('Hablemos', GOLD, 'center'), heading(h, 'h2', '#ffffff', 'center', SERIF, 46, 30, anim='fadeInUp', mb=12),
+                    text(p, '#c9c6bd', 'center', SERIF, 20, 18, mb=28), button(label, url, 'gold', ext, 'center')],
+                   bg=BLACK, top=110, width=760, align='center')
 
 
 def gallery(names, h=420):

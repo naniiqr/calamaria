@@ -992,7 +992,7 @@
      "isLinked": false
     },
     "background_background": "classic",
-    "background_color": "#f5f3ef"
+    "background_color": "#0a0a0a"
    },
    "elements": [
     {
@@ -1041,7 +1041,7 @@
      "settings": {
       "title": "¿Tienes un proyecto en mente?",
       "header_size": "h2",
-      "title_color": "#0a0a0a",
+      "title_color": "#ffffff",
       "align": "center",
       "typography_typography": "custom",
       "typography_font_family": "Cormorant Garamond",
@@ -1080,7 +1080,7 @@
      "widgetType": "text-editor",
      "settings": {
       "editor": "Cuéntame en qué puedo acompañarte.",
-      "text_color": "#888880",
+      "text_color": "#c9c6bd",
       "align": "center",
       "_margin": {
        "unit": "px",
@@ -1124,10 +1124,10 @@
        "custom_attributes": ""
       },
       "align": "center",
-      "background_color": "#0a0a0a",
+      "background_color": "#b8a06a",
       "button_text_color": "#fff",
-      "hover_color": "#fff",
-      "button_background_hover_color": "#b8a06a",
+      "hover_color": "#0a0a0a",
+      "button_background_hover_color": "#fff",
       "border_border": "solid",
       "border_width": {
        "unit": "px",
@@ -1137,8 +1137,8 @@
        "left": "1",
        "isLinked": true
       },
-      "border_color": "#0a0a0a",
-      "hover_border_color": "#b8a06a",
+      "border_color": "#b8a06a",
+      "hover_border_color": "#fff",
       "border_radius": {
        "unit": "px",
        "top": "0",
