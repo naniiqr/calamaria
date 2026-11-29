@@ -339,6 +339,15 @@
    "isInner": false
   }
  ],
- "page_settings": [],
- "metadata": []
+ "page_settings": {
+  "post_title": "Contacto"
+ },
+ "metadata": {
+  "_yoast_wpseo_focuskw": "contacto MissCapriccio",
+  "_yoast_wpseo_title": "Contacto | MissCapriccio, eventos y marcas de lujo",
+  "_yoast_wpseo_metadesc": "Cuéntanos tu proyecto: eventos, representación de marcas, expansión comercial, campañas o asistencia personal privada. Nos encargamos del resto.",
+  "rank_math_focus_keyword": "contacto MissCapriccio",
+  "rank_math_title": "Contacto | MissCapriccio, eventos y marcas de lujo",
+  "rank_math_description": "Cuéntanos tu proyecto: eventos, representación de marcas, expansión comercial, campañas o asistencia personal privada. Nos encargamos del resto."
+ }
 }

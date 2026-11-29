@@ -8,6 +8,7 @@ usando `selector`. Efectos de entrada: animaciones nativas de Elementor (_animat
 Uso:  python3 build_elementor.py     -> escribe los .json en ./templates
 """
 import json, os, random
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from seo import SEO
 
 BASE = 'https://naniiqr.github.io/calamaria/misscapriccio/img/'   # al importar, el cliente sustituye por la Mediateca

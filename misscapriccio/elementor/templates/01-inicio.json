@@ -3931,6 +3931,15 @@
    "isInner": false
   }
  ],
- "page_settings": [],
- "metadata": []
+ "page_settings": {
+  "post_title": "Inicio"
+ },
+ "metadata": {
+  "_yoast_wpseo_focuskw": "ecosistema del lujo",
+  "_yoast_wpseo_title": "MissCapriccio | Ecosistema del lujo, estrategia y conexiones",
+  "_yoast_wpseo_metadesc": "Plataforma que conecta marcas, empresas, talento y oportunidades en el mercado del lujo: eventos, asistencia privada, representación, Journal y Studio.",
+  "rank_math_focus_keyword": "ecosistema del lujo",
+  "rank_math_title": "MissCapriccio | Ecosistema del lujo, estrategia y conexiones",
+  "rank_math_description": "Plataforma que conecta marcas, empresas, talento y oportunidades en el mercado del lujo: eventos, asistencia privada, representación, Journal y Studio."
+ }
 }

@@ -2357,6 +2357,15 @@
    "isInner": false
   }
  ],
- "page_settings": [],
- "metadata": []
+ "page_settings": {
+  "post_title": "Personal Assistance"
+ },
+ "metadata": {
+  "_yoast_wpseo_focuskw": "asistencia personal privada",
+  "_yoast_wpseo_title": "Asistencia personal privada y concierge | MissCapriccio",
+  "_yoast_wpseo_metadesc": "Reservas exclusivas, agenda, viajes y experiencias privadas gestionados con discreción y eficacia. Convertimos lo complejo en sencillo.",
+  "rank_math_focus_keyword": "asistencia personal privada",
+  "rank_math_title": "Asistencia personal privada y concierge | MissCapriccio",
+  "rank_math_description": "Reservas exclusivas, agenda, viajes y experiencias privadas gestionados con discreción y eficacia. Convertimos lo complejo en sencillo."
+ }
 }
