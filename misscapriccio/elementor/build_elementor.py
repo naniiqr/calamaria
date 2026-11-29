@@ -8,6 +8,7 @@ usando `selector`. Efectos de entrada: animaciones nativas de Elementor (_animat
 Uso:  python3 build_elementor.py     -> escribe los .json en ./templates
 """
 import json, os, random
+from seo import SEO
 
 BASE = 'https://naniiqr.github.io/calamaria/misscapriccio/img/'   # al importar, el cliente sustituye por la Mediateca
 MAIL = 'mailto:carla@misscapriccio.com'
@@ -535,5 +536,10 @@ if __name__ == '__main__':
     for f in os.listdir(OUT): os.remove(os.path.join(OUT, f))
     for name, fn in PAGES.items():
         t = fn(); validate(t)
+        if name in SEO:
+            nm, slug, kw, mt, md = SEO[name]
+            t['page_settings'] = {'post_title': nm}
+            t['metadata'] = {'_yoast_wpseo_focuskw': kw, '_yoast_wpseo_title': mt, '_yoast_wpseo_metadesc': md,
+                             'rank_math_focus_keyword': kw, 'rank_math_title': mt, 'rank_math_description': md}
         with open(os.path.join(OUT, name + '.json'), 'w', encoding='utf-8') as f: json.dump(t, f, ensure_ascii=False, indent=1)
         print(name, '→', json.dumps(t).count('"elType": "widget"'), 'widgets')
