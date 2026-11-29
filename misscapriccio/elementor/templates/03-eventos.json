@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "bd0561e",
+   "id": "65dc9f5",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -45,7 +45,7 @@
    },
    "elements": [
     {
-     "id": "211c70c",
+     "id": "3f63af8",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -88,7 +88,7 @@
    "isInner": false
   },
   {
-   "id": "7f1b103",
+   "id": "2a96fb1",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -127,7 +127,7 @@
    },
    "elements": [
     {
-     "id": "df1582b",
+     "id": "14a0f9e",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -152,74 +152,6 @@
       }
      },
      "elements": [
-      {
-       "id": "65dc9f5",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "width": {
-         "unit": "%",
-         "size": 50,
-         "sizes": []
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "flex_gap": {
-         "column": "0",
-         "row": "0",
-         "isLinked": true,
-         "unit": "px",
-         "size": 0
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        }
-       },
-       "elements": [
-        {
-         "id": "3f63af8",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "“Creamos eventos que no solo se viven, se recuerdan.”",
-          "header_size": "p",
-          "title_color": "#b8a06a",
-          "align": "left",
-          "typography_typography": "custom",
-          "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "300",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 38,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 30,
-           "sizes": []
-          },
-          "typography_font_style": "italic",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "_animation": "fadeInUp"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
       {
        "id": "eab477d",
        "elType": "container",
@@ -255,6 +187,74 @@
        "elements": [
         {
          "id": "6415479",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "“Creamos eventos que no solo se viven, se recuerdan.”",
+          "header_size": "p",
+          "title_color": "#b8a06a",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Cormorant Garamond",
+          "typography_font_weight": "300",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 38,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_style": "italic",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "_animation": "fadeInUp"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7f1b103",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 50,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "unit": "px",
+         "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "df1582b",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -301,7 +301,7 @@
    "isInner": false
   },
   {
-   "id": "f52ddf5",
+   "id": "26a2c0b",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -340,7 +340,7 @@
    },
    "elements": [
     {
-     "id": "5bd86d4",
+     "id": "e25a760",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -380,7 +380,7 @@
      "elements": []
     },
     {
-     "id": "aec6f02",
+     "id": "616499c",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -419,7 +419,7 @@
      "elements": []
     },
     {
-     "id": "e25a760",
+     "id": "f52ddf5",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -445,7 +445,7 @@
      "elements": []
     },
     {
-     "id": "616499c",
+     "id": "3b1287f",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -471,7 +471,7 @@
      },
      "elements": [
       {
-       "id": "66d2287",
+       "id": "4720771",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -522,7 +522,7 @@
        },
        "elements": [
         {
-         "id": "14a0f9e",
+         "id": "72fdf20",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -560,7 +560,7 @@
          "elements": []
         },
         {
-         "id": "2a96fb1",
+         "id": "66d2287",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -600,7 +600,7 @@
          "elements": []
         },
         {
-         "id": "72fdf20",
+         "id": "8ca8181",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -641,7 +641,7 @@
        "isInner": true
       },
       {
-       "id": "230d977",
+       "id": "6e36aab",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -692,7 +692,7 @@
        },
        "elements": [
         {
-         "id": "8ca8181",
+         "id": "e225715",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -730,7 +730,7 @@
          "elements": []
         },
         {
-         "id": "4720771",
+         "id": "230d977",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -770,7 +770,7 @@
          "elements": []
         },
         {
-         "id": "e225715",
+         "id": "d1bc52d",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -811,7 +811,7 @@
        "isInner": true
       },
       {
-       "id": "8cdb305",
+       "id": "b4d66a3",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -862,7 +862,7 @@
        },
        "elements": [
         {
-         "id": "d1bc52d",
+         "id": "dd2e160",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -900,7 +900,7 @@
          "elements": []
         },
         {
-         "id": "6e36aab",
+         "id": "8cdb305",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -940,7 +940,7 @@
          "elements": []
         },
         {
-         "id": "dd2e160",
+         "id": "47469a4",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -981,7 +981,7 @@
        "isInner": true
       },
       {
-       "id": "fc891b4",
+       "id": "aec6f02",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1032,7 +1032,7 @@
        },
        "elements": [
         {
-         "id": "47469a4",
+         "id": "6a50df4",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1070,7 +1070,7 @@
          "elements": []
         },
         {
-         "id": "b4d66a3",
+         "id": "fc891b4",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1110,7 +1110,7 @@
          "elements": []
         },
         {
-         "id": "6a50df4",
+         "id": "5bd86d4",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1157,7 +1157,7 @@
    "isInner": false
   },
   {
-   "id": "2d1c9af",
+   "id": "3b61867",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1196,7 +1196,7 @@
    },
    "elements": [
     {
-     "id": "3b1287f",
+     "id": "153e7c2",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1222,7 +1222,7 @@
      "elements": []
     },
     {
-     "id": "26a2c0b",
+     "id": "2d1c9af",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1254,7 +1254,7 @@
      "elements": []
     },
     {
-     "id": "153e7c2",
+     "id": "26bb7db",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1283,7 +1283,7 @@
    "isInner": false
   },
   {
-   "id": "83f73f1",
+   "id": "9e1a8ef",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1322,7 +1322,7 @@
    },
    "elements": [
     {
-     "id": "2020362",
+     "id": "dbf4a8b",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1361,7 +1361,7 @@
      "elements": []
     },
     {
-     "id": "b0c4312",
+     "id": "83f73f1",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1401,7 +1401,7 @@
      "elements": []
     },
     {
-     "id": "dbf4a8b",
+     "id": "f341e07",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1427,7 +1427,7 @@
      "elements": []
     },
     {
-     "id": "519088f",
+     "id": "2020362",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1453,7 +1453,7 @@
      },
      "elements": [
       {
-       "id": "a8948c8",
+       "id": "0316909",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1504,7 +1504,7 @@
        },
        "elements": [
         {
-         "id": "26bb7db",
+         "id": "a8948c8",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1542,7 +1542,7 @@
          "elements": []
         },
         {
-         "id": "3b61867",
+         "id": "3bbbe9e",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1583,7 +1583,7 @@
        "isInner": true
       },
       {
-       "id": "7c26847",
+       "id": "96d0cc5",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1634,7 +1634,7 @@
        },
        "elements": [
         {
-         "id": "3bbbe9e",
+         "id": "7c26847",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1672,7 +1672,7 @@
          "elements": []
         },
         {
-         "id": "0316909",
+         "id": "d4c28c2",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1713,7 +1713,7 @@
        "isInner": true
       },
       {
-       "id": "2eae05c",
+       "id": "482c9cb",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1764,7 +1764,7 @@
        },
        "elements": [
         {
-         "id": "d4c28c2",
+         "id": "2eae05c",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1802,7 +1802,7 @@
          "elements": []
         },
         {
-         "id": "96d0cc5",
+         "id": "43435cc",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1846,7 +1846,7 @@
      "isInner": true
     },
     {
-     "id": "f3fe39c",
+     "id": "b0c4312",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1872,7 +1872,7 @@
      },
      "elements": [
       {
-       "id": "010c475",
+       "id": "6b4013e",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1923,7 +1923,7 @@
        },
        "elements": [
         {
-         "id": "43435cc",
+         "id": "010c475",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1961,7 +1961,7 @@
          "elements": []
         },
         {
-         "id": "482c9cb",
+         "id": "254b0c4",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2002,7 +2002,7 @@
        "isInner": true
       },
       {
-       "id": "88daf40",
+       "id": "9c1caaf",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2053,7 +2053,7 @@
        },
        "elements": [
         {
-         "id": "254b0c4",
+         "id": "88daf40",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2091,7 +2091,7 @@
          "elements": []
         },
         {
-         "id": "6b4013e",
+         "id": "5e8766e",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2132,7 +2132,7 @@
        "isInner": true
       },
       {
-       "id": "90fbbd1",
+       "id": "f3fe39c",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2183,7 +2183,7 @@
        },
        "elements": [
         {
-         "id": "5e8766e",
+         "id": "90fbbd1",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2221,7 +2221,7 @@
          "elements": []
         },
         {
-         "id": "9c1caaf",
+         "id": "519088f",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2268,7 +2268,7 @@
    "isInner": false
   },
   {
-   "id": "ad1b72d",
+   "id": "0dd27a6",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -2294,7 +2294,7 @@
    },
    "elements": [
     {
-     "id": "f341e07",
+     "id": "a7abe1c",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2352,7 +2352,7 @@
      "isInner": true
     },
     {
-     "id": "9e1a8ef",
+     "id": "ad1b72d",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2410,7 +2410,7 @@
      "isInner": true
     },
     {
-     "id": "a7abe1c",
+     "id": "bd62888",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2471,7 +2471,7 @@
    "isInner": true
   },
   {
-   "id": "f3aed0b",
+   "id": "ae3a2b7",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -2510,7 +2510,7 @@
    },
    "elements": [
     {
-     "id": "bd62888",
+     "id": "74e69a5",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2549,7 +2549,7 @@
      "elements": []
     },
     {
-     "id": "0dd27a6",
+     "id": "e647cb8",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -2575,7 +2575,7 @@
      "elements": []
     },
     {
-     "id": "74e69a5",
+     "id": "def8833",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2615,7 +2615,7 @@
      "elements": []
     },
     {
-     "id": "e647cb8",
+     "id": "c7ac149",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -2653,13 +2653,13 @@
      "elements": []
     },
     {
-     "id": "def8833",
+     "id": "f3aed0b",
      "elType": "widget",
      "widgetType": "button",
      "settings": {
       "text": "Contactar",
       "link": {
-       "url": "/contacto/",
+       "url": "https://websfigueres.com/misscapriccio/contacto-misscapriccio/",
        "is_external": "",
        "nofollow": "",
        "custom_attributes": ""
@@ -2715,7 +2715,7 @@
      "elements": []
     },
     {
-     "id": "c7ac149",
+     "id": "dfe0189",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {

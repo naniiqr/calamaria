@@ -259,7 +259,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "d23f082"
+            "_id": "d23f082",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/experiencias-de-lujo-a-medida/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Organización de Eventos",
@@ -267,7 +273,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "892f902"
+            "_id": "892f902",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/organizacion-de-eventos-exclusivos/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Personal Assistance",
@@ -275,7 +287,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "1818e81"
+            "_id": "1818e81",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/asistente-personal-privado/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Luxury Brand Manager",
@@ -283,7 +301,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "5d9dc9f"
+            "_id": "5d9dc9f",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/representacion-de-marcas-de-lujo/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Capriccio Journal",
@@ -291,7 +315,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "9531985"
+            "_id": "9531985",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/noticias-del-sector-del-lujo/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Capriccio Business Partner",
@@ -299,7 +329,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "0ed9047"
+            "_id": "0ed9047",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/agente-comercial-externo/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Capriccio Studio",
@@ -307,7 +343,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "e8e25d9"
+            "_id": "e8e25d9",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/modelos-generados-con-ia/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Proyectos",
@@ -315,7 +357,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "81e74ef"
+            "_id": "81e74ef",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/portfolio-de-eventos-de-lujo/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Quién es MissCapriccio",
@@ -323,7 +371,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "36f675c"
+            "_id": "36f675c",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/carla-sola/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            },
            {
             "text": "Contacto",
@@ -331,7 +385,13 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "099950d"
+            "_id": "099950d",
+            "link": {
+             "url": "https://websfigueres.com/misscapriccio/contacto-misscapriccio/",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            }
            }
           ],
           "view": "traditional",

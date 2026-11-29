@@ -9,7 +9,7 @@ Uso:  python3 build_elementor.py     -> escribe los .json en ./templates
 """
 import json, os, random
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from seo import SEO
+from seo import SEO, SITE
 
 BASE = 'https://naniiqr.github.io/calamaria/misscapriccio/img/'   # al importar, el cliente sustituye por la Mediateca
 MAIL = 'mailto:carla@misscapriccio.com'
@@ -123,7 +123,7 @@ def image(name, ratio_h=None, gray=False, align='center', css=None, anim=None, a
 
 
 def ilist(items, inline=False, divider=True):
-    s = {'icon_list': [{'text': t, 'selected_icon': {'value': 'fas fa-minus', 'library': 'fa-solid'}, '_id': uid()} for t in items],
+    s = {'icon_list': [dict({'text': (t[0] if isinstance(t, tuple) else t), 'selected_icon': {'value': 'fas fa-minus', 'library': 'fa-solid'}, '_id': uid()}, **({'link': link(t[1])} if isinstance(t, tuple) else {})) for t in items],
          'view': 'inline' if inline else 'traditional', 'icon_color': GOLD, 'icon_size': px(8), 'text_color': MUTED,
          'text_indent': px(14), 'space_between': px(0)}
     if divider:
@@ -275,8 +275,14 @@ def tpl(title, content, kind='page'):
     return {'version': '0.4', 'title': title, 'type': kind, 'content': content, 'page_settings': [], 'metadata': []}
 
 
+LOGICAL = {'misscapriccio': '02-misscapriccio', 'eventos': '03-eventos', 'concierge': '04-personal-assistance', 'marcas': '05-luxury-brand-manager', 'journal': '06-capriccio-journal',
+           'business-partner': '07-capriccio-business-partner', 'studio': '08-capriccio-studio', 'proyectos': '09-proyectos', 'carla': '10-quien-es', 'contacto': '11-contacto'}
+HOME = SITE + '/'
+
+
 def P(slug):
-    return '/%s/' % slug
+    """URL absoluta de una página; el slug es la keyword de su ficha SEO."""
+    return '%s/%s/' % (SITE, SEO[LOGICAL[slug]][1])
 
 
 def hero_c(img, title, vh=70):
@@ -322,7 +328,8 @@ def lines2(eb, title, items, soft=True):
                    bg=SOFT if soft else '#ffffff', top=128, width=1100)
 
 
-def hablemos(h, p, label='Contactar', url='/contacto/', ext=False, insta=True):
+def hablemos(h, p, label='Contactar', url=None, ext=False, insta=True):
+    url = url or P('contacto')
     kids = [eyebrow('Hablemos', GOLD, 'center'), rule('center', GOLD, 40), heading(h, 'h2', BLACK, 'center', SERIF, 48, 40, anim='fadeInUp', mb=24, lh=1.2),
             text(p, MUT, 'center', SERIF, 16, 16, mb=32), button(label, url, 'gold', ext, 'center')]
     if insta:
@@ -331,7 +338,7 @@ def hablemos(h, p, label='Contactar', url='/contacto/', ext=False, insta=True):
 
 
 def final_black(h='¿Hablamos?', label='Contacto'):
-    return section([heading(h, 'h2', '#ffffff', 'center', SERIF, 48, 36, mb=32), button(label, '/contacto/', 'gold', False, 'center')], bg=BLACK, top=96, width=800, align='center')
+    return section([heading(h, 'h2', '#ffffff', 'center', SERIF, 48, 36, mb=32), button(label, P('contacto'), 'gold', False, 'center')], bg=BLACK, top=96, width=800, align='center')
 
 
 def home_tile(img, title, sub, slug):
@@ -340,8 +347,8 @@ def home_tile(img, title, sub, slug):
 
 def contact_paths():
     return section([eyebrow('Contacto', GOLD, 'center'), heading('Dos vías de entrada', 'h2', BLACK, 'center', SERIF, 48, 36, anim='fadeInUp', mb=24), rule('center', GOLD, 40),
-                    row([card([heading('Soy una empresa / marca', 'h3', BLACK, 'left', SERIF, 30, 26, mb=16), text('Representación · Expansión comercial · Organización de un evento · Campaña publicitaria · Incorporar mi marca al ecosistema', MUT, 'left', SERIF, 16, 16)], 50, SOFT, 48, 40, True),
-                         card([heading('Soy cliente privado', 'h3', BLACK, 'left', SERIF, 30, 26, mb=16), text('Asistencia personal · Organización de una experiencia · Servicio privado', MUT, 'left', SERIF, 16, 16)], 50, SOFT, 48, 40, True)], 0, align='stretch')],
+                    row([card([heading('Soy una empresa / marca', 'h3', BLACK, 'left', SERIF, 30, 26, mb=16), text('Representación · Expansión comercial · Organización de un evento · Campaña publicitaria · Incorporar mi marca al ecosistema', MUT, 'left', SERIF, 16, 16), button('Contactar →', P('contacto'), 'line')], 50, SOFT, 48, 40, True),
+                         card([heading('Soy cliente privado', 'h3', BLACK, 'left', SERIF, 30, 26, mb=16), text('Asistencia personal · Organización de una experiencia · Servicio privado', MUT, 'left', SERIF, 16, 16), button('Contactar →', P('contacto'), 'line')], 50, SOFT, 48, 40, True)], 0, align='stretch')],
                    bg=SOFT, top=128, width=1000)
 
 # ------------------------------------------------------------------ páginas
@@ -511,7 +518,7 @@ def contacto():
 
 def header():
     """Cabecera (Theme Builder): logo + widget Menú de Pro totalmente configurado. Solo hay que asignar el menú 'MissCapriccio'."""
-    logo = heading('MissCapriccio', 'p', BLACK, 'left', SANS, 10, 10, False, '300', 3.5, True, url='/', mb=0, lh=1.7)
+    logo = heading('MissCapriccio', 'p', BLACK, 'left', SANS, 10, 10, False, '300', 3.5, True, url=HOME, mb=0, lh=1.7)
     nav_typo = {k.replace('typography', 'menu_typography'): v for k, v in typo(SANS, 10, '300', 3.5, True).items()}
     drop_typo = {k.replace('typography', 'dropdown_typography'): v for k, v in typo(SERIF, 16.8, '300', 0, False, False, 1.4).items()}
     nav = W('nav-menu', {
@@ -543,7 +550,7 @@ def header():
 
 def footer():
     left = col([eyebrow('MISSCAPRICCIO', BLACK), text('Luxury. Strategy. Connections.<br>Events · Personal Assistance<br>Luxury Brand Manager', MUT, 'left', SERIF, 16, 16, mb=0)], 33.33)
-    mid = col([eyebrow('Servicios', GOLD, 'center'), ilist(['MissCapriccio', 'Organización de Eventos', 'Personal Assistance', 'Luxury Brand Manager', 'Capriccio Journal', 'Capriccio Business Partner', 'Capriccio Studio', 'Proyectos', 'Quién es MissCapriccio', 'Contacto'], False, False)], 33.33)
+    mid = col([eyebrow('Servicios', GOLD, 'center'), ilist([('MissCapriccio', P('misscapriccio')), ('Organización de Eventos', P('eventos')), ('Personal Assistance', P('concierge')), ('Luxury Brand Manager', P('marcas')), ('Capriccio Journal', P('journal')), ('Capriccio Business Partner', P('business-partner')), ('Capriccio Studio', P('studio')), ('Proyectos', P('proyectos')), ('Quién es MissCapriccio', P('carla')), ('Contacto', P('contacto'))], False, False)], 33.33)
     right = col([eyebrow('Contacto', GOLD, 'right'), heading('carla@misscapriccio.com', 'p', MUT, 'right', SERIF, 16, 16, False, '400', url=MAIL, mb=16), heading('Instagram', 'p', MUT, 'right', SANS, 9, 9, False, '300', 3, True, url=IG, mb=0, lh=1.7)], 33.33)
     bar = row([eyebrow('© 2025 MissCapriccio · Carla Solà', MUT), heading('Diseñado con criterio.', 'p', MUT, 'right', SERIF, 16, 16, True, mb=0)], 10, True, 'center', True, flex_justify_content='space-between', padding=pad(24, 64),
               border_border='solid', border_color='rgba(184,160,106,.3)', border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})

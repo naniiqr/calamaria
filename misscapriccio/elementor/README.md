@@ -39,3 +39,11 @@ contenedores con relleno 0 explícito (Elementor pone 10 px por defecto) y filas
 1. **Menú de WordPress listo:** `menu-misscapriccio.xml` → Herramientas → Importar → WordPress. Crea el menú «MissCapriccio» (slug `misscapriccio`) con «Servicios» (submenú: MissCapriccio, Organización de Eventos, Personal Assistance, Luxury Brand Manager, Capriccio Journal, Capriccio Business Partner, Capriccio Studio), Proyectos, Quién es MissCapriccio y Contacto. Los enlaces son relativos (`/eventos/`…). Si prefieres crearlo a mano, usa esa misma estructura y el nombre «MissCapriccio».
 2. **Cabecera:** `templates/00-cabecera.json` (Theme Builder → Cabecera, condición «Todo el sitio»). El widget **Menú** de Pro ya trae todo configurado: horizontal, alineado a la derecha, Montserrat 10 px / 300 / mayúsculas / 3,5 px de espaciado, color negro con dorado al pasar el ratón, indicador chevron en «Servicios», desplegable blanco con borde dorado, hamburguesa a partir del móvil (<768 px), cabecera fija con desenfoque.
 3. Si el widget no encuentra el menú, en el panel del widget elige «Menú» → MissCapriccio (una sola vez).
+
+## Enlaces = keywords (slugs)
+El slug de cada página es su keyword SEO (minúsculas, sin tildes, con guiones) y **todos los enlaces internos** (mosaicos, botones, pie, cabecera y menú) apuntan a esas URLs absolutas.
+URL base actual: `https://websfigueres.com/misscapriccio` (definida en `seo.py` → `SITE`). Si cambia el dominio: Elementor → Herramientas → Reemplazar URL (o cambia `SITE` y ejecuta
+`python3 build_elementor.py && python3 build_wp_import.py`).
+
+Importación recomendada: 1) `paginas-misscapriccio.xml` (crea las 11 páginas con slug, título y SEO ya puestos), 2) `menu-misscapriccio.xml`, 3) cabecera y pie, 4) en cada página abrir con Elementor e insertar su plantilla JSON.
+La portada (`agencia-de-eventos-de-lujo`) se fija en Ajustes → Lectura → «Una página estática»; su URL pública es la raíz del sitio.

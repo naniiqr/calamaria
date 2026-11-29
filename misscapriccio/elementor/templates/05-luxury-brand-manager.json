@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "bd87a86",
+   "id": "7a86f7a",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -45,7 +45,7 @@
    },
    "elements": [
     {
-     "id": "57b6fb7",
+     "id": "43c71b9",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -88,7 +88,7 @@
    "isInner": false
   },
   {
-   "id": "842e7fc",
+   "id": "3488f87",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -127,7 +127,7 @@
    },
    "elements": [
     {
-     "id": "29540a6",
+     "id": "05e999f",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -152,74 +152,6 @@
       }
      },
      "elements": [
-      {
-       "id": "7a86f7a",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "width": {
-         "unit": "%",
-         "size": 50,
-         "sizes": []
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "flex_gap": {
-         "column": "0",
-         "row": "0",
-         "isLinked": true,
-         "unit": "px",
-         "size": 0
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        }
-       },
-       "elements": [
-        {
-         "id": "43c71b9",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "“Más que representar, construimos valor y proyección a largo plazo.”",
-          "header_size": "p",
-          "title_color": "#b8a06a",
-          "align": "left",
-          "typography_typography": "custom",
-          "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "300",
-          "typography_font_size": {
-           "unit": "px",
-           "size": 38,
-           "sizes": []
-          },
-          "typography_font_size_mobile": {
-           "unit": "px",
-           "size": 30,
-           "sizes": []
-          },
-          "typography_font_style": "italic",
-          "typography_line_height": {
-           "unit": "em",
-           "size": 1.2,
-           "sizes": []
-          },
-          "_animation": "fadeInUp"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
       {
        "id": "b12aa1f",
        "elType": "container",
@@ -255,6 +187,74 @@
        "elements": [
         {
          "id": "d42fddb",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "“Más que representar, construimos valor y proyección a largo plazo.”",
+          "header_size": "p",
+          "title_color": "#b8a06a",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Cormorant Garamond",
+          "typography_font_weight": "300",
+          "typography_font_size": {
+           "unit": "px",
+           "size": 38,
+           "sizes": []
+          },
+          "typography_font_size_mobile": {
+           "unit": "px",
+           "size": 30,
+           "sizes": []
+          },
+          "typography_font_style": "italic",
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.2,
+           "sizes": []
+          },
+          "_animation": "fadeInUp"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "842e7fc",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 50,
+         "sizes": []
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "flex_gap": {
+         "column": "0",
+         "row": "0",
+         "isLinked": true,
+         "unit": "px",
+         "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "29540a6",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -301,7 +301,7 @@
    "isInner": false
   },
   {
-   "id": "42d8720",
+   "id": "5de0099",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -340,7 +340,7 @@
    },
    "elements": [
     {
-     "id": "dd02de9",
+     "id": "b239f3c",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -380,7 +380,7 @@
      "elements": []
     },
     {
-     "id": "174c77a",
+     "id": "d86f40f",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -419,7 +419,7 @@
      "elements": []
     },
     {
-     "id": "b239f3c",
+     "id": "42d8720",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -445,7 +445,7 @@
      "elements": []
     },
     {
-     "id": "d86f40f",
+     "id": "84b5a81",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -471,7 +471,7 @@
      },
      "elements": [
       {
-       "id": "f3b7a50",
+       "id": "5c9bcf3",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -522,7 +522,7 @@
        },
        "elements": [
         {
-         "id": "05e999f",
+         "id": "f373ca5",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -560,7 +560,7 @@
          "elements": []
         },
         {
-         "id": "3488f87",
+         "id": "f3b7a50",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -600,7 +600,7 @@
          "elements": []
         },
         {
-         "id": "f373ca5",
+         "id": "873be07",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -641,7 +641,7 @@
        "isInner": true
       },
       {
-       "id": "b0a844e",
+       "id": "ea05754",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -692,7 +692,7 @@
        },
        "elements": [
         {
-         "id": "873be07",
+         "id": "2587be6",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -730,7 +730,7 @@
          "elements": []
         },
         {
-         "id": "5c9bcf3",
+         "id": "b0a844e",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -770,7 +770,7 @@
          "elements": []
         },
         {
-         "id": "2587be6",
+         "id": "8b0d590",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -811,7 +811,7 @@
        "isInner": true
       },
       {
-       "id": "c215a82",
+       "id": "4c4f9b0",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -862,7 +862,7 @@
        },
        "elements": [
         {
-         "id": "8b0d590",
+         "id": "06ec41a",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -900,7 +900,7 @@
          "elements": []
         },
         {
-         "id": "ea05754",
+         "id": "c215a82",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -940,7 +940,7 @@
          "elements": []
         },
         {
-         "id": "06ec41a",
+         "id": "87322e2",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -981,7 +981,7 @@
        "isInner": true
       },
       {
-       "id": "a49636a",
+       "id": "174c77a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1032,7 +1032,7 @@
        },
        "elements": [
         {
-         "id": "87322e2",
+         "id": "fa7f0ea",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1070,7 +1070,7 @@
          "elements": []
         },
         {
-         "id": "4c4f9b0",
+         "id": "a49636a",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1110,7 +1110,7 @@
          "elements": []
         },
         {
-         "id": "fa7f0ea",
+         "id": "dd02de9",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1157,7 +1157,7 @@
    "isInner": false
   },
   {
-   "id": "2ac3444",
+   "id": "c59db91",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1196,7 +1196,7 @@
    },
    "elements": [
     {
-     "id": "84b5a81",
+     "id": "e883a1d",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1222,7 +1222,7 @@
      "elements": []
     },
     {
-     "id": "5de0099",
+     "id": "2ac3444",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1254,7 +1254,7 @@
      "elements": []
     },
     {
-     "id": "e883a1d",
+     "id": "5b0ee76",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1283,7 +1283,7 @@
    "isInner": false
   },
   {
-   "id": "3a0b996",
+   "id": "8483f8b",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1322,7 +1322,7 @@
    },
    "elements": [
     {
-     "id": "6693403",
+     "id": "cda6c6f",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1361,7 +1361,7 @@
      "elements": []
     },
     {
-     "id": "bd68516",
+     "id": "3a0b996",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1401,7 +1401,7 @@
      "elements": []
     },
     {
-     "id": "cda6c6f",
+     "id": "332dd33",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1427,7 +1427,7 @@
      "elements": []
     },
     {
-     "id": "3d4882a",
+     "id": "6693403",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1453,7 +1453,7 @@
      },
      "elements": [
       {
-       "id": "3908f22",
+       "id": "8aa4248",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1504,7 +1504,7 @@
        },
        "elements": [
         {
-         "id": "5b0ee76",
+         "id": "3908f22",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1542,7 +1542,7 @@
          "elements": []
         },
         {
-         "id": "c59db91",
+         "id": "8857f9a",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1583,7 +1583,7 @@
        "isInner": true
       },
       {
-       "id": "c770242",
+       "id": "5464ecc",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1634,7 +1634,7 @@
        },
        "elements": [
         {
-         "id": "8857f9a",
+         "id": "c770242",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1672,7 +1672,7 @@
          "elements": []
         },
         {
-         "id": "8aa4248",
+         "id": "80b0c08",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1713,7 +1713,7 @@
        "isInner": true
       },
       {
-       "id": "a2eddbb",
+       "id": "9cfc865",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1764,7 +1764,7 @@
        },
        "elements": [
         {
-         "id": "80b0c08",
+         "id": "a2eddbb",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1802,7 +1802,7 @@
          "elements": []
         },
         {
-         "id": "5464ecc",
+         "id": "3919424",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1846,7 +1846,7 @@
      "isInner": true
     },
     {
-     "id": "d17e449",
+     "id": "bd68516",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1872,7 +1872,7 @@
      },
      "elements": [
       {
-       "id": "cfbf336",
+       "id": "fc241d0",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1923,7 +1923,7 @@
        },
        "elements": [
         {
-         "id": "3919424",
+         "id": "cfbf336",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1961,7 +1961,7 @@
          "elements": []
         },
         {
-         "id": "9cfc865",
+         "id": "c9d488b",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2002,7 +2002,7 @@
        "isInner": true
       },
       {
-       "id": "c2216b0",
+       "id": "31f5170",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2053,7 +2053,7 @@
        },
        "elements": [
         {
-         "id": "c9d488b",
+         "id": "c2216b0",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2091,7 +2091,7 @@
          "elements": []
         },
         {
-         "id": "fc241d0",
+         "id": "da45e18",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2132,7 +2132,7 @@
        "isInner": true
       },
       {
-       "id": "ce5b2a9",
+       "id": "d17e449",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2183,7 +2183,7 @@
        },
        "elements": [
         {
-         "id": "da45e18",
+         "id": "ce5b2a9",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2221,7 +2221,7 @@
          "elements": []
         },
         {
-         "id": "31f5170",
+         "id": "3d4882a",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2268,7 +2268,7 @@
    "isInner": false
   },
   {
-   "id": "5b06258",
+   "id": "076b3e3",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -2294,7 +2294,7 @@
    },
    "elements": [
     {
-     "id": "332dd33",
+     "id": "7e26f36",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2352,7 +2352,7 @@
      "isInner": true
     },
     {
-     "id": "8483f8b",
+     "id": "5b06258",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2410,7 +2410,7 @@
      "isInner": true
     },
     {
-     "id": "7e26f36",
+     "id": "bb2313f",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2471,7 +2471,7 @@
    "isInner": true
   },
   {
-   "id": "fd56a92",
+   "id": "ca44eb8",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -2510,7 +2510,7 @@
    },
    "elements": [
     {
-     "id": "bb2313f",
+     "id": "fd56a92",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2549,13 +2549,13 @@
      "elements": []
     },
     {
-     "id": "076b3e3",
+     "id": "0726e25",
      "elType": "widget",
      "widgetType": "button",
      "settings": {
       "text": "Contacto",
       "link": {
-       "url": "/contacto/",
+       "url": "https://websfigueres.com/misscapriccio/contacto-misscapriccio/",
        "is_external": "",
        "nofollow": "",
        "custom_attributes": ""
