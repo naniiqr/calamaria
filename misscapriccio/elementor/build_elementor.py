@@ -223,7 +223,37 @@ def tile(name, title, sub, url):
 MUT = MUTED
 
 
+SAND = '#ece6d9'
+CYCLE = ['#ffffff', SOFT, SAND]
+
+
+def recolor(content):
+    """Reparte blanco / beige / arena entre las secciones para que dos contiguas nunca coincidan (negro y bandas de imagen se respetan)."""
+    def kind(e):
+        st = e['settings']
+        if st.get('background_background') != 'classic': return 'img'
+        c = st.get('background_color')
+        return 'dark' if c == BLACK else 'img' if c == '#1a1a1a' else 'flex'
+    kinds = [kind(e) for e in content]
+    prev, k = None, 0
+    for n, e in enumerate(content):
+        if kinds[n] != 'flex':
+            prev = None if kinds[n] == 'img' else 'dark'
+            continue
+        last = all(x != 'flex' for x in kinds[n + 1:])
+        for _ in range(3):
+            col = CYCLE[k % 3]; k += 1
+            if col != prev and not (last and col == '#ffffff'): break
+        e['settings']['background_color'] = col
+        prev = col
+    return content
+
+
+RECOLOR = {'MissCapriccio — Inicio', 'MissCapriccio', 'Capriccio Journal', 'Capriccio Business Partner', 'Capriccio Studio', 'Proyectos'}
+
+
 def tpl(title, content, kind='page'):
+    if title in RECOLOR: content = recolor(content)
     return {'version': '0.4', 'title': title, 'type': kind, 'content': content, 'page_settings': [], 'metadata': []}
 
 

@@ -16,3 +16,4 @@
 .cr .b{font-family:Montserrat,sans-serif;font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:#b8a06a;font-weight:400;text-align:left}
 @media(max-width:560px){.cr{grid-template-columns:1fr 36px 1fr;gap:12px;padding:24px 0}.cr .b{letter-spacing:.2em;font-size:9px}}
 @media(min-width:768px){.tall{height:520px!important}}
+.bg-sand{background-color:#ece6d9}
