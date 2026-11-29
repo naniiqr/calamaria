@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "1f52526",
+   "id": "3f665ed",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -43,7 +43,7 @@
    },
    "elements": [
     {
-     "id": "3672d6a",
+     "id": "ceaf491",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -82,7 +82,7 @@
      "elements": []
     },
     {
-     "id": "ab6286c",
+     "id": "7a60968",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -122,7 +122,7 @@
      "elements": []
     },
     {
-     "id": "4d82fea",
+     "id": "81fc069",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -160,7 +160,7 @@
      "elements": []
     },
     {
-     "id": "c8b007e",
+     "id": "f10637c",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -189,7 +189,7 @@
    "isInner": false
   },
   {
-   "id": "7cbd1f5",
+   "id": "231b3e1",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -212,7 +212,7 @@
    },
    "elements": [
     {
-     "id": "40cbacd",
+     "id": "4274a3e",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -238,7 +238,7 @@
      },
      "elements": [
       {
-       "id": "2789d05",
+       "id": "85f1115",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -287,53 +287,45 @@
          "left": "28",
          "isLinked": true
         },
+        "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}selector .elementor-heading-title a{color:#fff;transition:color .4s}selector:hover .elementor-heading-title a{color:#b8a06a}",
         "background_background": "classic",
         "background_color": "#1a1a1a",
-        "custom_css": "selector{position:relative;overflow:hidden}selector::before{content:\"\";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.65));pointer-events:none;z-index:1}selector>.elementor-widget:not(:first-child){position:relative;z-index:2}selector:hover img{filter:none}selector:hover .elementor-heading-title a{color:#b8a06a}"
+        "background_image": {
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/eventos.jpg",
+         "id": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(0,0,0,0)",
+        "background_overlay_color_b": "rgba(0,0,0,.65)",
+        "background_overlay_gradient_type": "linear",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        },
+        "background_overlay_color_stop": {
+         "unit": "%",
+         "size": 30,
+         "sizes": []
+        },
+        "background_overlay_color_b_stop": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "background_overlay_opacity": {
+         "unit": "px",
+         "size": 1,
+         "sizes": []
+        }
        },
        "elements": [
         {
-         "id": "e5a3863",
-         "elType": "widget",
-         "widgetType": "image",
-         "settings": {
-          "image": {
-           "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/eventos.jpg",
-           "id": "",
-           "alt": "",
-           "source": "library"
-          },
-          "image_size": "full",
-          "align": "center",
-          "_element_width": "initial",
-          "_element_custom_width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 448,
-           "sizes": []
-          },
-          "object_fit": "cover",
-          "custom_css": "selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector:hover img{transform:scale(1.03)}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}",
-          "_position": "absolute",
-          "_offset_x": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "_offset_y": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          }
-         },
-         "elements": []
-        },
-        {
-         "id": "c6e50df",
+         "id": "b2fff17",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -374,7 +366,7 @@
            "nofollow": "",
            "custom_attributes": ""
           },
-          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}selector a{color:#fff;transition:color .4s}selector a:hover{color:#b8a06a}"
+          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
          },
          "elements": []
         }
@@ -382,7 +374,7 @@
        "isInner": true
       },
       {
-       "id": "a4b9a9c",
+       "id": "e040015",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -431,53 +423,45 @@
          "left": "28",
          "isLinked": true
         },
+        "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}selector .elementor-heading-title a{color:#fff;transition:color .4s}selector:hover .elementor-heading-title a{color:#b8a06a}",
         "background_background": "classic",
         "background_color": "#1a1a1a",
-        "custom_css": "selector{position:relative;overflow:hidden}selector::before{content:\"\";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.65));pointer-events:none;z-index:1}selector>.elementor-widget:not(:first-child){position:relative;z-index:2}selector:hover img{filter:none}selector:hover .elementor-heading-title a{color:#b8a06a}"
+        "background_image": {
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marcas.jpg",
+         "id": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(0,0,0,0)",
+        "background_overlay_color_b": "rgba(0,0,0,.65)",
+        "background_overlay_gradient_type": "linear",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        },
+        "background_overlay_color_stop": {
+         "unit": "%",
+         "size": 30,
+         "sizes": []
+        },
+        "background_overlay_color_b_stop": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "background_overlay_opacity": {
+         "unit": "px",
+         "size": 1,
+         "sizes": []
+        }
        },
        "elements": [
         {
-         "id": "f083608",
-         "elType": "widget",
-         "widgetType": "image",
-         "settings": {
-          "image": {
-           "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marcas.jpg",
-           "id": "",
-           "alt": "",
-           "source": "library"
-          },
-          "image_size": "full",
-          "align": "center",
-          "_element_width": "initial",
-          "_element_custom_width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 448,
-           "sizes": []
-          },
-          "object_fit": "cover",
-          "custom_css": "selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector:hover img{transform:scale(1.03)}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}",
-          "_position": "absolute",
-          "_offset_x": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "_offset_y": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          }
-         },
-         "elements": []
-        },
-        {
-         "id": "b753a1e",
+         "id": "e064a11",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -518,7 +502,7 @@
            "nofollow": "",
            "custom_attributes": ""
           },
-          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}selector a{color:#fff;transition:color .4s}selector a:hover{color:#b8a06a}"
+          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
          },
          "elements": []
         }
@@ -526,7 +510,7 @@
        "isInner": true
       },
       {
-       "id": "249a458",
+       "id": "ed84e91",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -575,53 +559,45 @@
          "left": "28",
          "isLinked": true
         },
+        "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}selector .elementor-heading-title a{color:#fff;transition:color .4s}selector:hover .elementor-heading-title a{color:#b8a06a}",
         "background_background": "classic",
         "background_color": "#1a1a1a",
-        "custom_css": "selector{position:relative;overflow:hidden}selector::before{content:\"\";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.65));pointer-events:none;z-index:1}selector>.elementor-widget:not(:first-child){position:relative;z-index:2}selector:hover img{filter:none}selector:hover .elementor-heading-title a{color:#b8a06a}"
+        "background_image": {
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/studio-3.jpg",
+         "id": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(0,0,0,0)",
+        "background_overlay_color_b": "rgba(0,0,0,.65)",
+        "background_overlay_gradient_type": "linear",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        },
+        "background_overlay_color_stop": {
+         "unit": "%",
+         "size": 30,
+         "sizes": []
+        },
+        "background_overlay_color_b_stop": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "background_overlay_opacity": {
+         "unit": "px",
+         "size": 1,
+         "sizes": []
+        }
        },
        "elements": [
         {
-         "id": "a906922",
-         "elType": "widget",
-         "widgetType": "image",
-         "settings": {
-          "image": {
-           "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/studio-3.jpg",
-           "id": "",
-           "alt": "",
-           "source": "library"
-          },
-          "image_size": "full",
-          "align": "center",
-          "_element_width": "initial",
-          "_element_custom_width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 448,
-           "sizes": []
-          },
-          "object_fit": "cover",
-          "custom_css": "selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector:hover img{transform:scale(1.03)}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}",
-          "_position": "absolute",
-          "_offset_x": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "_offset_y": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          }
-         },
-         "elements": []
-        },
-        {
-         "id": "5dbe302",
+         "id": "f132bf2",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -662,7 +638,7 @@
            "nofollow": "",
            "custom_attributes": ""
           },
-          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}selector a{color:#fff;transition:color .4s}selector a:hover{color:#b8a06a}"
+          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
          },
          "elements": []
         }
@@ -673,7 +649,7 @@
      "isInner": true
     },
     {
-     "id": "e28af60",
+     "id": "729135b",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -699,7 +675,7 @@
      },
      "elements": [
       {
-       "id": "f7b103d",
+       "id": "8f3c4be",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -748,53 +724,45 @@
          "left": "28",
          "isLinked": true
         },
+        "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}selector .elementor-heading-title a{color:#fff;transition:color .4s}selector:hover .elementor-heading-title a{color:#b8a06a}",
         "background_background": "classic",
         "background_color": "#1a1a1a",
-        "custom_css": "selector{position:relative;overflow:hidden}selector::before{content:\"\";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.65));pointer-events:none;z-index:1}selector>.elementor-widget:not(:first-child){position:relative;z-index:2}selector:hover img{filter:none}selector:hover .elementor-heading-title a{color:#b8a06a}"
+        "background_image": {
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/evento-corporativo.jpg",
+         "id": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(0,0,0,0)",
+        "background_overlay_color_b": "rgba(0,0,0,.65)",
+        "background_overlay_gradient_type": "linear",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        },
+        "background_overlay_color_stop": {
+         "unit": "%",
+         "size": 30,
+         "sizes": []
+        },
+        "background_overlay_color_b_stop": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "background_overlay_opacity": {
+         "unit": "px",
+         "size": 1,
+         "sizes": []
+        }
        },
        "elements": [
         {
-         "id": "e201552",
-         "elType": "widget",
-         "widgetType": "image",
-         "settings": {
-          "image": {
-           "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/evento-corporativo.jpg",
-           "id": "",
-           "alt": "",
-           "source": "library"
-          },
-          "image_size": "full",
-          "align": "center",
-          "_element_width": "initial",
-          "_element_custom_width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 448,
-           "sizes": []
-          },
-          "object_fit": "cover",
-          "custom_css": "selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector:hover img{transform:scale(1.03)}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}",
-          "_position": "absolute",
-          "_offset_x": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "_offset_y": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          }
-         },
-         "elements": []
-        },
-        {
-         "id": "23231e1",
+         "id": "ec3b960",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -835,7 +803,7 @@
            "nofollow": "",
            "custom_attributes": ""
           },
-          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}selector a{color:#fff;transition:color .4s}selector a:hover{color:#b8a06a}"
+          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
          },
          "elements": []
         }
@@ -843,7 +811,7 @@
        "isInner": true
       },
       {
-       "id": "bf268ea",
+       "id": "f179f2d",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -892,53 +860,45 @@
          "left": "28",
          "isLinked": true
         },
+        "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}selector .elementor-heading-title a{color:#fff;transition:color .4s}selector:hover .elementor-heading-title a{color:#b8a06a}",
         "background_background": "classic",
         "background_color": "#1a1a1a",
-        "custom_css": "selector{position:relative;overflow:hidden}selector::before{content:\"\";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.65));pointer-events:none;z-index:1}selector>.elementor-widget:not(:first-child){position:relative;z-index:2}selector:hover img{filter:none}selector:hover .elementor-heading-title a{color:#b8a06a}"
+        "background_image": {
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-3.jpg",
+         "id": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(0,0,0,0)",
+        "background_overlay_color_b": "rgba(0,0,0,.65)",
+        "background_overlay_gradient_type": "linear",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        },
+        "background_overlay_color_stop": {
+         "unit": "%",
+         "size": 30,
+         "sizes": []
+        },
+        "background_overlay_color_b_stop": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "background_overlay_opacity": {
+         "unit": "px",
+         "size": 1,
+         "sizes": []
+        }
        },
        "elements": [
         {
-         "id": "77bd891",
-         "elType": "widget",
-         "widgetType": "image",
-         "settings": {
-          "image": {
-           "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-3.jpg",
-           "id": "",
-           "alt": "",
-           "source": "library"
-          },
-          "image_size": "full",
-          "align": "center",
-          "_element_width": "initial",
-          "_element_custom_width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 448,
-           "sizes": []
-          },
-          "object_fit": "cover",
-          "custom_css": "selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector:hover img{transform:scale(1.03)}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}",
-          "_position": "absolute",
-          "_offset_x": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "_offset_y": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          }
-         },
-         "elements": []
-        },
-        {
-         "id": "3836e86",
+         "id": "e48b966",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -979,7 +939,7 @@
            "nofollow": "",
            "custom_attributes": ""
           },
-          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}selector a{color:#fff;transition:color .4s}selector a:hover{color:#b8a06a}"
+          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
          },
          "elements": []
         }
@@ -987,7 +947,7 @@
        "isInner": true
       },
       {
-       "id": "65f4298",
+       "id": "d70a39d",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1036,53 +996,45 @@
          "left": "28",
          "isLinked": true
         },
+        "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}selector .elementor-heading-title a{color:#fff;transition:color .4s}selector:hover .elementor-heading-title a{color:#b8a06a}",
         "background_background": "classic",
         "background_color": "#1a1a1a",
-        "custom_css": "selector{position:relative;overflow:hidden}selector::before{content:\"\";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.65));pointer-events:none;z-index:1}selector>.elementor-widget:not(:first-child){position:relative;z-index:2}selector:hover img{filter:none}selector:hover .elementor-heading-title a{color:#b8a06a}"
+        "background_image": {
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/journal-1.jpg",
+         "id": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_repeat": "no-repeat",
+        "background_size": "cover",
+        "background_overlay_background": "gradient",
+        "background_overlay_color": "rgba(0,0,0,0)",
+        "background_overlay_color_b": "rgba(0,0,0,.65)",
+        "background_overlay_gradient_type": "linear",
+        "background_overlay_gradient_angle": {
+         "unit": "deg",
+         "size": 180,
+         "sizes": []
+        },
+        "background_overlay_color_stop": {
+         "unit": "%",
+         "size": 30,
+         "sizes": []
+        },
+        "background_overlay_color_b_stop": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "background_overlay_opacity": {
+         "unit": "px",
+         "size": 1,
+         "sizes": []
+        }
        },
        "elements": [
         {
-         "id": "f3d74f8",
-         "elType": "widget",
-         "widgetType": "image",
-         "settings": {
-          "image": {
-           "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/journal-1.jpg",
-           "id": "",
-           "alt": "",
-           "source": "library"
-          },
-          "image_size": "full",
-          "align": "center",
-          "_element_width": "initial",
-          "_element_custom_width": {
-           "unit": "%",
-           "size": 100,
-           "sizes": []
-          },
-          "height": {
-           "unit": "px",
-           "size": 448,
-           "sizes": []
-          },
-          "object_fit": "cover",
-          "custom_css": "selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector:hover img{transform:scale(1.03)}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}",
-          "_position": "absolute",
-          "_offset_x": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          },
-          "_offset_y": {
-           "unit": "px",
-           "size": 0,
-           "sizes": []
-          }
-         },
-         "elements": []
-        },
-        {
-         "id": "18189af",
+         "id": "33dcd77",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1123,7 +1075,7 @@
            "nofollow": "",
            "custom_attributes": ""
           },
-          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}selector a{color:#fff;transition:color .4s}selector a:hover{color:#b8a06a}"
+          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
          },
          "elements": []
         }
@@ -1137,7 +1089,7 @@
    "isInner": false
   },
   {
-   "id": "b4d19ec",
+   "id": "abd0d7f",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1176,7 +1128,7 @@
    },
    "elements": [
     {
-     "id": "29acf1a",
+     "id": "6aa8b9e",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1215,7 +1167,7 @@
      "elements": []
     },
     {
-     "id": "fd68373",
+     "id": "1f229dd",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1241,7 +1193,7 @@
      "elements": []
     },
     {
-     "id": "aaf719f",
+     "id": "6471fde",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1281,7 +1233,7 @@
      "elements": []
     },
     {
-     "id": "d51b181",
+     "id": "712ea6b",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -1319,7 +1271,7 @@
      "elements": []
     },
     {
-     "id": "3945336",
+     "id": "50e40d5",
      "elType": "widget",
      "widgetType": "button",
      "settings": {
@@ -1381,7 +1333,7 @@
      "elements": []
     },
     {
-     "id": "2955d6f",
+     "id": "1292618",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {

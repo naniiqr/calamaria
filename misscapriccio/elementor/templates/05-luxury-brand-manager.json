@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "06ec41a",
+   "id": "bd87a86",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -29,47 +29,23 @@
      "left": "24",
      "isLinked": false
     },
+    "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}",
     "background_background": "classic",
     "background_color": "#1a1a1a",
-    "custom_css": "selector{position:relative;overflow:hidden}selector:hover img{filter:none}selector::after{content:\"\";position:absolute;inset:0;background:rgba(0,0,0,.38);pointer-events:none;z-index:1}"
+    "background_image": {
+     "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marcas.jpg",
+     "id": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_repeat": "no-repeat",
+    "background_size": "cover",
+    "background_overlay_background": "classic",
+    "background_overlay_color": "rgba(0,0,0,.38)"
    },
    "elements": [
     {
-     "id": "8b0d590",
-     "elType": "widget",
-     "widgetType": "image",
-     "settings": {
-      "image": {
-       "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marcas.jpg",
-       "id": "",
-       "alt": "",
-       "source": "library"
-      },
-      "image_size": "full",
-      "align": "center",
-      "_element_width": "initial",
-      "_element_custom_width": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "custom_css": "selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}",
-      "_position": "absolute",
-      "_offset_x": {
-       "unit": "px",
-       "size": 0,
-       "sizes": []
-      },
-      "_offset_y": {
-       "unit": "px",
-       "size": 0,
-       "sizes": []
-      }
-     },
-     "elements": []
-    },
-    {
-     "id": "ea05754",
+     "id": "57b6fb7",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -104,8 +80,7 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      },
-      "custom_css": "selector{position:relative;z-index:2}"
+      }
      },
      "elements": []
     }
@@ -113,7 +88,7 @@
    "isInner": false
   },
   {
-   "id": "dd02de9",
+   "id": "842e7fc",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -152,7 +127,7 @@
    },
    "elements": [
     {
-     "id": "a49636a",
+     "id": "29540a6",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -178,7 +153,7 @@
      },
      "elements": [
       {
-       "id": "87322e2",
+       "id": "7a86f7a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -211,7 +186,7 @@
        },
        "elements": [
         {
-         "id": "c215a82",
+         "id": "43c71b9",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -246,7 +221,7 @@
        "isInner": true
       },
       {
-       "id": "fa7f0ea",
+       "id": "b12aa1f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -279,7 +254,7 @@
        },
        "elements": [
         {
-         "id": "4c4f9b0",
+         "id": "d42fddb",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -326,7 +301,7 @@
    "isInner": false
   },
   {
-   "id": "c9d488b",
+   "id": "42d8720",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -365,7 +340,7 @@
    },
    "elements": [
     {
-     "id": "a2eddbb",
+     "id": "dd02de9",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -405,7 +380,7 @@
      "elements": []
     },
     {
-     "id": "3919424",
+     "id": "174c77a",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -444,7 +419,7 @@
      "elements": []
     },
     {
-     "id": "9cfc865",
+     "id": "b239f3c",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -470,7 +445,7 @@
      "elements": []
     },
     {
-     "id": "cfbf336",
+     "id": "d86f40f",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -496,7 +471,7 @@
      },
      "elements": [
       {
-       "id": "42d8720",
+       "id": "f3b7a50",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -547,7 +522,7 @@
        },
        "elements": [
         {
-         "id": "174c77a",
+         "id": "05e999f",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -585,7 +560,7 @@
          "elements": []
         },
         {
-         "id": "b239f3c",
+         "id": "3488f87",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -625,7 +600,7 @@
          "elements": []
         },
         {
-         "id": "d86f40f",
+         "id": "f373ca5",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -666,7 +641,7 @@
        "isInner": true
       },
       {
-       "id": "2ac3444",
+       "id": "b0a844e",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -717,7 +692,7 @@
        },
        "elements": [
         {
-         "id": "84b5a81",
+         "id": "873be07",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -755,7 +730,7 @@
          "elements": []
         },
         {
-         "id": "5de0099",
+         "id": "5c9bcf3",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -795,7 +770,7 @@
          "elements": []
         },
         {
-         "id": "e883a1d",
+         "id": "2587be6",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -836,7 +811,7 @@
        "isInner": true
       },
       {
-       "id": "8857f9a",
+       "id": "c215a82",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -887,7 +862,7 @@
        },
        "elements": [
         {
-         "id": "5b0ee76",
+         "id": "8b0d590",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -925,7 +900,7 @@
          "elements": []
         },
         {
-         "id": "c59db91",
+         "id": "ea05754",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -965,7 +940,7 @@
          "elements": []
         },
         {
-         "id": "3908f22",
+         "id": "06ec41a",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1006,7 +981,7 @@
        "isInner": true
       },
       {
-       "id": "5464ecc",
+       "id": "a49636a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1057,7 +1032,7 @@
        },
        "elements": [
         {
-         "id": "8aa4248",
+         "id": "87322e2",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1095,7 +1070,7 @@
          "elements": []
         },
         {
-         "id": "c770242",
+         "id": "4c4f9b0",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1135,7 +1110,7 @@
          "elements": []
         },
         {
-         "id": "80b0c08",
+         "id": "fa7f0ea",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1182,7 +1157,7 @@
    "isInner": false
   },
   {
-   "id": "31f5170",
+   "id": "2ac3444",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1221,7 +1196,7 @@
    },
    "elements": [
     {
-     "id": "fc241d0",
+     "id": "84b5a81",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1247,7 +1222,7 @@
      "elements": []
     },
     {
-     "id": "c2216b0",
+     "id": "5de0099",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1279,7 +1254,7 @@
      "elements": []
     },
     {
-     "id": "da45e18",
+     "id": "e883a1d",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1308,7 +1283,7 @@
    "isInner": false
   },
   {
-   "id": "5822cb7",
+   "id": "3a0b996",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1347,7 +1322,7 @@
    },
    "elements": [
     {
-     "id": "b1491e2",
+     "id": "6693403",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1386,7 +1361,7 @@
      "elements": []
     },
     {
-     "id": "9aea642",
+     "id": "bd68516",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1426,7 +1401,7 @@
      "elements": []
     },
     {
-     "id": "f4de2c0",
+     "id": "cda6c6f",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1452,7 +1427,7 @@
      "elements": []
     },
     {
-     "id": "4259405",
+     "id": "3d4882a",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1478,7 +1453,7 @@
      },
      "elements": [
       {
-       "id": "d17e449",
+       "id": "3908f22",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1529,7 +1504,7 @@
        },
        "elements": [
         {
-         "id": "ce5b2a9",
+         "id": "5b0ee76",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1567,7 +1542,7 @@
          "elements": []
         },
         {
-         "id": "3d4882a",
+         "id": "c59db91",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1608,7 +1583,7 @@
        "isInner": true
       },
       {
-       "id": "cda6c6f",
+       "id": "c770242",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1659,7 +1634,7 @@
        },
        "elements": [
         {
-         "id": "6693403",
+         "id": "8857f9a",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1697,7 +1672,7 @@
          "elements": []
         },
         {
-         "id": "bd68516",
+         "id": "8aa4248",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1738,7 +1713,7 @@
        "isInner": true
       },
       {
-       "id": "8483f8b",
+       "id": "a2eddbb",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1789,7 +1764,7 @@
        },
        "elements": [
         {
-         "id": "3a0b996",
+         "id": "80b0c08",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1827,7 +1802,7 @@
          "elements": []
         },
         {
-         "id": "332dd33",
+         "id": "5464ecc",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1871,7 +1846,7 @@
      "isInner": true
     },
     {
-     "id": "3192b70",
+     "id": "d17e449",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1897,7 +1872,7 @@
      },
      "elements": [
       {
-       "id": "bb2313f",
+       "id": "cfbf336",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1948,7 +1923,7 @@
        },
        "elements": [
         {
-         "id": "7e26f36",
+         "id": "3919424",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1986,7 +1961,7 @@
          "elements": []
         },
         {
-         "id": "5b06258",
+         "id": "9cfc865",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2027,7 +2002,7 @@
        "isInner": true
       },
       {
-       "id": "0726e25",
+       "id": "c2216b0",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2078,7 +2053,7 @@
        },
        "elements": [
         {
-         "id": "076b3e3",
+         "id": "c9d488b",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2116,7 +2091,7 @@
          "elements": []
         },
         {
-         "id": "fd56a92",
+         "id": "fc241d0",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2157,7 +2132,7 @@
        "isInner": true
       },
       {
-       "id": "78e4b98",
+       "id": "ce5b2a9",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2208,7 +2183,7 @@
        },
        "elements": [
         {
-         "id": "ca44eb8",
+         "id": "da45e18",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2246,7 +2221,7 @@
          "elements": []
         },
         {
-         "id": "4787f93",
+         "id": "31f5170",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2293,7 +2268,7 @@
    "isInner": false
   },
   {
-   "id": "f47aebd",
+   "id": "5b06258",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -2319,7 +2294,7 @@
    },
    "elements": [
     {
-     "id": "cefe2a1",
+     "id": "332dd33",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2341,8 +2316,29 @@
        "unit": "px",
        "size": 0
       },
+      "min_height": {
+       "unit": "px",
+       "size": 400,
+       "sizes": []
+      },
+      "min_height_mobile": {
+       "unit": "px",
+       "size": 300,
+       "sizes": []
+      },
+      "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}",
       "background_background": "classic",
       "background_color": "#1a1a1a",
+      "background_image": {
+       "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marca-lanzamiento.jpg",
+       "id": "",
+       "source": "library"
+      },
+      "background_position": "center center",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_color": "rgba(0,0,0,0)",
       "padding": {
        "unit": "px",
        "top": "0",
@@ -2352,41 +2348,11 @@
        "isLinked": true
       }
      },
-     "elements": [
-      {
-       "id": "727d834",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marca-lanzamiento.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "full",
-        "align": "center",
-        "_element_width": "initial",
-        "_element_custom_width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 400,
-         "sizes": []
-        },
-        "object_fit": "cover",
-        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
-       },
-       "elements": []
-      }
-     ],
+     "elements": [],
      "isInner": true
     },
     {
-     "id": "b91ee9e",
+     "id": "8483f8b",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2408,8 +2374,29 @@
        "unit": "px",
        "size": 0
       },
+      "min_height": {
+       "unit": "px",
+       "size": 400,
+       "sizes": []
+      },
+      "min_height_mobile": {
+       "unit": "px",
+       "size": 300,
+       "sizes": []
+      },
+      "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}",
       "background_background": "classic",
       "background_color": "#1a1a1a",
+      "background_image": {
+       "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marca-producto.jpg",
+       "id": "",
+       "source": "library"
+      },
+      "background_position": "center center",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_color": "rgba(0,0,0,0)",
       "padding": {
        "unit": "px",
        "top": "0",
@@ -2419,41 +2406,11 @@
        "isLinked": true
       }
      },
-     "elements": [
-      {
-       "id": "efe09f0",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marca-producto.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "full",
-        "align": "center",
-        "_element_width": "initial",
-        "_element_custom_width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 400,
-         "sizes": []
-        },
-        "object_fit": "cover",
-        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
-       },
-       "elements": []
-      }
-     ],
+     "elements": [],
      "isInner": true
     },
     {
-     "id": "597a1ec",
+     "id": "7e26f36",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2475,8 +2432,29 @@
        "unit": "px",
        "size": 0
       },
+      "min_height": {
+       "unit": "px",
+       "size": 400,
+       "sizes": []
+      },
+      "min_height_mobile": {
+       "unit": "px",
+       "size": 300,
+       "sizes": []
+      },
+      "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}",
       "background_background": "classic",
       "background_color": "#1a1a1a",
+      "background_image": {
+       "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marca-showroom.jpg",
+       "id": "",
+       "source": "library"
+      },
+      "background_position": "center center",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_color": "rgba(0,0,0,0)",
       "padding": {
        "unit": "px",
        "top": "0",
@@ -2486,44 +2464,14 @@
        "isLinked": true
       }
      },
-     "elements": [
-      {
-       "id": "fcf00fe",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/marca-showroom.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "full",
-        "align": "center",
-        "_element_width": "initial",
-        "_element_custom_width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 400,
-         "sizes": []
-        },
-        "object_fit": "cover",
-        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
-       },
-       "elements": []
-      }
-     ],
+     "elements": [],
      "isInner": true
     }
    ],
    "isInner": true
   },
   {
-   "id": "149e259",
+   "id": "fd56a92",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -2562,7 +2510,7 @@
    },
    "elements": [
     {
-     "id": "f979d04",
+     "id": "bb2313f",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2601,7 +2549,7 @@
      "elements": []
     },
     {
-     "id": "5d58c70",
+     "id": "076b3e3",
      "elType": "widget",
      "widgetType": "button",
      "settings": {

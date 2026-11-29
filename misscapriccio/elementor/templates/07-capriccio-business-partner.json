@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "effddee",
+   "id": "7691b06",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -29,47 +29,23 @@
      "left": "24",
      "isLinked": false
     },
+    "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}",
     "background_background": "classic",
     "background_color": "#1a1a1a",
-    "custom_css": "selector{position:relative;overflow:hidden}selector:hover img{filter:none}selector::after{content:\"\";position:absolute;inset:0;background:rgba(0,0,0,.38);pointer-events:none;z-index:1}"
+    "background_image": {
+     "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-4.jpg",
+     "id": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_repeat": "no-repeat",
+    "background_size": "cover",
+    "background_overlay_background": "classic",
+    "background_overlay_color": "rgba(0,0,0,.38)"
    },
    "elements": [
     {
-     "id": "796f74a",
-     "elType": "widget",
-     "widgetType": "image",
-     "settings": {
-      "image": {
-       "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-4.jpg",
-       "id": "",
-       "alt": "",
-       "source": "library"
-      },
-      "image_size": "full",
-      "align": "center",
-      "_element_width": "initial",
-      "_element_custom_width": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "custom_css": "selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}",
-      "_position": "absolute",
-      "_offset_x": {
-       "unit": "px",
-       "size": 0,
-       "sizes": []
-      },
-      "_offset_y": {
-       "unit": "px",
-       "size": 0,
-       "sizes": []
-      }
-     },
-     "elements": []
-    },
-    {
-     "id": "a842bc1",
+     "id": "6555abf",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -104,8 +80,7 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      },
-      "custom_css": "selector{position:relative;z-index:2}"
+      }
      },
      "elements": []
     }
@@ -113,7 +88,7 @@
    "isInner": false
   },
   {
-   "id": "03a56cc",
+   "id": "2b855c1",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -152,7 +127,7 @@
    },
    "elements": [
     {
-     "id": "057a40b",
+     "id": "28aaca5",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -178,7 +153,7 @@
      },
      "elements": [
       {
-       "id": "27e9e06",
+       "id": "be4c5ce",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -211,7 +186,7 @@
        },
        "elements": [
         {
-         "id": "59b44e9",
+         "id": "66c1494",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -246,7 +221,7 @@
        "isInner": true
       },
       {
-       "id": "2188287",
+       "id": "b98c67c",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -279,7 +254,7 @@
        },
        "elements": [
         {
-         "id": "8c74fc1",
+         "id": "f26149e",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -317,7 +292,7 @@
          "elements": []
         },
         {
-         "id": "8c5c715",
+         "id": "15bd448",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -364,7 +339,7 @@
    "isInner": false
   },
   {
-   "id": "df2a8b7",
+   "id": "d39630d",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -403,7 +378,7 @@
    },
    "elements": [
     {
-     "id": "fc8e80b",
+     "id": "9c9011e",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -429,7 +404,7 @@
      },
      "elements": [
       {
-       "id": "b9f3635",
+       "id": "070d710",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -462,7 +437,7 @@
        },
        "elements": [
         {
-         "id": "cca2a92",
+         "id": "fe3c9c8",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -501,7 +476,7 @@
          "elements": []
         },
         {
-         "id": "f88c422",
+         "id": "2085963",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -536,7 +511,7 @@
        "isInner": true
       },
       {
-       "id": "6f0e228",
+       "id": "256badf",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -569,7 +544,7 @@
        },
        "elements": [
         {
-         "id": "23a5ef8",
+         "id": "a7e6529",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -580,7 +555,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "a651144"
+            "_id": "26b1cff"
            },
            {
             "text": "Contratar personal",
@@ -588,7 +563,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "1a4f44f"
+            "_id": "973f798"
            },
            {
             "text": "Crear una estructura comercial",
@@ -596,7 +571,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "86ce03f"
+            "_id": "e7a4630"
            },
            {
             "text": "Asumir alquileres y costes fijos",
@@ -604,7 +579,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "bfdefc1"
+            "_id": "77216e9"
            },
            {
             "text": "Gestionar directamente el nuevo mercado",
@@ -612,7 +587,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "ef02090"
+            "_id": "ce76e9f"
            }
           ],
           "view": "traditional",
@@ -681,7 +656,7 @@
    "isInner": false
   },
   {
-   "id": "8b5ab3e",
+   "id": "b9f3635",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -720,7 +695,7 @@
    },
    "elements": [
     {
-     "id": "4265bb3",
+     "id": "f88c422",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -746,7 +721,7 @@
      },
      "elements": [
       {
-       "id": "dfb85c0",
+       "id": "796f74a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -779,7 +754,7 @@
        },
        "elements": [
         {
-         "id": "31dec4f",
+         "id": "988af3f",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -818,7 +793,7 @@
          "elements": []
         },
         {
-         "id": "d37ee91",
+         "id": "faf5549",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -853,7 +828,7 @@
        "isInner": true
       },
       {
-       "id": "5374090",
+       "id": "cca2a92",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -886,7 +861,7 @@
        },
        "elements": [
         {
-         "id": "9620bf0",
+         "id": "03a56cc",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -897,7 +872,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "3606def"
+            "_id": "a842bc1"
            },
            {
             "text": "Prospección de clientes",
@@ -905,7 +880,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "072a98d"
+            "_id": "effddee"
            },
            {
             "text": "Generación de oportunidades",
@@ -913,7 +888,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "40783f0"
+            "_id": "59b44e9"
            },
            {
             "text": "Presentación de la empresa",
@@ -921,7 +896,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "3678bc8"
+            "_id": "27e9e06"
            },
            {
             "text": "Contacto con potenciales clientes",
@@ -929,7 +904,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "4affdcd"
+            "_id": "8c74fc1"
            },
            {
             "text": "Networking y seguimiento comercial",
@@ -937,7 +912,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "804c25d"
+            "_id": "8c5c715"
            },
            {
             "text": "Coordinación entre empresa y cliente",
@@ -945,7 +920,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "3d93fd4"
+            "_id": "2188287"
            },
            {
             "text": "Apoyo en la implantación territorial",
@@ -953,7 +928,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "c38084a"
+            "_id": "057a40b"
            }
           ],
           "view": "traditional",
@@ -1022,7 +997,7 @@
    "isInner": false
   },
   {
-   "id": "0f97704",
+   "id": "bfdefc1",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1061,7 +1036,7 @@
    },
    "elements": [
     {
-     "id": "6b44680",
+     "id": "a651144",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1087,7 +1062,7 @@
      "elements": []
     },
     {
-     "id": "d58dcdb",
+     "id": "1a4f44f",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1119,7 +1094,7 @@
      "elements": []
     },
     {
-     "id": "218e0b7",
+     "id": "86ce03f",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1148,7 +1123,7 @@
    "isInner": false
   },
   {
-   "id": "04c9d78",
+   "id": "6b44680",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1187,7 +1162,7 @@
    },
    "elements": [
     {
-     "id": "8825ae5",
+     "id": "9620bf0",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1227,7 +1202,7 @@
      "elements": []
     },
     {
-     "id": "26debfd",
+     "id": "5374090",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1266,7 +1241,7 @@
      "elements": []
     },
     {
-     "id": "8604871",
+     "id": "4265bb3",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1292,7 +1267,7 @@
      "elements": []
     },
     {
-     "id": "82b3359",
+     "id": "8b5ab3e",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1318,7 +1293,7 @@
      },
      "elements": [
       {
-       "id": "e5cfedf",
+       "id": "fc8e80b",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1369,7 +1344,7 @@
        },
        "elements": [
         {
-         "id": "e8f6e0b",
+         "id": "ef02090",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1407,7 +1382,7 @@
          "elements": []
         },
         {
-         "id": "bd6b881",
+         "id": "23a5ef8",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1447,7 +1422,7 @@
          "elements": []
         },
         {
-         "id": "5a9196f",
+         "id": "6f0e228",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1488,7 +1463,7 @@
        "isInner": true
       },
       {
-       "id": "d0a6ec1",
+       "id": "dfb85c0",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1539,7 +1514,7 @@
        },
        "elements": [
         {
-         "id": "754a09c",
+         "id": "df2a8b7",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1577,7 +1552,7 @@
          "elements": []
         },
         {
-         "id": "a997f35",
+         "id": "31dec4f",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1617,7 +1592,7 @@
          "elements": []
         },
         {
-         "id": "9556585",
+         "id": "d37ee91",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1658,7 +1633,7 @@
        "isInner": true
       },
       {
-       "id": "d3bf6d0",
+       "id": "3678bc8",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1709,7 +1684,7 @@
        },
        "elements": [
         {
-         "id": "e77ffe4",
+         "id": "3606def",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1747,7 +1722,7 @@
          "elements": []
         },
         {
-         "id": "844a703",
+         "id": "072a98d",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1787,7 +1762,7 @@
          "elements": []
         },
         {
-         "id": "6bae4b5",
+         "id": "40783f0",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1828,7 +1803,7 @@
        "isInner": true
       },
       {
-       "id": "2179b37",
+       "id": "c38084a",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1879,7 +1854,7 @@
        },
        "elements": [
         {
-         "id": "eaefc4d",
+         "id": "4affdcd",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1917,7 +1892,7 @@
          "elements": []
         },
         {
-         "id": "e0cfab4",
+         "id": "804c25d",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1957,7 +1932,7 @@
          "elements": []
         },
         {
-         "id": "806c10b",
+         "id": "3d93fd4",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2004,7 +1979,7 @@
    "isInner": false
   },
   {
-   "id": "243d357",
+   "id": "d0a6ec1",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -2043,7 +2018,7 @@
    },
    "elements": [
     {
-     "id": "2c1eea1",
+     "id": "9556585",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2069,7 +2044,7 @@
      },
      "elements": [
       {
-       "id": "c6c91b9",
+       "id": "0f97704",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2102,7 +2077,7 @@
        },
        "elements": [
         {
-         "id": "df70301",
+         "id": "d58dcdb",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2141,7 +2116,7 @@
          "elements": []
         },
         {
-         "id": "70ac06a",
+         "id": "218e0b7",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2176,7 +2151,7 @@
        "isInner": true
       },
       {
-       "id": "265974a",
+       "id": "a997f35",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2209,7 +2184,7 @@
        },
        "elements": [
         {
-         "id": "cc966f4",
+         "id": "754a09c",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -2220,7 +2195,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "2ee0289"
+            "_id": "e8f6e0b"
            },
            {
             "text": "Marcas premium y diseñadores",
@@ -2228,7 +2203,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "9bca3cb"
+            "_id": "bd6b881"
            },
            {
             "text": "Productos exclusivos",
@@ -2236,7 +2211,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "0101b81"
+            "_id": "5a9196f"
            },
            {
             "text": "Empresas con una propuesta diferenciadora",
@@ -2244,7 +2219,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "c6aa7d5"
+            "_id": "e5cfedf"
            }
           ],
           "view": "traditional",
@@ -2313,7 +2288,7 @@
    "isInner": false
   },
   {
-   "id": "537390e",
+   "id": "d3bf6d0",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -2339,7 +2314,7 @@
    },
    "elements": [
     {
-     "id": "9e7d6b3",
+     "id": "e77ffe4",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2361,8 +2336,29 @@
        "unit": "px",
        "size": 0
       },
+      "min_height": {
+       "unit": "px",
+       "size": 480,
+       "sizes": []
+      },
+      "min_height_mobile": {
+       "unit": "px",
+       "size": 300,
+       "sizes": []
+      },
+      "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}",
       "background_background": "classic",
       "background_color": "#1a1a1a",
+      "background_image": {
+       "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-1.jpg",
+       "id": "",
+       "source": "library"
+      },
+      "background_position": "center center",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_color": "rgba(0,0,0,0)",
       "padding": {
        "unit": "px",
        "top": "0",
@@ -2372,41 +2368,11 @@
        "isLinked": true
       }
      },
-     "elements": [
-      {
-       "id": "7936d53",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-1.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "full",
-        "align": "center",
-        "_element_width": "initial",
-        "_element_custom_width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 480,
-         "sizes": []
-        },
-        "object_fit": "cover",
-        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
-       },
-       "elements": []
-      }
-     ],
+     "elements": [],
      "isInner": true
     },
     {
-     "id": "1ece615",
+     "id": "844a703",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2428,8 +2394,29 @@
        "unit": "px",
        "size": 0
       },
+      "min_height": {
+       "unit": "px",
+       "size": 480,
+       "sizes": []
+      },
+      "min_height_mobile": {
+       "unit": "px",
+       "size": 300,
+       "sizes": []
+      },
+      "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}",
       "background_background": "classic",
       "background_color": "#1a1a1a",
+      "background_image": {
+       "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-2.jpg",
+       "id": "",
+       "source": "library"
+      },
+      "background_position": "center center",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_color": "rgba(0,0,0,0)",
       "padding": {
        "unit": "px",
        "top": "0",
@@ -2439,41 +2426,11 @@
        "isLinked": true
       }
      },
-     "elements": [
-      {
-       "id": "b9a6442",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-2.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "full",
-        "align": "center",
-        "_element_width": "initial",
-        "_element_custom_width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 480,
-         "sizes": []
-        },
-        "object_fit": "cover",
-        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
-       },
-       "elements": []
-      }
-     ],
+     "elements": [],
      "isInner": true
     },
     {
-     "id": "0fcf31c",
+     "id": "6bae4b5",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -2495,8 +2452,29 @@
        "unit": "px",
        "size": 0
       },
+      "min_height": {
+       "unit": "px",
+       "size": 480,
+       "sizes": []
+      },
+      "min_height_mobile": {
+       "unit": "px",
+       "size": 300,
+       "sizes": []
+      },
+      "custom_css": "selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}",
       "background_background": "classic",
       "background_color": "#1a1a1a",
+      "background_image": {
+       "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-3.jpg",
+       "id": "",
+       "source": "library"
+      },
+      "background_position": "center center",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_color": "rgba(0,0,0,0)",
       "padding": {
        "unit": "px",
        "top": "0",
@@ -2506,44 +2484,14 @@
        "isLinked": true
       }
      },
-     "elements": [
-      {
-       "id": "8e752fd",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-3.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "full",
-        "align": "center",
-        "_element_width": "initial",
-        "_element_custom_width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 480,
-         "sizes": []
-        },
-        "object_fit": "cover",
-        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
-       },
-       "elements": []
-      }
-     ],
+     "elements": [],
      "isInner": true
     }
    ],
    "isInner": true
   },
   {
-   "id": "c6c80e2",
+   "id": "8604871",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -2582,7 +2530,7 @@
    },
    "elements": [
     {
-     "id": "aead44b",
+     "id": "eaefc4d",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2621,7 +2569,7 @@
      "elements": []
     },
     {
-     "id": "84b2805",
+     "id": "e0cfab4",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -2647,7 +2595,7 @@
      "elements": []
     },
     {
-     "id": "87ddaeb",
+     "id": "806c10b",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2687,7 +2635,7 @@
      "elements": []
     },
     {
-     "id": "8e31704",
+     "id": "2179b37",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -2725,7 +2673,7 @@
      "elements": []
     },
     {
-     "id": "7b8444d",
+     "id": "8825ae5",
      "elType": "widget",
      "widgetType": "button",
      "settings": {
@@ -2787,7 +2735,7 @@
      "elements": []
     },
     {
-     "id": "c8c614b",
+     "id": "26debfd",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {

@@ -206,27 +206,36 @@ def cta(h, p, label, url='%s' % MAIL, ext=False):
                    bg=BLACK, top=110, width=760, align='center')
 
 
+
+GRAY = 'selector{filter:grayscale(1);transition:filter .7s ease-in-out}selector:hover{filter:none}'
+
+
+def bg_photo(name, overlay='rgba(0,0,0,0)', overlay_b=None, pos='center center'):
+    """Foto como fondo NATIVO del contenedor (Elementor) + superposición nativa (color o degradado)."""
+    d = {'background_background': 'classic', 'background_color': '#1a1a1a',
+         'background_image': {'url': BASE + name + '.jpg', 'id': '', 'source': 'library'}, 'background_position': pos, 'background_repeat': 'no-repeat', 'background_size': 'cover'}
+    if overlay_b:   # degradado
+        d.update({'background_overlay_background': 'gradient', 'background_overlay_color': overlay, 'background_overlay_color_b': overlay_b,
+                  'background_overlay_gradient_type': 'linear', 'background_overlay_gradient_angle': {'unit': 'deg', 'size': 180, 'sizes': []},
+                  'background_overlay_color_stop': px(30, '%'), 'background_overlay_color_b_stop': px(100, '%'), 'background_overlay_opacity': {'unit': 'px', 'size': 1, 'sizes': []}})
+    else:           # color liso
+        d.update({'background_overlay_background': 'classic', 'background_overlay_color': overlay})
+    return d
+
+
 def gallery(names, h=420):
     n = len(names)
-    cs = [col([image(x, h, True, css='selector img{object-fit:cover;width:100%}')], 100 / n, 0, background_background='classic', background_color='#1a1a1a') for x in names]
+    cs = [col([], 100 / n, 0, min_height=px(h), min_height_mobile=px(300), custom_css=GRAY, **bg_photo(x)) for x in names]
     return row(cs, 2, mobile_col=True, align='stretch')
 
 
 def tile(name, title, sub, url):
-    """Tarjeta de portada: imagen en gris que se colorea al pasar el ratón + degradado + título (todo nativo)."""
-    img = image(name, 448, True, css='selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}selector:hover img{transform:scale(1.03)}')
-    img['settings']['_position'] = 'absolute'
-    img['settings']['_offset_x'] = px(0)
-    img['settings']['_offset_y'] = px(0)
-    h = heading(title, 'h2', '#ffffff', 'left', SERIF, 40, 30, mb=8, url=url,
-                css='selector a{color:#fff;transition:color .4s}selector a:hover{color:%s}' % GOLD)
-    kids = [img, h] + ([eyebrow(sub, '#ffffff', 'left')] if sub else [])
+    """Mosaico de portada: foto en gris que se colorea al pasar el ratón + degradado nativo + título (todo nativo)."""
+    h = heading(title, 'h2', '#ffffff', 'left', SERIF, 40, 30, mb=8, url=url)
+    kids = [h] + ([eyebrow(sub, '#ffffff', 'left')] if sub else [])
     return col(kids, 50, 0, min_height=px(448), min_height_mobile=px(320), flex_justify_content='flex-end', padding=pad(40), padding_mobile=pad(28),
-               background_background='classic', background_color='#1a1a1a',
-               custom_css=('selector{position:relative;overflow:hidden}'
-                           'selector::before{content:"";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.65));pointer-events:none;z-index:1}'
-                           'selector>.elementor-widget:not(:first-child){position:relative;z-index:2}'
-                           'selector:hover img{filter:none}selector:hover .elementor-heading-title a{color:' + GOLD + '}'))
+               custom_css=GRAY + 'selector .elementor-heading-title a{color:#fff;transition:color .4s}selector:hover .elementor-heading-title a{color:' + GOLD + '}',
+               **bg_photo(name, 'rgba(0,0,0,0)', 'rgba(0,0,0,.65)'))
 
 # ------------------------------------------------------------------ patrones (idénticos a las páginas actuales de misscapriccio.com)
 MUT = MUTED
@@ -271,12 +280,9 @@ def P(slug):
 
 
 def hero_c(img, title, vh=70):
-    im = image(img, None, True, css='selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}')
-    im['settings'].update({'_position': 'absolute', '_offset_x': px(0), '_offset_y': px(0)})
-    h = heading(title, 'h1', '#ffffff', 'center', SERIF, 64, 48, mb=0, anim='fadeIn', css='selector{position:relative;z-index:2}')
-    return C([im, h], False, content_width='full', flex_direction='column', flex_justify_content='center', flex_align_items='center', min_height=px(vh, 'vh'), min_height_mobile=px(60, 'vh'),
-             padding=pad(0, 24), background_background='classic', background_color='#1a1a1a',
-             custom_css='selector{position:relative;overflow:hidden}selector:hover img{filter:none}selector::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.38);pointer-events:none;z-index:1}')
+    h = heading(title, 'h1', '#ffffff', 'center', SERIF, 64, 48, mb=0, anim='fadeIn')
+    return C([h], False, content_width='full', flex_direction='column', flex_justify_content='center', flex_align_items='center', min_height=px(vh, 'vh'), min_height_mobile=px(60, 'vh'),
+             padding=pad(0, 24), custom_css=GRAY, **bg_photo(img, 'rgba(0,0,0,.38)'))
 
 
 def quote_text(q, paras):
@@ -419,12 +425,10 @@ def marcas():
 
 
 def carla():
-    h1 = heading('Carla Solà', 'h1', '#ffffff', 'left', SERIF, 64, 36, mb=0, anim='fadeInRight', css='selector{position:relative;z-index:2}')
-    ey = eyebrow('Fundadora', GOLD, 'left'); ey['settings']['custom_css'] = 'selector{position:relative;z-index:2}'
-    im = image('carla', None, False, css='selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover;object-position:center top}')
-    im['settings'].update({'_position': 'absolute', '_offset_x': px(0), '_offset_y': px(0)})
-    hero = C([im, ey, h1], False, content_width='full', flex_direction='column', flex_justify_content='flex-end', min_height=px(90, 'vh'), min_height_mobile=px(60, 'vh'), padding=pad(48), background_background='classic', background_color='#1a1a1a',
-             custom_css='selector{position:relative;overflow:hidden}selector::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.38);pointer-events:none;z-index:1}')
+    h1 = heading('Carla Solà', 'h1', '#ffffff', 'left', SERIF, 64, 36, mb=0, anim='fadeInRight')
+    ey = eyebrow('Fundadora', GOLD, 'left')
+    hero = C([ey, h1], False, content_width='full', flex_direction='column', flex_justify_content='flex-end', min_height=px(90, 'vh'), min_height_mobile=px(60, 'vh'), padding=pad(48),
+             **bg_photo('carla', 'rgba(0,0,0,.38)', pos='center top'))
 
     def stat(big, small, italic=True, size=32):
         return col([heading(big, 'p', GOLD, 'center', SERIF, size, 26, italic, '300', mb=20, lh=1.2), heading(small, 'p', MUT, 'center', SANS, 9, 9, False, '300', 3, True, mb=0, lh=1.7)], 33.33, 0, flex_align_items='center')
