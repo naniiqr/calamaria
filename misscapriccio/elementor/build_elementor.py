@@ -506,14 +506,35 @@ def contacto():
 
 
 def header():
+    """Cabecera (Theme Builder): logo + widget Menú de Pro totalmente configurado. Solo hay que asignar el menú 'MissCapriccio'."""
     logo = heading('MissCapriccio', 'p', BLACK, 'left', SANS, 10, 10, False, '300', 3.5, True, url='/', mb=0, lh=1.7)
-    nav = W('nav-menu', {'layout': 'horizontal', 'align_items': 'end', 'menu': 'misscapriccio', 'color_menu_item': BLACK, 'color_menu_item_hover': GOLD, 'color_menu_item_active': GOLD, 'pointer': 'none', 'toggle': 'burger', 'dropdown': 'tablet',
-                         'color_dropdown_item': MUT, 'color_dropdown_item_hover': GOLD, 'background_color_dropdown_item': '#ffffff',
-                         **{k.replace('typography', 'menu_typography'): v for k, v in typo(SANS, 10, '300', 3.5, True).items()}})
-    return tpl('MissCapriccio — Cabecera', [C([logo, nav], False, content_width='boxed', boxed_width=px(1280), flex_direction='row', flex_justify_content='space-between', flex_align_items='center', min_height=px(60),
-                                              padding=pad(0, 40), padding_mobile=pad(0, 20), background_background='classic', background_color='rgba(255,255,255,.92)',
-                                              border_border='solid', border_color='rgba(184,160,106,.2)', border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
-                                              sticky='top', sticky_on=['desktop', 'tablet', 'mobile'], custom_css='selector{backdrop-filter:blur(8px)}')], 'header')
+    nav_typo = {k.replace('typography', 'menu_typography'): v for k, v in typo(SANS, 10, '300', 3.5, True).items()}
+    drop_typo = {k.replace('typography', 'dropdown_typography'): v for k, v in typo(SERIF, 16.8, '300', 0, False, False, 1.4).items()}
+    nav = W('nav-menu', {
+        # Contenido
+        'menu': 'misscapriccio', 'layout': 'horizontal', 'align_items': 'end', 'pointer': 'none', 'indicator': 'chevron',
+        'dropdown': 'mobile', 'full_width': 'stretch', 'text_align': 'aside', 'toggle': 'burger', 'toggle_align': 'end',
+        # Menú principal
+        **nav_typo, 'color_menu_item': BLACK, 'color_menu_item_hover': GOLD, 'color_menu_item_active': GOLD,
+        'pointer_color_menu_item_hover': GOLD, 'pointer_color_menu_item_active': GOLD,
+        'padding_horizontal_menu_item': px(0), 'padding_vertical_menu_item': px(8), 'menu_space_between': px(32),
+        # Submenú «Servicios» (desplegable) y menú móvil
+        **drop_typo, 'color_dropdown_item': MUTED, 'color_dropdown_item_hover': GOLD, 'color_dropdown_item_active': GOLD,
+        'background_color_dropdown_item': '#ffffff', 'background_color_dropdown_item_hover': '#ffffff', 'background_color_dropdown_item_active': '#ffffff',
+        'padding_horizontal_dropdown_item': px(28), 'padding_vertical_dropdown_item': px(9), 'dropdown_top_distance': px(18),
+        'dropdown_border_border': 'solid', 'dropdown_border_color': 'rgba(184,160,106,.4)',
+        'dropdown_border_width': {'unit': 'px', 'top': '1', 'right': '1', 'bottom': '1', 'left': '1', 'isLinked': True},
+        'dropdown_divider_border': 'none', 'dropdown_box_shadow_box_shadow_type': '',
+        # Botón hamburguesa
+        'toggle_color': BLACK, 'toggle_color_hover': GOLD, 'toggle_background_color': 'rgba(0,0,0,0)', 'toggle_size': px(22),
+        'toggle_border_width': px(0), 'toggle_border_radius': px(0),
+        'custom_css': 'selector .elementor-nav-menu--dropdown{border-top:0}'})
+    bar = C([logo, nav], False, content_width='boxed', boxed_width=px(1280), flex_direction='row', flex_justify_content='space-between', flex_align_items='center', flex_wrap='nowrap',
+            min_height=px(60), padding=pad(0, 40), padding_mobile=pad(0, 24), background_background='classic', background_color='rgba(255,255,255,.92)',
+            border_border='solid', border_color='rgba(184,160,106,.2)', border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
+            sticky='top', sticky_on=['desktop', 'tablet', 'mobile'], sticky_effects_offset=px(0), z_index=50,
+            custom_css='selector{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}')
+    return tpl('MissCapriccio — Cabecera', [bar], 'header')
 
 
 def footer():

@@ -34,3 +34,8 @@ revisar escritorio y móvil en el navegador. Es una emulación: la prueba defini
 
 Notas de fidelidad aplicadas: tipografías Cormorant Garamond (300) y Montserrat, colores `#b8a06a` / `#0a0a0a` / `#888880` / `#f5f3ef`,
 contenedores con relleno 0 explícito (Elementor pone 10 px por defecto) y filas sin salto de línea para que 50 % + 50 % + separación no se parta.
+
+## Cabecera y menú (solo asignar el menú)
+1. **Menú de WordPress listo:** `menu-misscapriccio.xml` → Herramientas → Importar → WordPress. Crea el menú «MissCapriccio» (slug `misscapriccio`) con «Servicios» (submenú: MissCapriccio, Organización de Eventos, Personal Assistance, Luxury Brand Manager, Capriccio Journal, Capriccio Business Partner, Capriccio Studio), Proyectos, Quién es MissCapriccio y Contacto. Los enlaces son relativos (`/eventos/`…). Si prefieres crearlo a mano, usa esa misma estructura y el nombre «MissCapriccio».
+2. **Cabecera:** `templates/00-cabecera.json` (Theme Builder → Cabecera, condición «Todo el sitio»). El widget **Menú** de Pro ya trae todo configurado: horizontal, alineado a la derecha, Montserrat 10 px / 300 / mayúsculas / 3,5 px de espaciado, color negro con dorado al pasar el ratón, indicador chevron en «Servicios», desplegable blanco con borde dorado, hamburguesa a partir del móvil (<768 px), cabecera fija con desenfoque.
+3. Si el widget no encuentra el menú, en el panel del widget elige «Menú» → MissCapriccio (una sola vez).

@@ -16,6 +16,7 @@
     "flex_direction": "row",
     "flex_justify_content": "space-between",
     "flex_align_items": "center",
+    "flex_wrap": "nowrap",
     "min_height": {
      "unit": "px",
      "size": 60,
@@ -32,9 +33,9 @@
     "padding_mobile": {
      "unit": "px",
      "top": "0",
-     "right": "20",
+     "right": "24",
      "bottom": "0",
-     "left": "20",
+     "left": "24",
      "isLinked": false
     },
     "background_background": "classic",
@@ -55,7 +56,13 @@
      "tablet",
      "mobile"
     ],
-    "custom_css": "selector{backdrop-filter:blur(8px)}"
+    "sticky_effects_offset": {
+     "unit": "px",
+     "size": 0,
+     "sizes": []
+    },
+    "z_index": 50,
+    "custom_css": "selector{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}"
    },
    "elements": [
     {
@@ -114,18 +121,16 @@
      "elType": "widget",
      "widgetType": "nav-menu",
      "settings": {
+      "menu": "misscapriccio",
       "layout": "horizontal",
       "align_items": "end",
-      "menu": "misscapriccio",
-      "color_menu_item": "#0a0a0a",
-      "color_menu_item_hover": "#b8a06a",
-      "color_menu_item_active": "#b8a06a",
       "pointer": "none",
+      "indicator": "chevron",
+      "dropdown": "mobile",
+      "full_width": "stretch",
+      "text_align": "aside",
       "toggle": "burger",
-      "dropdown": "tablet",
-      "color_dropdown_item": "#888880",
-      "color_dropdown_item_hover": "#b8a06a",
-      "background_color_dropdown_item": "#ffffff",
+      "toggle_align": "end",
       "menu_typography_menu_typography": "custom",
       "menu_typography_font_family": "Montserrat",
       "menu_typography_font_weight": "300",
@@ -139,7 +144,97 @@
        "size": 3.5,
        "sizes": []
       },
-      "menu_typography_text_transform": "uppercase"
+      "menu_typography_text_transform": "uppercase",
+      "color_menu_item": "#0a0a0a",
+      "color_menu_item_hover": "#b8a06a",
+      "color_menu_item_active": "#b8a06a",
+      "pointer_color_menu_item_hover": "#b8a06a",
+      "pointer_color_menu_item_active": "#b8a06a",
+      "padding_horizontal_menu_item": {
+       "unit": "px",
+       "size": 0,
+       "sizes": []
+      },
+      "padding_vertical_menu_item": {
+       "unit": "px",
+       "size": 8,
+       "sizes": []
+      },
+      "menu_space_between": {
+       "unit": "px",
+       "size": 32,
+       "sizes": []
+      },
+      "dropdown_typography_dropdown_typography": "custom",
+      "dropdown_typography_font_family": "Cormorant Garamond",
+      "dropdown_typography_font_weight": "300",
+      "dropdown_typography_font_size": {
+       "unit": "px",
+       "size": 16.8,
+       "sizes": []
+      },
+      "dropdown_typography_letter_spacing": {
+       "unit": "px",
+       "size": 0,
+       "sizes": []
+      },
+      "dropdown_typography_line_height": {
+       "unit": "em",
+       "size": 1.4,
+       "sizes": []
+      },
+      "color_dropdown_item": "#888880",
+      "color_dropdown_item_hover": "#b8a06a",
+      "color_dropdown_item_active": "#b8a06a",
+      "background_color_dropdown_item": "#ffffff",
+      "background_color_dropdown_item_hover": "#ffffff",
+      "background_color_dropdown_item_active": "#ffffff",
+      "padding_horizontal_dropdown_item": {
+       "unit": "px",
+       "size": 28,
+       "sizes": []
+      },
+      "padding_vertical_dropdown_item": {
+       "unit": "px",
+       "size": 9,
+       "sizes": []
+      },
+      "dropdown_top_distance": {
+       "unit": "px",
+       "size": 18,
+       "sizes": []
+      },
+      "dropdown_border_border": "solid",
+      "dropdown_border_color": "rgba(184,160,106,.4)",
+      "dropdown_border_width": {
+       "unit": "px",
+       "top": "1",
+       "right": "1",
+       "bottom": "1",
+       "left": "1",
+       "isLinked": true
+      },
+      "dropdown_divider_border": "none",
+      "dropdown_box_shadow_box_shadow_type": "",
+      "toggle_color": "#0a0a0a",
+      "toggle_color_hover": "#b8a06a",
+      "toggle_background_color": "rgba(0,0,0,0)",
+      "toggle_size": {
+       "unit": "px",
+       "size": 22,
+       "sizes": []
+      },
+      "toggle_border_width": {
+       "unit": "px",
+       "size": 0,
+       "sizes": []
+      },
+      "toggle_border_radius": {
+       "unit": "px",
+       "size": 0,
+       "sizes": []
+      },
+      "custom_css": "selector .elementor-nav-menu--dropdown{border-top:0}"
      },
      "elements": []
     }
