@@ -355,11 +355,11 @@ def home():
     for i, slug in enumerate(['misscapriccio', 'journal', 'business-partner', 'studio']):
         c = eco['elements'][i // 2 + 3]['elements'][i % 2]['elements'][0]
         c['settings']['link'] = link(P(slug))
-    return tpl('MissCapriccio — Inicio', [hero, grid, band(['El lujo como ecosistema.'], 112), intro, conn, eco, gallery(['evento-boda', 'studio-3', 'bp-3'], 400), contact_paths()])
+    return tpl('MissCapriccio — Inicio', [hero, grid, band(['El lujo como ecosistema.'], 112), intro, conn, eco, gallery(['evento-boda', 'studio-2', 'bp-1'], 400), contact_paths()])
 
 
 def miss():
-    t = [hero_c('eventos', 'MissCapriccio'), quote_text('Creamos experiencias y representamos marcas.', [
+    t = [hero_c('evento-privado', 'MissCapriccio'), quote_text('Creamos experiencias y representamos marcas.', [
         'Es la marca principal y el núcleo del ecosistema. Su actividad se divide en tres grandes áreas, con una misma filosofía: confianza, discreción, eficiencia y personalización.',
         'Eventos, asistencia personal privada y representación de marcas de lujo emergentes: tres maneras de conectar oportunidades, representar talento y crear estrategias para posicionarse en mercados de valor.']),
          C([row([tile('eventos', 'Organización de Eventos', '', P('eventos')), tile('concierge', 'Personal Assistance', '', P('concierge')), tile('marcas', 'Luxury Brand Manager', '', P('marcas'))], 2, mobile_col=True, align='stretch')], False, content_width='full'),
@@ -443,7 +443,7 @@ def journal():
         incl_c('Categorías', 'Secciones editoriales', [('Luxury Market', 'Noticias y movimientos del mercado del lujo.'), ('Business Strategy', 'Estrategias comerciales, alianzas y movimientos empresariales.'), ('Brand Strategy', 'Posicionamiento de marcas, marketing y comunicación.'),
                                                        ('International Expansion', 'Nuevos mercados y expansión internacional.'), ('Retail & Experiences', 'Retail, experiencias y cambios en el comportamiento del consumidor.'), ('Innovation & AI', 'Innovación y tecnología aplicada al lujo.')]),
         lines2('Próximamente', 'Hacia una plataforma editorial completa', ['Artículos', 'Entrevistas', 'Análisis', 'Opinión', 'Rankings', 'Informes', 'Estudios de mercado', 'Casos de estrategia empresarial']),
-        gallery(['journal-1', 'journal-2', 'journal-3'], 480),
+        gallery(['journal-2', 'journal-3'], 480),
         hablemos('Sigue el análisis del<br>mercado del lujo.', 'Capriccio Journal en LinkedIn.', 'Ir a LinkedIn', LI, True)])
 
 
@@ -468,7 +468,7 @@ def studio():
         band(['Talento humano e inteligencia artificial', 'para soluciones publicitarias más flexibles.']),
         lines2('Modelo híbrido', 'El perfil adecuado según el proyecto', ['Campaña premium / producción física → Modelo real', 'Campaña digital / redes sociales / contenido recurrente → Modelo generado con IA', 'Campaña que combina ambos formatos → Producción híbrida']),
         lines2('Con IA, las marcas disponen de', 'Más flexibilidad creativa', ['Producción de contenidos a medida', 'Diferentes escenarios y localizaciones', 'Continuidad visual', 'Creación de campañas digitales'], False),
-        gallery(['studio-1', 'studio-2', 'studio-3'], 480),
+        gallery(['studio-2', 'studio-3'], 480),
         hablemos('Una nueva generación de<br>agencia de modelos.', 'Cuéntanos tu campaña.', 'Solicitar una campaña')])
 
 

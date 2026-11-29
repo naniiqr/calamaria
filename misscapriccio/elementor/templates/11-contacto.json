@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "e531696",
+   "id": "ccb1c51",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -43,7 +43,7 @@
    },
    "elements": [
     {
-     "id": "0eba0ea",
+     "id": "b34e8ec",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -82,7 +82,7 @@
      "elements": []
     },
     {
-     "id": "ccb1c51",
+     "id": "53b9737",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -122,7 +122,7 @@
      "elements": []
     },
     {
-     "id": "b02e3d8",
+     "id": "16e6fec",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -159,7 +159,7 @@
      "elements": []
     },
     {
-     "id": "2eefa27",
+     "id": "4770a08",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -185,7 +185,7 @@
      "elements": []
     },
     {
-     "id": "4770a08",
+     "id": "7e9ee51",
      "elType": "widget",
      "widgetType": "form",
      "settings": {
@@ -197,7 +197,7 @@
         "field_label": "Nombre",
         "required": "true",
         "width": "100",
-        "_id": "7e9ee51"
+        "_id": "895e8b6"
        },
        {
         "custom_id": "email",
@@ -205,7 +205,7 @@
         "field_label": "Email",
         "required": "true",
         "width": "100",
-        "_id": "b34e8ec"
+        "_id": "eb4ed2e"
        },
        {
         "custom_id": "tipo",
@@ -213,7 +213,7 @@
         "field_label": "Soy",
         "field_options": "Empresa / marca\nCliente privado",
         "width": "100",
-        "_id": "53b9737"
+        "_id": "83c8cb2"
        },
        {
         "custom_id": "message",
@@ -222,7 +222,7 @@
         "required": "true",
         "rows": 4,
         "width": "100",
-        "_id": "16e6fec"
+        "_id": "9212824"
        }
       ],
       "button_text": "Enviar",
@@ -286,7 +286,7 @@
      "elements": []
     },
     {
-     "id": "6ce193c",
+     "id": "0eba0ea",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {

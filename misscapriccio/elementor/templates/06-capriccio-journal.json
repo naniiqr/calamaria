@@ -1732,7 +1732,7 @@
    "isInner": false
   },
   {
-   "id": "d39630d",
+   "id": "256badf",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -1757,7 +1757,7 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 33.333333333333336,
+       "size": 50.0,
        "sizes": []
       },
       "width_tablet": {
@@ -1787,7 +1787,7 @@
        "widgetType": "image",
        "settings": {
         "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/journal-1.jpg",
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/journal-2.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -1821,7 +1821,7 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 33.333333333333336,
+       "size": 50.0,
        "sizes": []
       },
       "width_tablet": {
@@ -1847,70 +1847,6 @@
      "elements": [
       {
        "id": "ce76e9f",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/journal-2.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "full",
-        "align": "center",
-        "_element_width": "initial",
-        "_element_custom_width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 480,
-         "sizes": []
-        },
-        "object_fit": "cover",
-        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    },
-    {
-     "id": "9c9011e",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "width": {
-       "unit": "%",
-       "size": 33.333333333333336,
-       "sizes": []
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "flex_gap": {
-       "column": "0",
-       "row": "0",
-       "isLinked": true,
-       "unit": "px",
-       "size": 0
-      },
-      "background_background": "classic",
-      "background_color": "#1a1a1a"
-     },
-     "elements": [
-      {
-       "id": "256badf",
        "elType": "widget",
        "widgetType": "image",
        "settings": {
@@ -1945,7 +1881,7 @@
    "isInner": true
   },
   {
-   "id": "27e9e06",
+   "id": "effddee",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1984,7 +1920,7 @@
    },
    "elements": [
     {
-     "id": "988af3f",
+     "id": "9c9011e",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2023,7 +1959,7 @@
      "elements": []
     },
     {
-     "id": "faf5549",
+     "id": "d39630d",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -2049,7 +1985,7 @@
      "elements": []
     },
     {
-     "id": "796f74a",
+     "id": "988af3f",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2089,7 +2025,7 @@
      "elements": []
     },
     {
-     "id": "a842bc1",
+     "id": "faf5549",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -2126,7 +2062,7 @@
      "elements": []
     },
     {
-     "id": "effddee",
+     "id": "796f74a",
      "elType": "widget",
      "widgetType": "button",
      "settings": {
@@ -2188,7 +2124,7 @@
      "elements": []
     },
     {
-     "id": "59b44e9",
+     "id": "a842bc1",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {

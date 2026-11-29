@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "2188287",
+   "id": "8c74fc1",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -35,7 +35,7 @@
    },
    "elements": [
     {
-     "id": "8c74fc1",
+     "id": "59b44e9",
      "elType": "widget",
      "widgetType": "image",
      "settings": {
@@ -69,7 +69,7 @@
      "elements": []
     },
     {
-     "id": "8c5c715",
+     "id": "27e9e06",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -113,7 +113,7 @@
    "isInner": false
   },
   {
-   "id": "1a4f44f",
+   "id": "b9f3635",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -152,7 +152,7 @@
    },
    "elements": [
     {
-     "id": "a651144",
+     "id": "f88c422",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -170,7 +170,7 @@
      },
      "elements": [
       {
-       "id": "03a56cc",
+       "id": "2188287",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -200,7 +200,7 @@
        },
        "elements": [
         {
-         "id": "057a40b",
+         "id": "8c5c715",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -235,7 +235,7 @@
        "isInner": true
       },
       {
-       "id": "b9f3635",
+       "id": "cca2a92",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -265,7 +265,7 @@
        },
        "elements": [
         {
-         "id": "cca2a92",
+         "id": "057a40b",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -302,7 +302,7 @@
          "elements": []
         },
         {
-         "id": "f88c422",
+         "id": "03a56cc",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -348,7 +348,7 @@
    "isInner": false
   },
   {
-   "id": "072a98d",
+   "id": "dfb85c0",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -387,7 +387,7 @@
    },
    "elements": [
     {
-     "id": "3606def",
+     "id": "d37ee91",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -405,7 +405,7 @@
      },
      "elements": [
       {
-       "id": "ef02090",
+       "id": "86ce03f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -435,7 +435,7 @@
        },
        "elements": [
         {
-         "id": "86ce03f",
+         "id": "a651144",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -474,7 +474,7 @@
          "elements": []
         },
         {
-         "id": "bfdefc1",
+         "id": "1a4f44f",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -509,7 +509,7 @@
        "isInner": true
       },
       {
-       "id": "dfb85c0",
+       "id": "31dec4f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -539,7 +539,7 @@
        },
        "elements": [
         {
-         "id": "d37ee91",
+         "id": "df2a8b7",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -550,7 +550,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "23a5ef8"
+            "_id": "bfdefc1"
            },
            {
             "text": "Contratar personal",
@@ -558,7 +558,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "6f0e228"
+            "_id": "ef02090"
            },
            {
             "text": "Crear una estructura comercial",
@@ -566,7 +566,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "fc8e80b"
+            "_id": "23a5ef8"
            },
            {
             "text": "Asumir alquileres y costes fijos",
@@ -574,7 +574,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "df2a8b7"
+            "_id": "6f0e228"
            },
            {
             "text": "Gestionar directamente el nuevo mercado",
@@ -582,7 +582,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "31dec4f"
+            "_id": "fc8e80b"
            }
           ],
           "view": "traditional",
@@ -637,7 +637,7 @@
    "isInner": false
   },
   {
-   "id": "e8f6e0b",
+   "id": "218e0b7",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -676,7 +676,7 @@
    },
    "elements": [
     {
-     "id": "0f97704",
+     "id": "d58dcdb",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -694,7 +694,7 @@
      },
      "elements": [
       {
-       "id": "4affdcd",
+       "id": "40783f0",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -724,7 +724,7 @@
        },
        "elements": [
         {
-         "id": "40783f0",
+         "id": "3606def",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -763,7 +763,7 @@
          "elements": []
         },
         {
-         "id": "3678bc8",
+         "id": "072a98d",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -798,7 +798,7 @@
        "isInner": true
       },
       {
-       "id": "218e0b7",
+       "id": "6b44680",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -828,7 +828,7 @@
        },
        "elements": [
         {
-         "id": "d58dcdb",
+         "id": "8b5ab3e",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -839,7 +839,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "804c25d"
+            "_id": "3678bc8"
            },
            {
             "text": "Prospección de clientes",
@@ -847,7 +847,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "3d93fd4"
+            "_id": "4affdcd"
            },
            {
             "text": "Generación de oportunidades",
@@ -855,7 +855,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "c38084a"
+            "_id": "804c25d"
            },
            {
             "text": "Presentación de la empresa",
@@ -863,7 +863,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "9620bf0"
+            "_id": "3d93fd4"
            },
            {
             "text": "Contacto con potenciales clientes",
@@ -871,7 +871,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "5374090"
+            "_id": "c38084a"
            },
            {
             "text": "Networking y seguimiento comercial",
@@ -879,7 +879,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "4265bb3"
+            "_id": "9620bf0"
            },
            {
             "text": "Coordinación entre empresa y cliente",
@@ -887,7 +887,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "8b5ab3e"
+            "_id": "5374090"
            },
            {
             "text": "Apoyo en la implantación territorial",
@@ -895,7 +895,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "6b44680"
+            "_id": "4265bb3"
            }
           ],
           "view": "traditional",
@@ -950,7 +950,7 @@
    "isInner": false
   },
   {
-   "id": "754a09c",
+   "id": "5a9196f",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -989,7 +989,7 @@
    },
    "elements": [
     {
-     "id": "bd6b881",
+     "id": "0f97704",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1015,7 +1015,7 @@
      "elements": []
     },
     {
-     "id": "5a9196f",
+     "id": "e8f6e0b",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1047,7 +1047,7 @@
      "elements": []
     },
     {
-     "id": "e5cfedf",
+     "id": "bd6b881",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1076,7 +1076,7 @@
    "isInner": false
   },
   {
-   "id": "9bca3cb",
+   "id": "c6c91b9",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1115,7 +1115,7 @@
    },
    "elements": [
     {
-     "id": "df70301",
+     "id": "82b3359",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1155,7 +1155,7 @@
      "elements": []
     },
     {
-     "id": "70ac06a",
+     "id": "04c9d78",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1194,7 +1194,7 @@
      "elements": []
     },
     {
-     "id": "c6c91b9",
+     "id": "df70301",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1220,7 +1220,7 @@
      "elements": []
     },
     {
-     "id": "2ee0289",
+     "id": "70ac06a",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1238,7 +1238,7 @@
      },
      "elements": [
       {
-       "id": "e77ffe4",
+       "id": "9556585",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1286,7 +1286,7 @@
        },
        "elements": [
         {
-         "id": "a997f35",
+         "id": "e5cfedf",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1324,7 +1324,7 @@
          "elements": []
         },
         {
-         "id": "9556585",
+         "id": "754a09c",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1364,7 +1364,7 @@
          "elements": []
         },
         {
-         "id": "d0a6ec1",
+         "id": "a997f35",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1404,7 +1404,7 @@
        "isInner": true
       },
       {
-       "id": "eaefc4d",
+       "id": "6bae4b5",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1452,7 +1452,7 @@
        },
        "elements": [
         {
-         "id": "844a703",
+         "id": "d0a6ec1",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1490,7 +1490,7 @@
          "elements": []
         },
         {
-         "id": "6bae4b5",
+         "id": "e77ffe4",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1530,7 +1530,7 @@
          "elements": []
         },
         {
-         "id": "d3bf6d0",
+         "id": "844a703",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1570,7 +1570,7 @@
        "isInner": true
       },
       {
-       "id": "8825ae5",
+       "id": "806c10b",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1618,7 +1618,7 @@
        },
        "elements": [
         {
-         "id": "e0cfab4",
+         "id": "d3bf6d0",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1656,7 +1656,7 @@
          "elements": []
         },
         {
-         "id": "806c10b",
+         "id": "eaefc4d",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1696,7 +1696,7 @@
          "elements": []
         },
         {
-         "id": "2179b37",
+         "id": "e0cfab4",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1736,7 +1736,7 @@
        "isInner": true
       },
       {
-       "id": "04c9d78",
+       "id": "8604871",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1784,7 +1784,7 @@
        },
        "elements": [
         {
-         "id": "26debfd",
+         "id": "2179b37",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1822,7 +1822,7 @@
          "elements": []
         },
         {
-         "id": "8604871",
+         "id": "8825ae5",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1862,7 +1862,7 @@
          "elements": []
         },
         {
-         "id": "82b3359",
+         "id": "26debfd",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1908,7 +1908,7 @@
    "isInner": false
   },
   {
-   "id": "8e752fd",
+   "id": "b9a6442",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1947,7 +1947,7 @@
    },
    "elements": [
     {
-     "id": "1ece615",
+     "id": "9e7d6b3",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1965,7 +1965,7 @@
      },
      "elements": [
       {
-       "id": "cc966f4",
+       "id": "0101b81",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1995,7 +1995,7 @@
        },
        "elements": [
         {
-         "id": "0101b81",
+         "id": "2ee0289",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2034,7 +2034,7 @@
          "elements": []
         },
         {
-         "id": "c6aa7d5",
+         "id": "9bca3cb",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2069,7 +2069,7 @@
        "isInner": true
       },
       {
-       "id": "b9a6442",
+       "id": "7936d53",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2099,7 +2099,7 @@
        },
        "elements": [
         {
-         "id": "9e7d6b3",
+         "id": "243d357",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -2110,7 +2110,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "265974a"
+            "_id": "c6aa7d5"
            },
            {
             "text": "Marcas premium y diseñadores",
@@ -2118,7 +2118,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "2c1eea1"
+            "_id": "cc966f4"
            },
            {
             "text": "Productos exclusivos",
@@ -2126,7 +2126,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "243d357"
+            "_id": "265974a"
            },
            {
             "text": "Empresas con una propuesta diferenciadora",
@@ -2134,7 +2134,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "7936d53"
+            "_id": "2c1eea1"
            }
           ],
           "view": "traditional",
@@ -2189,7 +2189,7 @@
    "isInner": false
   },
   {
-   "id": "7b8444d",
+   "id": "87ddaeb",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -2206,6 +2206,70 @@
     "flex_align_items": "stretch"
    },
    "elements": [
+    {
+     "id": "8e752fd",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 33.333333333333336,
+       "sizes": []
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100,
+       "sizes": []
+      },
+      "flex_gap": {
+       "column": "0",
+       "row": "0",
+       "isLinked": true,
+       "unit": "px",
+       "size": 0
+      },
+      "background_background": "classic",
+      "background_color": "#1a1a1a"
+     },
+     "elements": [
+      {
+       "id": "1ece615",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-1.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "align": "center",
+        "_element_width": "initial",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 100,
+         "sizes": []
+        },
+        "height": {
+         "unit": "px",
+         "size": 480,
+         "sizes": []
+        },
+        "object_fit": "cover",
+        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
     {
      "id": "537390e",
      "elType": "container",
@@ -2244,7 +2308,7 @@
        "widgetType": "image",
        "settings": {
         "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-1.jpg",
+         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-2.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -2308,70 +2372,6 @@
        "widgetType": "image",
        "settings": {
         "image": {
-         "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-2.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "full",
-        "align": "center",
-        "_element_width": "initial",
-        "_element_custom_width": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
-        "height": {
-         "unit": "px",
-         "size": 480,
-         "sizes": []
-        },
-        "object_fit": "cover",
-        "custom_css": "selector img{object-fit:cover;width:100%}selector img{filter:grayscale(1);transition:filter .7s ease,transform 1.2s ease}selector:hover img{filter:none}"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    },
-    {
-     "id": "8e31704",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "width": {
-       "unit": "%",
-       "size": 33.333333333333336,
-       "sizes": []
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100,
-       "sizes": []
-      },
-      "flex_gap": {
-       "column": "0",
-       "row": "0",
-       "isLinked": true,
-       "unit": "px",
-       "size": 0
-      },
-      "background_background": "classic",
-      "background_color": "#1a1a1a"
-     },
-     "elements": [
-      {
-       "id": "87ddaeb",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
          "url": "https://naniiqr.github.io/calamaria/misscapriccio/img/bp-3.jpg",
          "id": "",
          "alt": "",
@@ -2402,7 +2402,7 @@
    "isInner": true
   },
   {
-   "id": "3f9d52f",
+   "id": "8f6f915",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -2441,7 +2441,7 @@
    },
    "elements": [
     {
-     "id": "c8c614b",
+     "id": "8e31704",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2480,7 +2480,7 @@
      "elements": []
     },
     {
-     "id": "c6c80e2",
+     "id": "7b8444d",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -2506,7 +2506,7 @@
      "elements": []
     },
     {
-     "id": "1b29fc9",
+     "id": "c8c614b",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2546,7 +2546,7 @@
      "elements": []
     },
     {
-     "id": "e21b37c",
+     "id": "c6c80e2",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -2583,7 +2583,7 @@
      "elements": []
     },
     {
-     "id": "8f6f915",
+     "id": "1b29fc9",
      "elType": "widget",
      "widgetType": "button",
      "settings": {
@@ -2645,7 +2645,7 @@
      "elements": []
     },
     {
-     "id": "0e8bec9",
+     "id": "e21b37c",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
