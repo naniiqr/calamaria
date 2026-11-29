@@ -1,12 +1,12 @@
 # SEO por página: (nombre, slug, keyword, metatítulo, metadescripción)
 # Regla: metatítulo (<=60) y metadescripción (120-160) EMPIEZAN por la keyword.
 SEO = {
- '01-inicio': ('Inicio', '/', 'MissCapriccio', 'MissCapriccio | Eventos, asistencia privada y marcas de lujo',
-   'MissCapriccio conecta marcas, empresas, talento y oportunidades del mundo del lujo: eventos, asistencia personal, representación de marcas, Journal y Studio.'),
+ '01-inicio': ('Inicio', '/', 'agencia de eventos de lujo', 'Agencia de eventos de lujo | MissCapriccio',
+   'Agencia de eventos de lujo con asistencia personal privada y representación de marcas: diseñamos experiencias a medida con discreción y atención al detalle.'),
  '02-misscapriccio': ('MissCapriccio', 'misscapriccio', 'experiencias de lujo a medida', 'Experiencias de lujo a medida | MissCapriccio',
    'Experiencias de lujo a medida: eventos exclusivos, asistencia personal privada y representación de marcas, gestionados con discreción y atención al detalle.'),
- '03-eventos': ('Organización de Eventos', 'eventos', 'organización de eventos de lujo', 'Organización de eventos de lujo | MissCapriccio',
-   'Organización de eventos de lujo a medida: corporativos, privados y activaciones de marca, con espacios exclusivos, gastronomía y coordinación integral.'),
+ '03-eventos': ('Organización de Eventos', 'eventos', 'organización de eventos exclusivos', 'Organización de eventos exclusivos | MissCapriccio',
+   'Organización de eventos exclusivos a medida: corporativos, privados y activaciones de marca, con espacios únicos, gastronomía y coordinación integral.'),
  '04-personal-assistance': ('Personal Assistance', 'concierge', 'asistente personal privado', 'Asistente personal privado y concierge | MissCapriccio',
    'Asistente personal privado para reservas exclusivas, agenda, viajes y experiencias a medida. Gestionamos con discreción todo lo que necesitas.'),
  '05-luxury-brand-manager': ('Luxury Brand Manager', 'marcas', 'representación de marcas de lujo', 'Representación de marcas de lujo | MissCapriccio',
