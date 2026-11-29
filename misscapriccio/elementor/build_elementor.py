@@ -59,6 +59,7 @@ def W(kind, settings):
 
 
 def C(children, inner=False, **s):
+    s.setdefault('padding', pad(0))
     return {'id': uid(), 'elType': 'container', 'settings': s, 'elements': children, 'isInner': inner}
 
 
@@ -69,13 +70,15 @@ def link(url, ext=False):
 
 
 def heading(text, tag='h2', color=BLACK, align='left', font=SERIF, size=40, size_m=None, italic=True, weight='300',
-            ls=None, upper=False, anim=None, mb=None, url=None, css=None, lh=1.15):
+            ls=None, upper=False, anim=None, mb=None, url=None, css=None, lh=1.15, ls_m=None):
     s = {'title': text, 'header_size': tag, 'title_color': color, 'align': align}
-    s.update(typo(font, size, weight, ls, upper, italic, lh, size_m))
+    s.update(typo(font, size, weight, ls, upper, italic, lh, size_m, ls_m))
     if anim: s['_animation'] = anim
     if mb is not None: s['_margin'] = pad(0, 0, mb, 0)
     if url: s['link'] = link(url)
-    if css: s['custom_css'] = css
+    c = css or ''
+    if url: c = 'selector a{color:inherit;transition:color .3s}selector a:hover{color:%s}' % GOLD + c
+    if c: s['custom_css'] = c
     return W('heading', s)
 
 
@@ -85,8 +88,9 @@ def eyebrow(text, color=GOLD, align='left'):
 
 def text(html, color=TXT, align='left', font=SERIF, size=20, size_m=18, anim=None, mb=14):
     s = {'editor': html, 'text_color': color, 'align': align, '_margin': pad(0, 0, mb, 0)}
-    s.update(typo(font, size, '400' if font == SERIF else '300', None, False, False, 1.7, size_m))
+    s.update(typo(font, size, '300', None, False, False, 1.7, size_m))
     if anim: s['_animation'] = anim
+    s['custom_css'] = 'selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}'
     return W('text-editor', s)
 
 
@@ -120,11 +124,13 @@ def image(name, ratio_h=None, gray=False, align='center', css=None, anim=None, a
 
 def ilist(items, inline=False, divider=True):
     s = {'icon_list': [{'text': t, 'selected_icon': {'value': 'fas fa-minus', 'library': 'fa-solid'}, '_id': uid()} for t in items],
-         'view': 'inline' if inline else 'traditional', 'icon_color': GOLD, 'icon_size': px(8), 'text_color': TXT,
-         'text_indent': px(14), 'space_between': px(10)}
+         'view': 'inline' if inline else 'traditional', 'icon_color': GOLD, 'icon_size': px(8), 'text_color': MUTED,
+         'text_indent': px(14), 'space_between': px(0)}
     if divider:
         s.update({'divider': 'yes', 'divider_style': 'solid', 'divider_weight': px(1), 'divider_color': 'rgba(184,160,106,.35)'})
-    s.update(typo(SANS, 13, '300', .4))
+    s.update(typo(SERIF, 17.6, '300', None, False, False, 1.5, 17))
+    s['_padding'] = pad(0)
+    s['custom_css'] = 'selector .elementor-icon-list-item{padding:12px 0}'
     return W('icon-list', s)
 
 # ------------------------------------------------------------------ layout
@@ -133,13 +139,13 @@ def ilist(items, inline=False, divider=True):
 def section(children, bg='#ffffff', top=96, bottom=None, width=1120, align='stretch', gap=0, **extra):
     bottom = top if bottom is None else bottom
     s = {'content_width': 'boxed', 'boxed_width': px(width), 'flex_direction': 'column', 'flex_gap': {'column': str(gap), 'row': str(gap), 'isLinked': True, 'unit': 'px', 'size': gap},
-         'flex_align_items': align, 'padding': pad(top, 24, bottom, 24), 'padding_mobile': pad(60, 20, 60, 20),
+         'flex_align_items': align, 'padding': pad(top, 40, bottom, 40), 'padding_mobile': pad(min(top, 96), 24, min(bottom, 96), 24),
          'background_background': 'classic', 'background_color': bg}
     s.update(extra)
     return C(children, False, **s)
 
 
-def row(children, gap=48, wrap=True, align='center', mobile_col=True, inner=True, **extra):
+def row(children, gap=48, wrap=False, align='center', mobile_col=True, inner=True, **extra):
     s = {'content_width': 'full', 'flex_direction': 'row', 'flex_direction_mobile': 'column' if mobile_col else 'row',
          'flex_gap': {'column': str(gap), 'row': str(gap), 'isLinked': True, 'unit': 'px', 'size': gap},
          'flex_wrap': 'wrap' if wrap else 'nowrap', 'flex_align_items': align}
@@ -148,7 +154,7 @@ def row(children, gap=48, wrap=True, align='center', mobile_col=True, inner=True
 
 
 def col(children, pct=50, gap=0, **extra):
-    s = {'content_width': 'full', 'flex_direction': 'column', 'width': px(pct, '%'), 'width_tablet': px(100, '%'), 'width_mobile': px(100, '%'),
+    s = {'content_width': 'full', 'flex_direction': 'column', 'width': px(pct, '%'), 'width_mobile': px(100, '%'),
          'flex_gap': {'column': str(gap), 'row': str(gap), 'isLinked': True, 'unit': 'px', 'size': gap}}
     s.update(extra)
     return C(children, True, **s)
@@ -214,12 +220,13 @@ def tile(name, title, sub, url):
     img['settings']['_offset_y'] = px(0)
     h = heading(title, 'h2', '#ffffff', 'left', SERIF, 40, 30, mb=8, url=url,
                 css='selector a{color:#fff;transition:color .4s}selector a:hover{color:%s}' % GOLD)
-    s = eyebrow(sub, '#ffffff', 'left')
-    return col([img, h, s], 50, 0, min_height=px(448), flex_justify_content='flex-end', padding=pad(40),
-               background_background='gradient', background_color='rgba(0,0,0,0)', background_color_b='rgba(0,0,0,.68)',
-               background_gradient_type='linear', background_gradient_angle={'unit': 'deg', 'size': 180, 'sizes': []},
-               background_color_stop=px(40, '%'),
-               custom_css='selector{position:relative;overflow:hidden;background-color:#1a1a1a}selector>.elementor-widget:not(:first-child){position:relative;z-index:2}')
+    kids = [img, h] + ([eyebrow(sub, '#ffffff', 'left')] if sub else [])
+    return col(kids, 50, 0, min_height=px(448), min_height_mobile=px(320), flex_justify_content='flex-end', padding=pad(40), padding_mobile=pad(28),
+               background_background='classic', background_color='#1a1a1a',
+               custom_css=('selector{position:relative;overflow:hidden}'
+                           'selector::before{content:"";position:absolute;left:0;right:0;bottom:0;height:70%;background:linear-gradient(to bottom,transparent,rgba(0,0,0,.65));pointer-events:none;z-index:1}'
+                           'selector>.elementor-widget:not(:first-child){position:relative;z-index:2}'
+                           'selector:hover img{filter:none}selector:hover .elementor-heading-title a{color:' + GOLD + '}'))
 
 # ------------------------------------------------------------------ patrones (idénticos a las páginas actuales de misscapriccio.com)
 MUT = MUTED
@@ -266,14 +273,14 @@ def P(slug):
 def hero_c(img, title, vh=70):
     im = image(img, None, True, css='selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover}')
     im['settings'].update({'_position': 'absolute', '_offset_x': px(0), '_offset_y': px(0)})
-    h = heading(title, 'h1', '#ffffff', 'center', SERIF, 64, 40, mb=0, anim='fadeIn', css='selector{position:relative;z-index:2}')
+    h = heading(title, 'h1', '#ffffff', 'center', SERIF, 64, 48, mb=0, anim='fadeIn', css='selector{position:relative;z-index:2}')
     return C([im, h], False, content_width='full', flex_direction='column', flex_justify_content='center', flex_align_items='center', min_height=px(vh, 'vh'), min_height_mobile=px(60, 'vh'),
              padding=pad(0, 24), background_background='classic', background_color='#1a1a1a',
              custom_css='selector{position:relative;overflow:hidden}selector:hover img{filter:none}selector::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.38);pointer-events:none;z-index:1}')
 
 
 def quote_text(q, paras):
-    return section([row([col([heading('“%s”' % q, 'p', GOLD, 'left', SERIF, 38, 28, lh=1.2, anim='fadeInUp')], 50),
+    return section([row([col([heading('“%s”' % q, 'p', GOLD, 'left', SERIF, 38, 30, lh=1.2, anim='fadeInUp')], 50),
                          col([text(p, MUT, 'left', SERIF, 17.6, 17, mb=24) for p in paras], 50)], 96, align='flex-start')], top=128, width=1100)
 
 
@@ -282,13 +289,13 @@ def steps_c(title, sub, items):
     for i, (a, b) in enumerate(items):
         bw = {'unit': 'px', 'top': '0', 'right': '0', 'bottom': '0', 'left': '0' if i == 0 else '1', 'isLinked': False}
         cols.append(col([heading('0%d' % (i + 1), 'p', GOLD, 'left', SERIF, 56, 44, False, '300', mb=24, lh=1), heading(a, 'h3', BLACK, 'left', SERIF, 24, 22, mb=16, anim='fadeInUp'), text(b, BLACK, 'left', SERIF, 16, 16, mb=0)], 25, 0,
-                        padding=pad(24, 32), border_border='solid', border_width=bw, border_color='rgba(184,160,106,.2)'))
-    head = [heading(title, 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), eyebrow(sub, GOLD, 'center'), rule('center', GOLD, 40)]
+                        padding=pad(24, 32), border_border='solid', border_width=bw, border_width_mobile={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': True}, border_color='rgba(184,160,106,.2)'))
+    head = [heading(title, 'h2', BLACK, 'center', SERIF, 48, 36, anim='fadeInUp', mb=24), eyebrow(sub, GOLD, 'center'), rule('center', GOLD, 40)]
     return section(head + [row(cols, 0, align='stretch')], top=16, bottom=128, width=1200, gap=0)
 
 
 def band(lines, top=160):
-    return section([rule('center', GOLD, 60), heading('<br>'.join(lines), 'p', '#ffffff', 'center', SERIF, 40, 28, anim='fadeIn', lh=1.3), rule('center', GOLD, 60)],
+    return section([rule('center', GOLD, 60), heading('<br>'.join(lines), 'p', '#ffffff', 'center', SERIF, 40, 32, anim='fadeIn', lh=1.3), rule('center', GOLD, 60)],
                    bg=BLACK, top=top, width=900, align='center', gap=24)
 
 
@@ -298,9 +305,9 @@ def incl_c(eb, title, items, cols=3):
     for i, (a, b) in enumerate(items):
         bw = {'unit': 'px', 'top': '0', 'right': '1' if i % cols != cols - 1 else '0', 'bottom': '1' if i < n - (n % cols or cols) else '0', 'left': '0', 'isLinked': False}
         cells.append(col([heading(a, 'h3', GOLD, 'left', SERIF, 24, 22, False, '600', mb=16), text(b, BLACK, 'left', SERIF, 15.2, 15, mb=0)], 100 / cols, 0,
-                         padding=pad(48, 32), border_border='solid', border_width=bw, border_color='rgba(184,160,106,.2)'))
+                         padding=pad(48, 32), border_border='solid', border_width=bw, border_width_mobile={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False}, border_color='rgba(184,160,106,.2)'))
     rows = [row(cells[i:i + cols], 0, align='stretch') for i in range(0, n, cols)]
-    head = [eyebrow(eb, GOLD, 'center'), heading(title, 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), rule('center', GOLD, 40)]
+    head = [eyebrow(eb, GOLD, 'center'), heading(title, 'h2', BLACK, 'center', SERIF, 48, 36, anim='fadeInUp', mb=24), rule('center', GOLD, 40)]
     return section(head + rows, top=128, width=1200)
 
 
@@ -310,7 +317,7 @@ def lines2(eb, title, items, soft=True):
 
 
 def hablemos(h, p, label='Contactar', url='/contacto/', ext=False, insta=True):
-    kids = [eyebrow('Hablemos', GOLD, 'center'), rule('center', GOLD, 40), heading(h, 'h2', BLACK, 'center', SERIF, 48, 32, anim='fadeInUp', mb=24, lh=1.2),
+    kids = [eyebrow('Hablemos', GOLD, 'center'), rule('center', GOLD, 40), heading(h, 'h2', BLACK, 'center', SERIF, 48, 40, anim='fadeInUp', mb=24, lh=1.2),
             text(p, MUT, 'center', SERIF, 16, 16, mb=32), button(label, url, 'gold', ext, 'center')]
     if insta:
         kids.append(heading('Instagram', 'p', MUT, 'center', SANS, 9, 9, False, '300', 3.5, True, url=IG, mb=0, lh=1.7))
@@ -318,7 +325,7 @@ def hablemos(h, p, label='Contactar', url='/contacto/', ext=False, insta=True):
 
 
 def final_black(h='¿Hablamos?', label='Contacto'):
-    return section([heading(h, 'h2', '#ffffff', 'center', SERIF, 48, 34, mb=32), button(label, '/contacto/', 'gold', False, 'center')], bg=BLACK, top=96, width=800, align='center')
+    return section([heading(h, 'h2', '#ffffff', 'center', SERIF, 48, 36, mb=32), button(label, '/contacto/', 'gold', False, 'center')], bg=BLACK, top=96, width=800, align='center')
 
 
 def home_tile(img, title, sub, slug):
@@ -326,7 +333,7 @@ def home_tile(img, title, sub, slug):
 
 
 def contact_paths():
-    return section([eyebrow('Contacto', GOLD, 'center'), heading('Dos vías de entrada', 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), rule('center', GOLD, 40),
+    return section([eyebrow('Contacto', GOLD, 'center'), heading('Dos vías de entrada', 'h2', BLACK, 'center', SERIF, 48, 36, anim='fadeInUp', mb=24), rule('center', GOLD, 40),
                     row([card([heading('Soy una empresa / marca', 'h3', BLACK, 'left', SERIF, 30, 26, mb=16), text('Representación · Expansión comercial · Organización de un evento · Campaña publicitaria · Incorporar mi marca al ecosistema', MUT, 'left', SERIF, 16, 16)], 50, SOFT, 48, 40, True),
                          card([heading('Soy cliente privado', 'h3', BLACK, 'left', SERIF, 30, 26, mb=16), text('Asistencia personal · Organización de una experiencia · Servicio privado', MUT, 'left', SERIF, 16, 16)], 50, SOFT, 48, 40, True)], 0, align='stretch')],
                    bg=SOFT, top=128, width=1000)
@@ -335,7 +342,7 @@ def contact_paths():
 
 
 def home():
-    hero = section([heading('MissCapriccio', 'h1', BLACK, 'center', SANS, 48, 24, False, '300', 24, True, anim='fadeInUp', mb=14), eyebrow('Luxury · Strategy · Connections', GOLD, 'center'), rule('center', GOLD, 60),
+    hero = section([heading('MissCapriccio', 'h1', BLACK, 'center', SANS, 48, 26, False, '300', 24, True, anim='fadeInUp', mb=14, ls_m=9), eyebrow('Luxury · Strategy · Connections', GOLD, 'center'), rule('center', GOLD, 60),
                     heading('Una plataforma que conecta marcas, empresas, talento y oportunidades dentro del mercado del lujo.', 'p', MUT, 'center', SERIF, 21.6, 19, anim='fadeInUp', lh=1.6)],
                    top=130, bottom=60, width=720, align='center')
     grid = C([row([home_tile('eventos', 'MissCapriccio', 'Eventos · Asistencia privada · Representación', 'misscapriccio'), home_tile('journal-1', 'Capriccio Journal', 'Noticias · Análisis · Estrategia', 'journal')], 2, mobile_col=True, align='stretch'),
@@ -349,7 +356,7 @@ def home():
                    border_border='solid', border_color='rgba(184,160,106,.45)', border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False}, flex_justify_content='center')
     pairs = [pair(a, b) for a, b in [('Marcas', 'Clientes'), ('Empresas', 'Mercados'), ('Talento', 'Marcas'), ('Información', 'Estrategia'), ('Oportunidades', 'Personas')]]
     pairs[0]['settings']['border_width'] = {'unit': 'px', 'top': '1', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False}
-    conn = section([eyebrow('MissCapriccio connects', GOLD, 'center'), heading('Conectamos', 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), rule('center', GOLD, 40), *pairs], bg=SOFT, top=128, width=760)
+    conn = section([eyebrow('MissCapriccio connects', GOLD, 'center'), heading('Conectamos', 'h2', BLACK, 'center', SERIF, 48, 36, anim='fadeInUp', mb=24), rule('center', GOLD, 40), *pairs], bg=SOFT, top=128, width=760)
     eco = incl_c('El ecosistema', 'Cuatro divisiones, una misma red', [
         ('MissCapriccio', 'Eventos · Asistencia privada · Representación. Creamos experiencias y representamos marcas.'), ('Capriccio Journal', 'Noticias · Análisis · Estrategia. Analizamos el mercado y las estrategias que lo transforman.'),
         ('Capriccio Business Partner', 'Representación · Expansión · Desarrollo comercial. Conectamos empresas con nuevos mercados y oportunidades comerciales.'),
@@ -412,7 +419,7 @@ def marcas():
 
 
 def carla():
-    h1 = heading('Carla Solà', 'h1', '#ffffff', 'left', SERIF, 64, 40, mb=0, anim='fadeInRight', css='selector{position:relative;z-index:2}')
+    h1 = heading('Carla Solà', 'h1', '#ffffff', 'left', SERIF, 64, 36, mb=0, anim='fadeInRight', css='selector{position:relative;z-index:2}')
     ey = eyebrow('Fundadora', GOLD, 'left'); ey['settings']['custom_css'] = 'selector{position:relative;z-index:2}'
     im = image('carla', None, False, css='selector{position:absolute;inset:0}selector img{height:100%;width:100%;object-fit:cover;object-position:center top}')
     im['settings'].update({'_position': 'absolute', '_offset_x': px(0), '_offset_y': px(0)})
@@ -427,9 +434,9 @@ def carla():
                         'A lo largo de su trayectoria, ha trabajado en la optimización de restaurantes, la gestión de espacios y la creación de experiencias personalizadas, entendiendo que cada detalle influye directamente en la percepción y el éxito de un proyecto.',
                         'Su enfoque va más allá de la organización o la gestión: Carla concibe cada marca, espacio o evento como una experiencia global que debe emocionar, funcionar y perdurar en el recuerdo.',
                         'Hoy, a través de MissCapriccio, canaliza su experiencia para acompañar a clientes y marcas en el desarrollo de proyectos únicos, aportando una mirada estratégica, creativa y profundamente orientada al detalle.']],
-                    row([stat('17+', 'Años de experiencia en lujo', False, 56), stat('Nacional e internacional', 'Presencia de marca'), stat('Cada detalle', 'Desde la idea hasta la ejecución')], 80, True, 'flex-start', padding=pad(96, 0, 0, 0))],
+                    row([stat('17+', 'Años de experiencia en lujo', False, 56), stat('Nacional e internacional', 'Presencia de marca'), stat('Cada detalle', 'Desde la idea hasta la ejecución')], 80, False, 'flex-start', padding=pad(96, 0, 0, 0))],
                    top=128, width=900)
-    work = section([eyebrow('Forma de trabajar', GOLD, 'center'), heading('Lo que guía cada proyecto', 'h2', BLACK, 'center', SERIF, 48, 34, anim='fadeInUp', mb=24), rule('center', GOLD, 40),
+    work = section([eyebrow('Forma de trabajar', GOLD, 'center'), heading('Lo que guía cada proyecto', 'h2', BLACK, 'center', SERIF, 48, 36, anim='fadeInUp', mb=24), rule('center', GOLD, 40),
                     row([col([heading(a, 'h3', BLACK, 'left', SERIF, 24, 22, mb=16), text(b, MUT, 'left', SERIF, 16, 16, mb=0)], 33.33, 0, padding=pad(24, 32),
                              border_border='solid', border_color='rgba(184,160,106,.2)', border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '0', 'left': '0' if i == 0 else '1', 'isLinked': False})
                          for i, (a, b) in enumerate([('Sensibilidad estética', 'Cada proyecto tiene una identidad visual y emocional. La cuidamos desde el primer detalle hasta el último.'), ('Excelencia operativa', 'La belleza sin ejecución no existe. Cada idea se traduce en un proceso riguroso y sin fisuras.'),
@@ -475,7 +482,7 @@ def studio():
 
 
 def proyectos():
-    head = section([eyebrow('Portfolio', MUT), heading('Proyectos', 'h1', BLACK, 'left', SERIF, 48, 34, lh=1.2, mb=16, anim='fadeInUp'), text('MissCapriccio no solo comunica servicios: ejecuta proyectos.', MUT, 'left', SERIF, 20, 18, mb=24), rule('left', GOLD, 60)], top=128, bottom=64, width=900)
+    head = section([eyebrow('Portfolio', MUT), heading('Proyectos', 'h1', BLACK, 'left', SERIF, 48, 36, lh=1.2, mb=16, anim='fadeInUp'), text('MissCapriccio no solo comunica servicios: ejecuta proyectos.', MUT, 'left', SERIF, 20, 18, mb=24), rule('left', GOLD, 60)], top=128, bottom=64, width=900)
     cells = [('eventos', 'Eventos', 'eventos'), ('marcas', 'Marcas representadas', 'marcas'), ('studio-3', 'Campañas y modelos', 'studio'), ('evento-corporativo', 'Colaboraciones', 'misscapriccio'), ('bp-3', 'Proyectos comerciales', 'business-partner'), ('journal-1', 'Casos de éxito', 'journal')]
     rows = [row([tile(i, t, '', P(s)) for i, t, s in cells[k:k + 3]], 2, mobile_col=True, align='stretch') for k in (0, 3)]
     for r in rows:
@@ -515,7 +522,7 @@ def footer():
     right = col([eyebrow('Contacto', GOLD, 'right'), heading('carla@misscapriccio.com', 'p', MUT, 'right', SERIF, 16, 16, False, '400', url=MAIL, mb=16), heading('Instagram', 'p', MUT, 'right', SANS, 9, 9, False, '300', 3, True, url=IG, mb=0, lh=1.7)], 33.33)
     bar = row([eyebrow('© 2025 MissCapriccio · Carla Solà', MUT), heading('Diseñado con criterio.', 'p', MUT, 'right', SERIF, 16, 16, True, mb=0)], 10, True, 'center', True, flex_justify_content='space-between', padding=pad(24, 64),
               border_border='solid', border_color='rgba(184,160,106,.3)', border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})
-    top = C([row([left, mid, right], 32, True, 'flex-start', True)], False, content_width='full', padding=pad(80, 64), padding_mobile=pad(56, 24), border_border='solid', border_color='rgba(184,160,106,.5)',
+    top = C([row([left, mid, right], 32, False, 'flex-start', True)], False, content_width='full', padding=pad(80, 64), padding_mobile=pad(56, 24), border_border='solid', border_color='rgba(184,160,106,.5)',
             border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})
     return tpl('MissCapriccio — Pie', [top, bar], 'footer')
 

@@ -50,8 +50,16 @@
        "unit": "px",
        "size": 32
       },
-      "flex_wrap": "wrap",
-      "flex_align_items": "flex-start"
+      "flex_wrap": "nowrap",
+      "flex_align_items": "flex-start",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
      },
      "elements": [
       {
@@ -65,11 +73,6 @@
          "size": 33.33,
          "sizes": []
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
         "width_mobile": {
          "unit": "%",
          "size": 100,
@@ -81,6 +84,14 @@
          "isLinked": true,
          "unit": "px",
          "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
         }
        },
        "elements": [
@@ -141,7 +152,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 16,
@@ -156,7 +167,8 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         }
@@ -174,11 +186,6 @@
          "size": 33.33,
          "sizes": []
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
         "width_mobile": {
          "unit": "%",
          "size": 100,
@@ -190,6 +197,14 @@
          "isLinked": true,
          "unit": "px",
          "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
         }
        },
        "elements": [
@@ -326,7 +341,7 @@
            "size": 8,
            "sizes": []
           },
-          "text_color": "#55554f",
+          "text_color": "#888880",
           "text_indent": {
            "unit": "px",
            "size": 14,
@@ -334,22 +349,36 @@
           },
           "space_between": {
            "unit": "px",
-           "size": 10,
+           "size": 0,
            "sizes": []
           },
           "typography_typography": "custom",
-          "typography_font_family": "Montserrat",
+          "typography_font_family": "Cormorant Garamond",
           "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
-           "size": 13,
+           "size": 17.6,
            "sizes": []
           },
-          "typography_letter_spacing": {
+          "typography_font_size_mobile": {
            "unit": "px",
-           "size": 0.4,
+           "size": 17,
            "sizes": []
-          }
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "custom_css": "selector .elementor-icon-list-item{padding:12px 0}"
          },
          "elements": []
         }
@@ -367,11 +396,6 @@
          "size": 33.33,
          "sizes": []
         },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
-         "sizes": []
-        },
         "width_mobile": {
          "unit": "%",
          "size": 100,
@@ -383,6 +407,14 @@
          "isLinked": true,
          "unit": "px",
          "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
         }
        },
        "elements": [
@@ -465,7 +497,8 @@
            "is_external": "",
            "nofollow": "",
            "custom_attributes": ""
-          }
+          },
+          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
          },
          "elements": []
         },
@@ -515,7 +548,8 @@
            "is_external": "",
            "nofollow": "",
            "custom_attributes": ""
-          }
+          },
+          "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
          },
          "elements": []
         }

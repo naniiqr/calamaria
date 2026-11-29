@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "5675f6a",
+   "id": "3a12917",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -35,7 +35,7 @@
    },
    "elements": [
     {
-     "id": "7857297",
+     "id": "3870380",
      "elType": "widget",
      "widgetType": "image",
      "settings": {
@@ -69,7 +69,7 @@
      "elements": []
     },
     {
-     "id": "325b55d",
+     "id": "1a26f88",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -87,7 +87,7 @@
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 40,
+       "size": 48,
        "sizes": []
       },
       "typography_font_style": "italic",
@@ -113,7 +113,7 @@
    "isInner": false
   },
   {
-   "id": "d726c86",
+   "id": "fc39472",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -134,17 +134,17 @@
     "padding": {
      "unit": "px",
      "top": "128",
-     "right": "24",
+     "right": "40",
      "bottom": "128",
-     "left": "24",
+     "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "60",
-     "right": "20",
-     "bottom": "60",
-     "left": "20",
+     "top": "96",
+     "right": "24",
+     "bottom": "96",
+     "left": "24",
      "isLinked": false
     },
     "background_background": "classic",
@@ -152,7 +152,7 @@
    },
    "elements": [
     {
-     "id": "9c3a23c",
+     "id": "9fc2d0a",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -165,12 +165,20 @@
        "unit": "px",
        "size": 96
       },
-      "flex_wrap": "wrap",
-      "flex_align_items": "flex-start"
+      "flex_wrap": "nowrap",
+      "flex_align_items": "flex-start",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
      },
      "elements": [
       {
-       "id": "7b8f2ab",
+       "id": "325b55d",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -178,11 +186,6 @@
         "width": {
          "unit": "%",
          "size": 50,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -196,11 +199,19 @@
          "isLinked": true,
          "unit": "px",
          "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
         }
        },
        "elements": [
         {
-         "id": "3451d01",
+         "id": "7857297",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -218,7 +229,7 @@
           },
           "typography_font_size_mobile": {
            "unit": "px",
-           "size": 28,
+           "size": 30,
            "sizes": []
           },
           "typography_font_style": "italic",
@@ -235,7 +246,7 @@
        "isInner": true
       },
       {
-       "id": "e67a9b7",
+       "id": "7b8f2ab",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -243,11 +254,6 @@
         "width": {
          "unit": "%",
          "size": 50,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -261,11 +267,19 @@
          "isLinked": true,
          "unit": "px",
          "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
         }
        },
        "elements": [
         {
-         "id": "9fc2d0a",
+         "id": "5675f6a",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -282,7 +296,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 17.6,
@@ -297,12 +311,13 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         },
         {
-         "id": "fc39472",
+         "id": "3451d01",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -319,7 +334,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 17.6,
@@ -334,7 +349,8 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         }
@@ -348,7 +364,7 @@
    "isInner": false
   },
   {
-   "id": "a72991b",
+   "id": "007d103",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -369,17 +385,17 @@
     "padding": {
      "unit": "px",
      "top": "160",
-     "right": "24",
+     "right": "40",
      "bottom": "160",
-     "left": "24",
+     "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "60",
-     "right": "20",
-     "bottom": "60",
-     "left": "20",
+     "top": "96",
+     "right": "24",
+     "bottom": "96",
+     "left": "24",
      "isLinked": false
     },
     "background_background": "classic",
@@ -387,7 +403,7 @@
    },
    "elements": [
     {
-     "id": "007d103",
+     "id": "e67a9b7",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -413,7 +429,7 @@
      "elements": []
     },
     {
-     "id": "7abec53",
+     "id": "9c3a23c",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -431,7 +447,7 @@
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 28,
+       "size": 32,
        "sizes": []
       },
       "typography_font_style": "italic",
@@ -445,7 +461,7 @@
      "elements": []
     },
     {
-     "id": "e8c1474",
+     "id": "d726c86",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -474,7 +490,7 @@
    "isInner": false
   },
   {
-   "id": "f8be883",
+   "id": "16353d0",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -495,17 +511,17 @@
     "padding": {
      "unit": "px",
      "top": "128",
-     "right": "24",
+     "right": "40",
      "bottom": "128",
-     "left": "24",
+     "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "60",
-     "right": "20",
-     "bottom": "60",
-     "left": "20",
+     "top": "96",
+     "right": "24",
+     "bottom": "96",
+     "left": "24",
      "isLinked": false
     },
     "background_background": "classic",
@@ -513,7 +529,7 @@
    },
    "elements": [
     {
-     "id": "16353d0",
+     "id": "ca04c79",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -552,7 +568,7 @@
      "elements": []
     },
     {
-     "id": "cd02c5e",
+     "id": "a2c68e4",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -570,7 +586,7 @@
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 34,
+       "size": 36,
        "sizes": []
       },
       "typography_font_style": "italic",
@@ -592,7 +608,7 @@
      "elements": []
     },
     {
-     "id": "f237e45",
+     "id": "551fd8f",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -618,7 +634,7 @@
      "elements": []
     },
     {
-     "id": "a2c68e4",
+     "id": "2db3997",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -631,12 +647,20 @@
        "unit": "px",
        "size": 0
       },
-      "flex_wrap": "wrap",
-      "flex_align_items": "stretch"
+      "flex_wrap": "nowrap",
+      "flex_align_items": "stretch",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
      },
      "elements": [
       {
-       "id": "a4a45ef",
+       "id": "a72991b",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -644,11 +668,6 @@
         "width": {
          "unit": "%",
          "size": 33.333333333333336,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -680,11 +699,19 @@
          "left": "0",
          "isLinked": false
         },
+        "border_width_mobile": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
         "border_color": "rgba(184,160,106,.2)"
        },
        "elements": [
         {
-         "id": "5810d60",
+         "id": "7abec53",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -722,7 +749,7 @@
          "elements": []
         },
         {
-         "id": "ccb573d",
+         "id": "e8c1474",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -739,7 +766,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 15.2,
@@ -754,7 +781,8 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         }
@@ -762,7 +790,7 @@
        "isInner": true
       },
       {
-       "id": "a91c243",
+       "id": "a4a45ef",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -770,11 +798,6 @@
         "width": {
          "unit": "%",
          "size": 33.333333333333336,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -806,11 +829,19 @@
          "left": "0",
          "isLinked": false
         },
+        "border_width_mobile": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
         "border_color": "rgba(184,160,106,.2)"
        },
        "elements": [
         {
-         "id": "15b40ae",
+         "id": "5810d60",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -848,7 +879,7 @@
          "elements": []
         },
         {
-         "id": "d5ab8b4",
+         "id": "ccb573d",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -865,7 +896,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 15.2,
@@ -880,7 +911,8 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         }
@@ -888,7 +920,7 @@
        "isInner": true
       },
       {
-       "id": "6377140",
+       "id": "a91c243",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -896,11 +928,6 @@
         "width": {
          "unit": "%",
          "size": 33.333333333333336,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -932,11 +959,19 @@
          "left": "0",
          "isLinked": false
         },
+        "border_width_mobile": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
         "border_color": "rgba(184,160,106,.2)"
        },
        "elements": [
         {
-         "id": "1eb2010",
+         "id": "15b40ae",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -974,7 +1009,7 @@
          "elements": []
         },
         {
-         "id": "e8e7278",
+         "id": "d5ab8b4",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -991,7 +1026,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 15.2,
@@ -1006,7 +1041,8 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         }
@@ -1017,7 +1053,7 @@
      "isInner": true
     },
     {
-     "id": "551fd8f",
+     "id": "6f15b6a",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1030,12 +1066,20 @@
        "unit": "px",
        "size": 0
       },
-      "flex_wrap": "wrap",
-      "flex_align_items": "stretch"
+      "flex_wrap": "nowrap",
+      "flex_align_items": "stretch",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
      },
      "elements": [
       {
-       "id": "c009349",
+       "id": "6377140",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1043,11 +1087,6 @@
         "width": {
          "unit": "%",
          "size": 33.333333333333336,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -1079,11 +1118,19 @@
          "left": "0",
          "isLinked": false
         },
+        "border_width_mobile": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
         "border_color": "rgba(184,160,106,.2)"
        },
        "elements": [
         {
-         "id": "c845007",
+         "id": "1eb2010",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1121,7 +1168,7 @@
          "elements": []
         },
         {
-         "id": "b624677",
+         "id": "e8e7278",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1138,7 +1185,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 15.2,
@@ -1153,7 +1200,8 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         }
@@ -1161,7 +1209,7 @@
        "isInner": true
       },
       {
-       "id": "e39639b",
+       "id": "c009349",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1169,11 +1217,6 @@
         "width": {
          "unit": "%",
          "size": 33.333333333333336,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -1205,11 +1248,19 @@
          "left": "0",
          "isLinked": false
         },
+        "border_width_mobile": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
         "border_color": "rgba(184,160,106,.2)"
        },
        "elements": [
         {
-         "id": "330698a",
+         "id": "c845007",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1247,7 +1298,7 @@
          "elements": []
         },
         {
-         "id": "7a605a9",
+         "id": "b624677",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1264,7 +1315,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 15.2,
@@ -1279,7 +1330,8 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         }
@@ -1287,7 +1339,7 @@
        "isInner": true
       },
       {
-       "id": "ca04c79",
+       "id": "e39639b",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1295,11 +1347,6 @@
         "width": {
          "unit": "%",
          "size": 33.333333333333336,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -1331,11 +1378,19 @@
          "left": "0",
          "isLinked": false
         },
+        "border_width_mobile": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "1",
+         "left": "0",
+         "isLinked": false
+        },
         "border_color": "rgba(184,160,106,.2)"
        },
        "elements": [
         {
-         "id": "2db3997",
+         "id": "330698a",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1373,7 +1428,7 @@
          "elements": []
         },
         {
-         "id": "6f15b6a",
+         "id": "7a605a9",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1390,7 +1445,7 @@
           },
           "typography_typography": "custom",
           "typography_font_family": "Cormorant Garamond",
-          "typography_font_weight": "400",
+          "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
            "size": 15.2,
@@ -1405,7 +1460,8 @@
            "unit": "em",
            "size": 1.7,
            "sizes": []
-          }
+          },
+          "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
          },
          "elements": []
         }
@@ -1419,7 +1475,7 @@
    "isInner": false
   },
   {
-   "id": "973f798",
+   "id": "2085963",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1440,17 +1496,17 @@
     "padding": {
      "unit": "px",
      "top": "128",
-     "right": "24",
+     "right": "40",
      "bottom": "128",
-     "left": "24",
+     "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "60",
-     "right": "20",
-     "bottom": "60",
-     "left": "20",
+     "top": "96",
+     "right": "24",
+     "bottom": "96",
+     "left": "24",
      "isLinked": false
     },
     "background_background": "classic",
@@ -1458,7 +1514,7 @@
    },
    "elements": [
     {
-     "id": "26b1cff",
+     "id": "fe3c9c8",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1471,12 +1527,20 @@
        "unit": "px",
        "size": 96
       },
-      "flex_wrap": "wrap",
-      "flex_align_items": "flex-start"
+      "flex_wrap": "nowrap",
+      "flex_align_items": "flex-start",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
      },
      "elements": [
       {
-       "id": "7691b06",
+       "id": "f8be883",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1484,11 +1548,6 @@
         "width": {
          "unit": "%",
          "size": 50,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -1502,11 +1561,19 @@
          "isLinked": true,
          "unit": "px",
          "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
         }
        },
        "elements": [
         {
-         "id": "b8c9817",
+         "id": "cd02c5e",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1545,7 +1612,7 @@
          "elements": []
         },
         {
-         "id": "6555abf",
+         "id": "f237e45",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1580,7 +1647,7 @@
        "isInner": true
       },
       {
-       "id": "070d710",
+       "id": "2b855c1",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1588,11 +1655,6 @@
         "width": {
          "unit": "%",
          "size": 50,
-         "sizes": []
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 100,
          "sizes": []
         },
         "width_mobile": {
@@ -1606,11 +1668,19 @@
          "isLinked": true,
          "unit": "px",
          "size": 0
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
         }
        },
        "elements": [
         {
-         "id": "2085963",
+         "id": "28aaca5",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
@@ -1621,7 +1691,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "66c1494"
+            "_id": "b8c9817"
            },
            {
             "text": "Entrevistas",
@@ -1629,7 +1699,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "be4c5ce"
+            "_id": "6555abf"
            },
            {
             "text": "Análisis",
@@ -1637,7 +1707,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "f26149e"
+            "_id": "7691b06"
            },
            {
             "text": "Opinión",
@@ -1645,7 +1715,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "15bd448"
+            "_id": "66c1494"
            },
            {
             "text": "Rankings",
@@ -1653,7 +1723,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "b98c67c"
+            "_id": "be4c5ce"
            },
            {
             "text": "Informes",
@@ -1661,7 +1731,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "28aaca5"
+            "_id": "f26149e"
            },
            {
             "text": "Estudios de mercado",
@@ -1669,7 +1739,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "2b855c1"
+            "_id": "15bd448"
            },
            {
             "text": "Casos de estrategia empresarial",
@@ -1677,7 +1747,7 @@
              "value": "fas fa-minus",
              "library": "fa-solid"
             },
-            "_id": "fe3c9c8"
+            "_id": "b98c67c"
            }
           ],
           "view": "traditional",
@@ -1687,7 +1757,7 @@
            "size": 8,
            "sizes": []
           },
-          "text_color": "#55554f",
+          "text_color": "#888880",
           "text_indent": {
            "unit": "px",
            "size": 14,
@@ -1695,7 +1765,7 @@
           },
           "space_between": {
            "unit": "px",
-           "size": 10,
+           "size": 0,
            "sizes": []
           },
           "divider": "yes",
@@ -1707,18 +1777,32 @@
           },
           "divider_color": "rgba(184,160,106,.35)",
           "typography_typography": "custom",
-          "typography_font_family": "Montserrat",
+          "typography_font_family": "Cormorant Garamond",
           "typography_font_weight": "300",
           "typography_font_size": {
            "unit": "px",
-           "size": 13,
+           "size": 17.6,
            "sizes": []
           },
-          "typography_letter_spacing": {
+          "typography_font_size_mobile": {
            "unit": "px",
-           "size": 0.4,
+           "size": 17,
            "sizes": []
-          }
+          },
+          "typography_line_height": {
+           "unit": "em",
+           "size": 1.5,
+           "sizes": []
+          },
+          "_padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "custom_css": "selector .elementor-icon-list-item{padding:12px 0}"
          },
          "elements": []
         }
@@ -1732,7 +1816,7 @@
    "isInner": false
   },
   {
-   "id": "256badf",
+   "id": "77216e9",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -1745,12 +1829,20 @@
      "unit": "px",
      "size": 2
     },
-    "flex_wrap": "wrap",
-    "flex_align_items": "stretch"
+    "flex_wrap": "nowrap",
+    "flex_align_items": "stretch",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
    },
    "elements": [
     {
-     "id": "77216e9",
+     "id": "26b1cff",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1758,11 +1850,6 @@
       "width": {
        "unit": "%",
        "size": 50.0,
-       "sizes": []
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100,
        "sizes": []
       },
       "width_mobile": {
@@ -1778,11 +1865,19 @@
        "size": 0
       },
       "background_background": "classic",
-      "background_color": "#1a1a1a"
+      "background_color": "#1a1a1a",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
      },
      "elements": [
       {
-       "id": "e7a4630",
+       "id": "070d710",
        "elType": "widget",
        "widgetType": "image",
        "settings": {
@@ -1814,7 +1909,7 @@
      "isInner": true
     },
     {
-     "id": "a7e6529",
+     "id": "e7a4630",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1822,11 +1917,6 @@
       "width": {
        "unit": "%",
        "size": 50.0,
-       "sizes": []
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100,
        "sizes": []
       },
       "width_mobile": {
@@ -1842,11 +1932,19 @@
        "size": 0
       },
       "background_background": "classic",
-      "background_color": "#1a1a1a"
+      "background_color": "#1a1a1a",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
      },
      "elements": [
       {
-       "id": "ce76e9f",
+       "id": "973f798",
        "elType": "widget",
        "widgetType": "image",
        "settings": {
@@ -1881,7 +1979,7 @@
    "isInner": true
   },
   {
-   "id": "effddee",
+   "id": "faf5549",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1902,17 +2000,17 @@
     "padding": {
      "unit": "px",
      "top": "128",
-     "right": "24",
+     "right": "40",
      "bottom": "128",
-     "left": "24",
+     "left": "40",
      "isLinked": false
     },
     "padding_mobile": {
      "unit": "px",
-     "top": "60",
-     "right": "20",
-     "bottom": "60",
-     "left": "20",
+     "top": "96",
+     "right": "24",
+     "bottom": "96",
+     "left": "24",
      "isLinked": false
     },
     "background_background": "classic",
@@ -1920,7 +2018,7 @@
    },
    "elements": [
     {
-     "id": "9c9011e",
+     "id": "ce76e9f",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -1959,7 +2057,7 @@
      "elements": []
     },
     {
-     "id": "d39630d",
+     "id": "a7e6529",
      "elType": "widget",
      "widgetType": "divider",
      "settings": {
@@ -1985,7 +2083,7 @@
      "elements": []
     },
     {
-     "id": "988af3f",
+     "id": "256badf",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2003,7 +2101,7 @@
       },
       "typography_font_size_mobile": {
        "unit": "px",
-       "size": 32,
+       "size": 40,
        "sizes": []
       },
       "typography_font_style": "italic",
@@ -2025,7 +2123,7 @@
      "elements": []
     },
     {
-     "id": "faf5549",
+     "id": "9c9011e",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -2042,7 +2140,7 @@
       },
       "typography_typography": "custom",
       "typography_font_family": "Cormorant Garamond",
-      "typography_font_weight": "400",
+      "typography_font_weight": "300",
       "typography_font_size": {
        "unit": "px",
        "size": 16,
@@ -2057,12 +2155,13 @@
        "unit": "em",
        "size": 1.7,
        "sizes": []
-      }
+      },
+      "custom_css": "selector p{margin:0 0 .9rem}selector p:last-child{margin-bottom:0}"
      },
      "elements": []
     },
     {
-     "id": "796f74a",
+     "id": "d39630d",
      "elType": "widget",
      "widgetType": "button",
      "settings": {
@@ -2124,7 +2223,7 @@
      "elements": []
     },
     {
-     "id": "a842bc1",
+     "id": "988af3f",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -2169,7 +2268,8 @@
        "is_external": "",
        "nofollow": "",
        "custom_attributes": ""
-      }
+      },
+      "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
      },
      "elements": []
     }

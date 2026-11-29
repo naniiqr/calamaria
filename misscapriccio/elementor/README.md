@@ -26,3 +26,11 @@ Las plantillas apuntan a `https://naniiqr.github.io/calamaria/misscapriccio/img/
 
 ## Regenerar
 `python3 build_elementor.py` → escribe `templates/*.json`.
+
+## Verificación (sin WordPress)
+`tools/render_preview.py plantilla.json salida.html` interpreta una plantilla con las reglas de contenedores flexbox de Elementor
+(anchos, saltos de línea, puntos de corte tablet ≤1024 / móvil ≤767, CSS personalizado y estilos por defecto del tema) para
+revisar escritorio y móvil en el navegador. Es una emulación: la prueba definitiva es importar en Elementor Pro.
+
+Notas de fidelidad aplicadas: tipografías Cormorant Garamond (300) y Montserrat, colores `#b8a06a` / `#0a0a0a` / `#888880` / `#f5f3ef`,
+contenedores con relleno 0 explícito (Elementor pone 10 px por defecto) y filas sin salto de línea para que 50 % + 50 % + separación no se parta.

@@ -104,7 +104,8 @@
        "is_external": "",
        "nofollow": "",
        "custom_attributes": ""
-      }
+      },
+      "custom_css": "selector a{color:inherit;transition:color .3s}selector a:hover{color:#b8a06a}"
      },
      "elements": []
     },
