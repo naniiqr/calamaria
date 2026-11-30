@@ -1974,7 +1974,7 @@
      "settings": {
       "text": "Solicitar una campaña",
       "link": {
-       "url": "https://websfigueres.com/misscapriccio/contacto-misscapriccio/",
+       "url": "/contacto-misscapriccio/",
        "is_external": "",
        "nofollow": "",
        "custom_attributes": ""

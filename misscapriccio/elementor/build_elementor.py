@@ -277,12 +277,15 @@ def tpl(title, content, kind='page'):
 
 LOGICAL = {'misscapriccio': '02-misscapriccio', 'eventos': '03-eventos', 'concierge': '04-personal-assistance', 'marcas': '05-luxury-brand-manager', 'journal': '06-capriccio-journal',
            'business-partner': '07-capriccio-business-partner', 'studio': '08-capriccio-studio', 'proyectos': '09-proyectos', 'carla': '10-quien-es', 'contacto': '11-contacto'}
-HOME = SITE + '/'
+# Enlaces internos: por defecto SOLO la ruta (sin dominio), para que sigan valiendo al cambiar de dominio.
+# MC_LINKS=absolute genera la variante de pruebas con el dominio/subcarpeta actual.
+LINK_BASE = SITE if os.environ.get('MC_LINKS') == 'absolute' else ''
+HOME = LINK_BASE + '/'
 
 
 def P(slug):
     """URL absoluta de una página; el slug es la keyword de su ficha SEO."""
-    return '%s/%s/' % (SITE, SEO[LOGICAL[slug]][1])
+    return '%s/%s/' % (LINK_BASE, SEO[LOGICAL[slug]][1])
 
 
 def hero_c(img, title, vh=70):

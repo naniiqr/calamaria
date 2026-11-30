@@ -2659,7 +2659,7 @@
      "settings": {
       "text": "Contactar",
       "link": {
-       "url": "https://websfigueres.com/misscapriccio/contacto-misscapriccio/",
+       "url": "/contacto-misscapriccio/",
        "is_external": "",
        "nofollow": "",
        "custom_attributes": ""

@@ -11,7 +11,8 @@ import build_elementor as be
 from seo import SEO, SITE
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = '2026-11-29 12:00:00'
-UP = SITE + '/wp-content/uploads/2026/11/'          # ruta final de las imágenes tras importar (carpeta año/mes del adjunto)
+ABS = os.environ.get('MC_LINKS') == 'absolute'
+UP = (SITE if ABS else '') + '/wp-content/uploads/2026/11/'          # ruta final de las imágenes tras importar (carpeta año/mes del adjunto)
 SRC = be.BASE                                         # origen de las imágenes (GitHub Pages)
 HEAD = ('<?xml version="1.0" encoding="UTF-8" ?>\n<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" '
         'xmlns:wfw="http://wellformedweb.org/CommentAPI/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">\n<channel><title>MissCapriccio</title>'
@@ -33,7 +34,7 @@ def item(pid, title, slug, ptype, order, extra, cat='', status='publish', attach
 
 
 def url(key):
-    return '%s/%s/' % (SITE, SEO[key][1])
+    return '%s/%s/' % (SITE if ABS else '', SEO[key][1])
 
 
 def elementor_meta(content, kind, extra=''):
@@ -76,7 +77,8 @@ for n, f in enumerate(sorted(files), 1):
     out += item(9400 + n, stem, stem, 'attachment', 0, meta('_wp_attached_file', '2026/11/' + f), status='inherit',
                 attach='<wp:attachment_url>%s%s</wp:attachment_url>' % (SRC, f))
 
-open(os.path.join(HERE, 'misscapriccio-importar.xml'), 'w', encoding='utf-8').write(out + '</channel></rss>')
+OUTNAME = 'misscapriccio-importar-pruebas.xml' if ABS else 'misscapriccio-importar.xml'
+open(os.path.join(HERE, OUTNAME), 'w', encoding='utf-8').write(out + '</channel></rss>')
 import xml.dom.minidom as x
-d = x.parse(os.path.join(HERE, 'misscapriccio-importar.xml'))
-print('XML ok:', len(d.getElementsByTagName('item')), 'items |', len(files), 'imágenes |', os.path.getsize(os.path.join(HERE, 'misscapriccio-importar.xml')) // 1024, 'KB')
+d = x.parse(os.path.join(HERE, OUTNAME))
+print('XML ok:', len(d.getElementsByTagName('item')), 'items |', len(files), 'imágenes |', os.path.getsize(os.path.join(HERE, OUTNAME)) // 1024, 'KB')
