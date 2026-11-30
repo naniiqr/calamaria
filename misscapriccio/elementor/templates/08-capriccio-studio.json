@@ -1974,7 +1974,7 @@
      "settings": {
       "text": "Solicitar una campaña",
       "link": {
-       "url": "/contacto-misscapriccio/",
+       "url": "/contacto/",
        "is_external": "",
        "nofollow": "",
        "custom_attributes": ""

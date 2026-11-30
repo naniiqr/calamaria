@@ -361,7 +361,7 @@
            "isLinked": false
           },
           "link": {
-           "url": "/organizacion-de-eventos-exclusivos/",
+           "url": "/eventos/",
            "is_external": "",
            "nofollow": "",
            "custom_attributes": ""
@@ -497,7 +497,7 @@
            "isLinked": false
           },
           "link": {
-           "url": "/representacion-de-marcas-de-lujo/",
+           "url": "/marcas/",
            "is_external": "",
            "nofollow": "",
            "custom_attributes": ""
@@ -1277,7 +1277,7 @@
      "settings": {
       "text": "Contactar",
       "link": {
-       "url": "/contacto-misscapriccio/",
+       "url": "/contacto/",
        "is_external": "",
        "nofollow": "",
        "custom_attributes": ""
