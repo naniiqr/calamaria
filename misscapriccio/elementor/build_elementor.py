@@ -54,6 +54,11 @@ def typo(family=SANS, size=None, weight='300', ls=None, upper=False, italic=Fals
     return s
 
 
+def retype(d, group):
+    """typography_xxx -> <group>_xxx  (p. ej. menu_typography_typography, menu_typography_font_family)."""
+    return {group + k[len('typography'):]: v for k, v in d.items()}
+
+
 def W(kind, settings):
     return {'id': uid(), 'elType': 'widget', 'widgetType': kind, 'settings': settings, 'elements': []}
 
@@ -512,7 +517,7 @@ def contacto():
     form = W('form', {'form_name': 'Contacto', 'form_fields': fields, 'button_text': 'Enviar', 'button_align': 'center', 'submit_actions': ['email'], 'email_to': 'carla@misscapriccio.com', 'email_subject': 'Contacto web MissCapriccio',
                       'show_labels': 'yes', 'label_color': MUT, 'field_text_color': BLACK, 'field_background_color': 'rgba(0,0,0,0)', 'field_border_color': 'rgba(184,160,106,.4)', 'field_border_width': {'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
                       'button_background_color': GOLD, 'button_text_color': '#ffffff', 'button_border_radius': pad(0), 'button_text_padding': pad(19, 64), 'row_gap': px(48),
-                      **{k.replace('typography', 'button_typography'): v for k, v in typo(SANS, 10, '300', 4, True).items()}})
+                      **retype(typo(SANS, 10, '300', 4, True), 'button_typography')})
     return tpl('Contacto', [section([eyebrow('Hablemos', MUT), heading('Cada gran experiencia empieza con una conversación.', 'h1', BLACK, 'left', SERIF, 48, 32, lh=1.2, mb=16, anim='fadeInUp'), text('Cuéntanos tu proyecto. Nos encargamos del resto.', MUT, 'left', SERIF, 20, 18, mb=16),
                                     rule('left', GOLD, 60), form, heading('Instagram', 'p', MUT, 'center', SANS, 9, 9, False, '300', 3, True, url=IG, mb=0, lh=1.7)], top=160, bottom=128, width=700, gap=32)])
 
@@ -522,17 +527,21 @@ def contacto():
 def header():
     """Cabecera (Theme Builder): logo + widget Menú de Pro totalmente configurado. Solo hay que asignar el menú 'MissCapriccio'."""
     logo = heading('MissCapriccio', 'p', BLACK, 'left', SANS, 10, 10, False, '300', 3.5, True, url=HOME, mb=0, lh=1.7)
-    nav_typo = {k.replace('typography', 'menu_typography'): v for k, v in typo(SANS, 10, '300', 3.5, True).items()}
-    drop_typo = {k.replace('typography', 'dropdown_typography'): v for k, v in typo(SERIF, 16.8, '300', 0, False, False, 1.4).items()}
+    nav_typo = retype(typo(SANS, 10, '300', 3.5, True), 'menu_typography')
+    drop_typo = retype(typo(SERIF, 16.8, '300', 0, False, False, 1.4), 'dropdown_typography')
+    css = ('selector .elementor-nav-menu--main .elementor-item{font-family:"Montserrat",sans-serif;font-size:10px;font-weight:300;letter-spacing:.35em;text-transform:uppercase}'
+           'selector .elementor-nav-menu--main .elementor-item:hover,selector .elementor-nav-menu--main .elementor-item.elementor-item-active{color:' + GOLD + '}'
+           'selector .elementor-nav-menu--dropdown a,selector .elementor-nav-menu--dropdown .elementor-sub-item{font-family:"Cormorant Garamond",Georgia,serif;font-size:16.8px;font-weight:300;letter-spacing:0;text-transform:none}'
+           'selector .elementor-nav-menu--dropdown a:hover{color:' + GOLD + '}')
     nav = W('nav-menu', {
-        # Contenido
+        # Contenido: al elegir el menú «MissCapriccio» ya queda anclado a este diseño
         'menu': 'misscapriccio', 'layout': 'horizontal', 'align_items': 'end', 'pointer': 'none', 'indicator': 'chevron',
         'dropdown': 'mobile', 'full_width': 'stretch', 'text_align': 'aside', 'toggle': 'burger', 'toggle_align': 'end',
-        # Menú principal
+        # Menú principal (Montserrat 10 px / 300 / mayúsculas / 3,5 px, como la web)
         **nav_typo, 'color_menu_item': BLACK, 'color_menu_item_hover': GOLD, 'color_menu_item_active': GOLD,
         'pointer_color_menu_item_hover': GOLD, 'pointer_color_menu_item_active': GOLD,
         'padding_horizontal_menu_item': px(0), 'padding_vertical_menu_item': px(8), 'menu_space_between': px(32),
-        # Submenú «Servicios» (desplegable) y menú móvil
+        # Submenú «Servicios» y menú móvil (Cormorant Garamond 300)
         **drop_typo, 'color_dropdown_item': MUTED, 'color_dropdown_item_hover': GOLD, 'color_dropdown_item_active': GOLD,
         'background_color_dropdown_item': '#ffffff', 'background_color_dropdown_item_hover': '#ffffff', 'background_color_dropdown_item_active': '#ffffff',
         'padding_horizontal_dropdown_item': px(28), 'padding_vertical_dropdown_item': px(9), 'dropdown_top_distance': px(18),
@@ -542,7 +551,7 @@ def header():
         # Botón hamburguesa
         'toggle_color': BLACK, 'toggle_color_hover': GOLD, 'toggle_background_color': 'rgba(0,0,0,0)', 'toggle_size': px(22),
         'toggle_border_width': px(0), 'toggle_border_radius': px(0),
-        'custom_css': 'selector .elementor-nav-menu--dropdown{border-top:0}'})
+        'custom_css': css})
     bar = C([logo, nav], False, content_width='boxed', boxed_width=px(1280), flex_direction='row', flex_justify_content='space-between', flex_align_items='center', flex_wrap='nowrap',
             min_height=px(60), padding=pad(0, 40), padding_mobile=pad(0, 24), background_background='classic', background_color='rgba(255,255,255,.92)',
             border_border='solid', border_color='rgba(184,160,106,.2)', border_width={'unit': 'px', 'top': '0', 'right': '0', 'bottom': '1', 'left': '0', 'isLinked': False},
@@ -551,11 +560,23 @@ def header():
     return tpl('MissCapriccio — Cabecera', [bar], 'header')
 
 
+def flist(items):
+    """Lista de enlaces del pie: solo texto (sin icono/guion), serif 16 px gris, dorado al pasar el ratón, centrada."""
+    s = {'icon_list': [{'text': t, 'selected_icon': {'value': '', 'library': ''}, 'link': link(u), '_id': uid()} for t, u in items],
+         'view': 'traditional', 'align': 'center', 'icon_color': MUTED, 'icon_size': px(1), 'text_color': MUTED, 'text_color_hover': GOLD,
+         'text_indent': px(0), 'space_between': px(8), '_padding': pad(0)}
+    s.update(typo(SERIF, 16, '400', None, False, False, 1.5, 16))
+    s['custom_css'] = ('selector .elementor-icon-list-icon{display:none}selector .elementor-icon-list-item{justify-content:center;padding:0}'
+                       'selector .elementor-icon-list-text{padding:0!important;margin:0!important;transition:color .3s}')
+    return W('icon-list', s)
+
+
 def footer():
     left = col([eyebrow('MISSCAPRICCIO', BLACK), text('Luxury. Strategy. Connections.<br>Events · Personal Assistance<br>Luxury Brand Manager', MUT, 'left', SERIF, 16, 16, mb=0)], 33.33)
-    mid = col([eyebrow('Servicios', GOLD, 'center'), ilist([('MissCapriccio', P('misscapriccio')), ('Organización de Eventos', P('eventos')), ('Personal Assistance', P('concierge')), ('Luxury Brand Manager', P('marcas')), ('Capriccio Journal', P('journal')), ('Capriccio Business Partner', P('business-partner')), ('Capriccio Studio', P('studio')), ('Proyectos', P('proyectos')), ('Quién es MissCapriccio', P('carla')), ('Contacto', P('contacto'))], False, False)], 33.33)
+    mid = col([eyebrow('Servicios', GOLD, 'center'), flist([('Organización de Eventos', P('eventos')), ('Personal Assistance', P('concierge')), ('Luxury Brand Manager', P('marcas')),
+                                                           ('Capriccio Journal', P('journal')), ('Capriccio Business Partner', P('business-partner')), ('Capriccio Studio', P('studio'))])], 33.33)
     right = col([eyebrow('Contacto', GOLD, 'right'), heading('carla@misscapriccio.com', 'p', MUT, 'right', SERIF, 16, 16, False, '400', url=MAIL, mb=16), heading('Instagram', 'p', MUT, 'right', SANS, 9, 9, False, '300', 3, True, url=IG, mb=0, lh=1.7)], 33.33)
-    bar = row([eyebrow('© 2025 MissCapriccio · Carla Solà', MUT), heading('Diseñado con criterio.', 'p', MUT, 'right', SERIF, 16, 16, True, mb=0)], 10, True, 'center', True, flex_justify_content='space-between', padding=pad(24, 64),
+    bar = row([eyebrow('© 2025 MissCapriccio · Carla Solà', MUT), heading('Diseñado con criterio.', 'p', MUT, 'right', SERIF, 16, 16, True, mb=0)], 10, False, 'center', True, flex_justify_content='space-between', padding=pad(24, 64),
               border_border='solid', border_color='rgba(184,160,106,.3)', border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})
     top = C([row([left, mid, right], 32, False, 'flex-start', True)], False, content_width='full', padding=pad(80, 64), padding_mobile=pad(56, 24), border_border='solid', border_color='rgba(184,160,106,.5)',
             border_width={'unit': 'px', 'top': '1', 'right': '0', 'bottom': '0', 'left': '0', 'isLinked': False})

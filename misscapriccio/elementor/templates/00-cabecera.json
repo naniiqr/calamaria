@@ -131,7 +131,7 @@
       "text_align": "aside",
       "toggle": "burger",
       "toggle_align": "end",
-      "menu_typography_menu_typography": "custom",
+      "menu_typography_typography": "custom",
       "menu_typography_font_family": "Montserrat",
       "menu_typography_font_weight": "300",
       "menu_typography_font_size": {
@@ -165,7 +165,7 @@
        "size": 32,
        "sizes": []
       },
-      "dropdown_typography_dropdown_typography": "custom",
+      "dropdown_typography_typography": "custom",
       "dropdown_typography_font_family": "Cormorant Garamond",
       "dropdown_typography_font_weight": "300",
       "dropdown_typography_font_size": {
@@ -234,7 +234,7 @@
        "size": 0,
        "sizes": []
       },
-      "custom_css": "selector .elementor-nav-menu--dropdown{border-top:0}"
+      "custom_css": "selector .elementor-nav-menu--main .elementor-item{font-family:\"Montserrat\",sans-serif;font-size:10px;font-weight:300;letter-spacing:.35em;text-transform:uppercase}selector .elementor-nav-menu--main .elementor-item:hover,selector .elementor-nav-menu--main .elementor-item.elementor-item-active{color:#b8a06a}selector .elementor-nav-menu--dropdown a,selector .elementor-nav-menu--dropdown .elementor-sub-item{font-family:\"Cormorant Garamond\",Georgia,serif;font-size:16.8px;font-weight:300;letter-spacing:0;text-transform:none}selector .elementor-nav-menu--dropdown a:hover{color:#b8a06a}"
      },
      "elements": []
     }
