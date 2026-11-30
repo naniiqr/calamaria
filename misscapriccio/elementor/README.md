@@ -47,3 +47,10 @@ URL base actual: `https://websfigueres.com/misscapriccio` (definida en `seo.py` 
 
 Importación recomendada: 1) `paginas-misscapriccio.xml` (crea las 11 páginas con slug, título y SEO ya puestos), 2) `menu-misscapriccio.xml`, 3) cabecera y pie, 4) en cada página abrir con Elementor e insertar su plantilla JSON.
 La portada (`agencia-de-eventos-de-lujo`) se fija en Ajustes → Lectura → «Una página estática»; su URL pública es la raíz del sitio.
+
+## Importación en un solo paso (sitio vacío + Elementor Pro + Yoast)
+`misscapriccio-importar.xml` (Herramientas → Importar → WordPress → marcar **«Descargar e importar archivos adjuntos»**) crea:
+11 páginas (slug = keyword, SEO de Yoast/Rank Math y el diseño de Elementor ya montado), cabecera y pie del Theme Builder (condición: todo el sitio),
+el menú «MissCapriccio» y las 20 imágenes en la mediateca. Después: Ajustes → Lectura → portada = «agencia de eventos de lujo»; Elementor → Herramientas → Regenerar CSS.
+Las imágenes se descargan de GitHub Pages (`naniiqr.github.io/calamaria/misscapriccio/img/`): ese sitio debe estar activo durante la importación.
+Regenerar: `python3 build_elementor.py && python3 build_wp_import.py`.
